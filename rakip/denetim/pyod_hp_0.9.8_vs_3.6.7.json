@@ -1,0 +1,333 @@
+{
+ "pyod_eski": "0.9.8",
+ "pyod_yeni": "3.6.7",
+ "detektor": {
+  "IForest": {
+   "0.9.8": {
+    "n_estimators": "100",
+    "max_samples": "'auto'",
+    "contamination": "0.1",
+    "max_features": "1.0",
+    "bootstrap": "False",
+    "n_jobs": "1",
+    "behaviour": "'old'",
+    "random_state": "None",
+    "verbose": "0"
+   },
+   "3.6.7": {
+    "n_estimators": "100",
+    "max_samples": "'auto'",
+    "contamination": "0.1",
+    "max_features": "1.0",
+    "bootstrap": "False",
+    "n_jobs": "1",
+    "behaviour": "'old'",
+    "random_state": "None",
+    "verbose": "0"
+   },
+   "fark": {}
+  },
+  "OCSVM": {
+   "0.9.8": {
+    "kernel": "'rbf'",
+    "degree": "3",
+    "gamma": "'auto'",
+    "coef0": "0.0",
+    "tol": "0.001",
+    "nu": "0.5",
+    "shrinking": "True",
+    "cache_size": "200",
+    "verbose": "False",
+    "max_iter": "-1",
+    "contamination": "0.1"
+   },
+   "3.6.7": {
+    "kernel": "'rbf'",
+    "degree": "3",
+    "gamma": "'auto'",
+    "coef0": "0.0",
+    "tol": "0.001",
+    "nu": "0.5",
+    "shrinking": "True",
+    "cache_size": "200",
+    "verbose": "False",
+    "max_iter": "-1",
+    "contamination": "0.1"
+   },
+   "fark": {}
+  },
+  "CBLOF": {
+   "0.9.8": {
+    "n_clusters": "8",
+    "contamination": "0.1",
+    "clustering_estimator": "None",
+    "alpha": "0.9",
+    "beta": "5",
+    "use_weights": "False",
+    "check_estimator": "False",
+    "random_state": "None",
+    "n_jobs": "1"
+   },
+   "3.6.7": {
+    "n_clusters": "8",
+    "contamination": "0.1",
+    "clustering_estimator": "None",
+    "alpha": "0.9",
+    "beta": "5",
+    "use_weights": "False",
+    "check_estimator": "False",
+    "random_state": "None",
+    "n_jobs": "1"
+   },
+   "fark": {}
+  },
+  "COF": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_neighbors": "20",
+    "method": "'fast'"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_neighbors": "20",
+    "method": "'fast'"
+   },
+   "fark": {}
+  },
+  "COPOD": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_jobs": "1"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_jobs": "1"
+   },
+   "fark": {}
+  },
+  "ECOD": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_jobs": "1"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_jobs": "1"
+   },
+   "fark": {}
+  },
+  "HBOS": {
+   "0.9.8": {
+    "n_bins": "10",
+    "alpha": "0.1",
+    "tol": "0.5",
+    "contamination": "0.1"
+   },
+   "3.6.7": {
+    "n_bins": "10",
+    "alpha": "0.1",
+    "tol": "0.5",
+    "contamination": "0.1"
+   },
+   "fark": {}
+  },
+  "KNN": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_neighbors": "5",
+    "method": "'largest'",
+    "radius": "1.0",
+    "algorithm": "'auto'",
+    "leaf_size": "30",
+    "metric": "'minkowski'",
+    "p": "2",
+    "metric_params": "None",
+    "n_jobs": "1"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_neighbors": "5",
+    "method": "'largest'",
+    "radius": "1.0",
+    "algorithm": "'auto'",
+    "leaf_size": "30",
+    "metric": "'minkowski'",
+    "p": "2",
+    "metric_params": "None",
+    "n_jobs": "1"
+   },
+   "fark": {}
+  },
+  "LODA": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_bins": "10",
+    "n_random_cuts": "100"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "random_state": "None"
+   },
+   "fark": {
+    "random_state": {
+     "0.9.8": "<yok>",
+     "3.6.7": "None"
+    }
+   }
+  },
+  "LOF": {
+   "0.9.8": {
+    "n_neighbors": "20",
+    "algorithm": "'auto'",
+    "leaf_size": "30",
+    "metric": "'minkowski'",
+    "p": "2",
+    "metric_params": "None",
+    "contamination": "0.1",
+    "n_jobs": "1",
+    "novelty": "True"
+   },
+   "3.6.7": {
+    "n_neighbors": "20",
+    "algorithm": "'auto'",
+    "leaf_size": "30",
+    "metric": "'minkowski'",
+    "p": "2",
+    "metric_params": "None",
+    "contamination": "0.1",
+    "n_jobs": "1",
+    "novelty": "True"
+   },
+   "fark": {}
+  },
+  "PCA": {
+   "0.9.8": {
+    "n_components": "None",
+    "n_selected_components": "None",
+    "contamination": "0.1",
+    "copy": "True",
+    "whiten": "False",
+    "svd_solver": "'auto'",
+    "tol": "0.0",
+    "iterated_power": "'auto'",
+    "random_state": "None",
+    "weighted": "True",
+    "standardization": "True"
+   },
+   "3.6.7": {
+    "n_components": "None",
+    "n_selected_components": "None",
+    "contamination": "0.1",
+    "copy": "True",
+    "whiten": "False",
+    "svd_solver": "'auto'",
+    "tol": "0.0",
+    "iterated_power": "'auto'",
+    "random_state": "None",
+    "weighted": "True",
+    "standardization": "True"
+   },
+   "fark": {}
+  },
+  "SOD": {
+   "0.9.8": {
+    "contamination": "0.1",
+    "n_neighbors": "20",
+    "ref_set": "10",
+    "alpha": "0.8"
+   },
+   "3.6.7": {
+    "contamination": "0.1",
+    "n_neighbors": "20",
+    "ref_set": "10",
+    "alpha": "0.8",
+    "algorithm": "'auto'",
+    "leaf_size": "30",
+    "metric": "'minkowski'",
+    "p": "2",
+    "metric_params": "None",
+    "n_jobs": "1"
+   },
+   "fark": {
+    "algorithm": {
+     "0.9.8": "<yok>",
+     "3.6.7": "'auto'"
+    },
+    "leaf_size": {
+     "0.9.8": "<yok>",
+     "3.6.7": "30"
+    },
+    "metric": {
+     "0.9.8": "<yok>",
+     "3.6.7": "'minkowski'"
+    },
+    "metric_params": {
+     "0.9.8": "<yok>",
+     "3.6.7": "None"
+    },
+    "n_jobs": {
+     "0.9.8": "<yok>",
+     "3.6.7": "1"
+    },
+    "p": {
+     "0.9.8": "<yok>",
+     "3.6.7": "2"
+    }
+   }
+  },
+  "DeepSVDD": {
+   "0.9.8": {
+    "c": "None",
+    "use_ae": "False",
+    "hidden_neurons": "None",
+    "hidden_activation": "'relu'",
+    "output_activation": "'sigmoid'",
+    "optimizer": "'adam'",
+    "epochs": "100",
+    "batch_size": "32",
+    "dropout_rate": "0.2",
+    "l2_regularizer": "0.1",
+    "validation_size": "0.1",
+    "preprocessing": "True",
+    "verbose": "1",
+    "random_state": "None",
+    "contamination": "0.1"
+   },
+   "3.6.7": {
+    "n_features": "<zorunlu>",
+    "c": "None",
+    "use_ae": "False",
+    "hidden_neurons": "None",
+    "hidden_activation": "'relu'",
+    "output_activation": "'sigmoid'",
+    "optimizer": "'adam'",
+    "epochs": "100",
+    "batch_size": "32",
+    "dropout_rate": "0.2",
+    "l2_regularizer": "5e-07",
+    "validation_size": "0.1",
+    "preprocessing": "True",
+    "verbose": "1",
+    "random_state": "None",
+    "contamination": "0.1",
+    "learning_rate": "0.0001"
+   },
+   "fark": {
+    "l2_regularizer": {
+     "0.9.8": "0.1",
+     "3.6.7": "5e-07"
+    },
+    "learning_rate": {
+     "0.9.8": "<yok>",
+     "3.6.7": "0.0001"
+    },
+    "n_features": {
+     "0.9.8": "<yok>",
+     "3.6.7": "<zorunlu>"
+    }
+   }
+  }
+ }
+}

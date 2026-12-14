@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Bu depoyu kullanırsanız lütfen atıf yapın. Makale çift-kör hakem değerlendirmesinde olduğundan yazar bilgileri değerlendirme sonrasında eklenecektir."
+title: "Seçici de Kazanmıyor: Tablo anomali tespitinde meta-öğrenilmiş detektör seçimi için aile-farkında ve harici testli bir değerlendirme protokolü"
+type: software
+authors:
+  - name: "Anonim (çift-kör değerlendirme)"
+license: MIT
+keywords:
+  - denetimsiz anomali tespiti
+  - tablo verisi
+  - algoritma seçimi
+  - meta-öğrenme
+  - detektör topluluğu
