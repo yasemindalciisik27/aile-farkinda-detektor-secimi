@@ -1,0 +1,23 @@
+# veri ve büyük çıktılar (depoda yok; betiklerle yeniden üretilir)
+data/*
+!data/README.md
+runs/
+sonuclar/havuz_nb/
+sonuclar/havuz_harici/
+sonuclar/havuz_duman/
+outputs/
+
+# rakip depolar (rakip/KURULUM.md ile sabitlenmiş revizyonlarında klonlanır)
+rakip/ADBench/
+rakip/MetaOD/
+rakip/ELECT/
+rakip/MetaEns/
+
+# ortam
+env/.venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
