@@ -1,0 +1,17 @@
+{
+ "satir": 24,
+ "nan": 0,
+ "karar_md_1_5_sapma": [],
+ "n_karsilastirma": 77,
+ "koken": {
+  "betik": "scripts/analiz/makale_test_kirilim.py",
+  "betik_sha256_16": "553f3e412161dfbb",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:22",
+  "girdiler": {
+   "sonuclar/test/set_tablosu.csv": "7a669b4f14fd3500"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ },
+ "etiket": "betimsel, test sonrası; mekanizma test edilmedi; karar kuralına girmez"
+}

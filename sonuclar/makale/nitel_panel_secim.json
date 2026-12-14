@@ -1,0 +1,283 @@
+{
+ "olcut": {
+  "delta": "H04 − SabitIF AUCPR, birim değeri, 5 seed ortalaması (H04_pr_nb, SabitIF_pr_nb_t2)",
+  "secim": "en yüksek Δ, en düşük Δ, medyan Δ (57 birim; sıralı 29. değer)",
+  "cok_dosyali_birim": "dosya düzeyi Δ'sı (5 seed ort.) birim Δ'sına en yakın dosya",
+  "panel_seed": 1,
+  "ELECT": "ELECT_pr_nb seed-1 seçimi",
+  "sira_norm": "(rankdata(skor, 'average') − 1)/(n − 1); 1 = en anomal",
+  "etiket": "validation (ADBench, bootstrap'sız bölme, test bölmesi noktaları); test kümesi kullanılmadı"
+ },
+ "tum_birim_delta": {
+  "http": -43.8246,
+  "thyroid": -21.9448,
+  "annthyroid": -12.4762,
+  "skin": -6.3563,
+  "cardio": -4.5619,
+  "musk": -3.7389,
+  "shuttle": -3.5885,
+  "SpamBase": -3.2512,
+  "breastw": -2.6724,
+  "fault": -1.9333,
+  "pendigits": -1.3422,
+  "WBC": -0.6349,
+  "satellite": -0.4879,
+  "campaign": -0.4459,
+  "Wilt": -0.3436,
+  "Pima": -0.2905,
+  "vertebral": -0.167,
+  "imdb": -0.128,
+  "speech": -0.1098,
+  "MVTec-AD": -0.1081,
+  "Lymphography": 0.0,
+  "WPBC": 0.0108,
+  "mnist": 0.0987,
+  "amazon": 0.196,
+  "satimage-2": 0.2492,
+  "glass": 0.351,
+  "yeast": 0.4166,
+  "FashionMNIST": 0.4612,
+  "20news": 0.519,
+  "Cardiotocography": 0.537,
+  "celeba": 0.6083,
+  "SVHN": 0.6089,
+  "optdigits": 0.7761,
+  "yelp": 0.8496,
+  "census": 0.9195,
+  "cover": 1.0573,
+  "agnews": 1.284,
+  "ALOI": 1.3226,
+  "CIFAR10": 1.4177,
+  "landsat": 1.5473,
+  "magic.gamma": 1.6938,
+  "Waveform": 1.7991,
+  "mammography": 2.074,
+  "MNIST-C": 2.1061,
+  "wine": 2.6255,
+  "Ionosphere": 2.9791,
+  "donors": 3.2335,
+  "Hepatitis": 4.4346,
+  "InternetAds": 4.6367,
+  "letter": 4.697,
+  "WDBC": 4.7778,
+  "PageBlocks": 5.6958,
+  "Stamps": 6.3498,
+  "vowels": 9.1026,
+  "fraud": 19.4652,
+  "backdoor": 26.1523,
+  "smtp": 68.6202
+ },
+ "panel": {
+  "en_yuksek": {
+   "birim": "smtp",
+   "delta_5seed": 68.62019685184426,
+   "birim_dosya_sayisi": 1,
+   "dosya": "34_smtp",
+   "dosya_delta_5seed": 68.62019685184426,
+   "n_test": 3000,
+   "n_anomali_test": 1,
+   "ELECT_secimi_seed1": "IForest",
+   "dogrulama_seed1": {
+    "SabitIF": {
+     "aucpr_yeniden": 1.5384615384615385,
+     "aucpr_kosum_secimler": 1.5384615384615385,
+     "aucroc_yeniden": 97.86595531843948,
+     "aucroc_kosum_secimler": 97.86595531843948,
+     "eslesir": true
+    },
+    "H04": {
+     "aucpr_yeniden": 50.0,
+     "aucpr_kosum_secimler": 50.0,
+     "aucroc_yeniden": 99.96665555185062,
+     "aucroc_kosum_secimler": 99.96665555185062,
+     "eslesir": true
+    },
+    "ELECT:IForest": {
+     "aucpr_yeniden": 1.5384615384615385,
+     "aucpr_kosum_secimler": 1.5384615384615385,
+     "aucroc_yeniden": 97.86595531843948,
+     "aucroc_kosum_secimler": 97.86595531843948,
+     "eslesir": true
+    }
+   },
+   "birim_5seed": {
+    "H04_aucpr": 70.01106194690266,
+    "SabitIF_aucpr": 1.390865095058405
+   },
+   "dosyalar": [
+    "nitel_panel_smtp.csv",
+    "nitel_panel_smtp_pr.csv"
+   ]
+  },
+  "en_dusuk": {
+   "birim": "http",
+   "delta_5seed": -43.824593512276785,
+   "birim_dosya_sayisi": 1,
+   "dosya": "16_http",
+   "dosya_delta_5seed": -43.824593512276785,
+   "n_test": 3000,
+   "n_anomali_test": 14,
+   "ELECT_secimi_seed1": "HBOS",
+   "dogrulama_seed1": {
+    "SabitIF": {
+     "aucpr_yeniden": 100.0,
+     "aucpr_kosum_secimler": 100.0,
+     "aucroc_yeniden": 100.0,
+     "aucroc_kosum_secimler": 100.0,
+     "eslesir": true
+    },
+    "H04": {
+     "aucpr_yeniden": 43.75,
+     "aucpr_kosum_secimler": 43.75,
+     "aucroc_yeniden": 99.39718687206967,
+     "aucroc_kosum_secimler": 99.39718687206967,
+     "eslesir": true
+    },
+    "ELECT:HBOS": {
+     "aucpr_yeniden": 48.275862068965516,
+     "aucpr_kosum_secimler": 48.275862068965516,
+     "aucroc_yeniden": 99.49765572672472,
+     "aucroc_kosum_secimler": 99.49765572672472,
+     "eslesir": true
+    }
+   },
+   "birim_5seed": {
+    "H04_aucpr": 39.29608294930876,
+    "SabitIF_aucpr": 83.12067646158555
+   },
+   "dosyalar": [
+    "nitel_panel_http.csv",
+    "nitel_panel_http_pr.csv"
+   ]
+  },
+  "medyan": {
+   "birim": "20news",
+   "delta_5seed": 0.5190253529541415,
+   "birim_dosya_sayisi": 6,
+   "dosya": "20news_1",
+   "dosya_delta_5seed": 0.4078611820806888,
+   "n_test": 755,
+   "n_anomali_test": 38,
+   "ELECT_secimi_seed1": "KNN",
+   "dogrulama_seed1": {
+    "SabitIF": {
+     "aucpr_yeniden": 6.236075439731919,
+     "aucpr_kosum_secimler": 6.236075439731919,
+     "aucroc_yeniden": 51.424062247669376,
+     "aucroc_kosum_secimler": 51.424062247669376,
+     "eslesir": true
+    },
+    "H04": {
+     "aucpr_yeniden": 6.313585511686375,
+     "aucpr_kosum_secimler": 6.313585511686375,
+     "aucroc_yeniden": 53.05365925273434,
+     "aucroc_kosum_secimler": 53.05365925273434,
+     "eslesir": true
+    },
+    "ELECT:KNN": {
+     "aucpr_yeniden": 7.416561982785078,
+     "aucpr_kosum_secimler": 7.416561982785078,
+     "aucroc_yeniden": 57.248770461719154,
+     "aucroc_kosum_secimler": 57.248770461719154,
+     "eslesir": true
+    }
+   },
+   "birim_5seed": {
+    "H04_aucpr": 8.818934873008931,
+    "SabitIF_aucpr": 8.29990952005479
+   },
+   "dosyalar": [
+    "nitel_panel_20news.csv",
+    "nitel_panel_20news_pr.csv"
+   ]
+  }
+ },
+ "birim_test_anomali_min_seed1": {
+  "http": 14,
+  "thyroid": 28,
+  "annthyroid": 160,
+  "skin": 624,
+  "cardio": 53,
+  "musk": 29,
+  "shuttle": 201,
+  "SpamBase": 504,
+  "breastw": 72,
+  "fault": 202,
+  "pendigits": 47,
+  "WBC": 3,
+  "satellite": 611,
+  "campaign": 340,
+  "Wilt": 77,
+  "Pima": 81,
+  "vertebral": 9,
+  "imdb": 150,
+  "speech": 18,
+  "MVTec-AD": 9,
+  "Lymphography": 2,
+  "WPBC": 14,
+  "mnist": 210,
+  "amazon": 150,
+  "satimage-2": 21,
+  "glass": 3,
+  "yeast": 152,
+  "FashionMNIST": 95,
+  "20news": 9,
+  "Cardiotocography": 140,
+  "celeba": 67,
+  "SVHN": 74,
+  "optdigits": 45,
+  "yelp": 150,
+  "census": 185,
+  "cover": 29,
+  "agnews": 150,
+  "ALOI": 94,
+  "CIFAR10": 79,
+  "landsat": 400,
+  "magic.gamma": 1064,
+  "Waveform": 30,
+  "mammography": 69,
+  "MNIST-C": 150,
+  "wine": 3,
+  "Ionosphere": 38,
+  "donors": 185,
+  "Hepatitis": 4,
+  "InternetAds": 110,
+  "letter": 30,
+  "WDBC": 3,
+  "PageBlocks": 153,
+  "Stamps": 9,
+  "vowels": 15,
+  "fraud": 4,
+  "backdoor": 76,
+  "smtp": 1
+ },
+ "alternatif_adaylar_bilgi": {
+  "kural": "yalnız bilgi: seed-1 test bölmesinde her dosyada ≥10 anomali olan birimler (panel üretilmedi)",
+  "n_birim": 45,
+  "en_yuksek": [
+   "backdoor",
+   26.15232326106325
+  ],
+  "en_dusuk": [
+   "http",
+   -43.824593512276785
+  ],
+  "medyan": [
+   "FashionMNIST",
+   0.4612496143624014
+  ]
+ },
+ "uyari": [
+  "smtp: seed-1 test bölmesinde 1 anomali"
+ ],
+ "koken": {
+  "betik": "scripts/analiz/makale_nitel_panel.py",
+  "betik_sha256_16": "2e6c3a93152777c0",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:33",
+  "girdiler": {
+   "sonuclar/havuz_nb/skor_indeksi.json": "f3dd56f2e641bfe9"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ }
+}

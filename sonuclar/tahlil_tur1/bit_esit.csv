@@ -1,0 +1,7 @@
+bit_esit_grup,aucpr_ort,aucroc_ort
+ENS-sira_pr_nb = ENS-sira_roc_nb,31.3824,74.49014
+ENS-z_pr_nb = ENS-z_roc_nb,36.040839999999996,75.36078
+H00-R1-sira-LOOb_pr_nb = R1-sira_pr_nb,31.448600000000006,71.27798
+H00-R1-sira-LOOb_roc_nb = R1-sira_roc_nb,31.447720000000004,71.27236
+H00-R1-sira-LOOd_pr_nb = H00-R1-sira-LOOd_roc_nb,31.457500000000003,71.28623999999999
+SabitIF_pr_nb = SabitIF_roc_nb,34.923719999999996,73.69548

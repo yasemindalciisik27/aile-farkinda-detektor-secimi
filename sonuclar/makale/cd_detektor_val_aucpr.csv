@@ -1,0 +1,14 @@
+metrik,kol,ortalama_sira,ortalama_deger,medyan_deger,birinci_oldugu_blok
+aucpr,KNN,5.5877,31.4575,28.5316,8
+aucpr,CBLOF,5.8070,34.6815,27.9404,6
+aucpr,IForest,5.9298,34.9237,27.8152,4
+aucpr,PCA,6.6140,34.8519,27.3034,4
+aucpr,HBOS,6.6316,33.5535,27.5703,4
+aucpr,ECOD,6.8246,32.8265,27.2580,5
+aucpr,COPOD,6.9825,31.9909,22.4349,5
+aucpr,SOD,7.3684,26.5602,21.3749,1
+aucpr,LOF,7.7105,24.5545,18.0515,7
+aucpr,OCSVM,7.7368,30.6627,19.6622,2
+aucpr,DeepSVDD,7.8772,26.7996,22.8125,5
+aucpr,COF,7.9474,25.6608,22.2630,2
+aucpr,LODA,7.9825,28.3365,18.8556,1

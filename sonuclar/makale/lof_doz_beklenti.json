@@ -1,0 +1,32 @@
+{
+ "ad": "makale-lof-doz (B2b) — ön-kayıtlı beklenti",
+ "yazan": "deney-gelistirici (Faz 1.5), 2026-10-29; KOŞUMDAN ÖNCE yazıldı (duman/ön-uçuş/tam koşumların hiçbiri başlamadan)",
+ "not": "makale için sonradan eklendi; validation verisi (ADBench, bootstrap'sız bölme), test kümesi kullanılmaz",
+ "tasarim": {
+  "dosyalar": ["15_Hepatitis", "45_wine", "29_Pima", "20news_3"],
+  "birim_kaynagi": "scripts/analiz/lof_teshis.py DOSYA listesi (bölmesi ADBench'te değişen 4 birim)",
+  "bolme": "havuz_ortak.veri(ds, seed, 'tekrarsiz') — MinMax(train), test SABİT",
+  "doz": "r ∈ {0,1,2,3,4}: tekrarsız X_train korunur + r·n_train ek satır X_train'den iadeli örneklenip eklenir (ortalama çokluk ≈ 1+r); test değişmez",
+  "enjeksiyon_rng": "np.random.RandomState(10000*seed + 100*r + tekrar)",
+  "seedler": [1, 2, 3, 4, 5],
+  "tekrar_r_gt_0": 3,
+  "detektorler": {"LOF": "pyod varsayılan (k=20)", "KNN": "pyod varsayılan (k=5)", "IForest": "kontrol (pyod varsayılan)"},
+  "kosucu": "rakip_kos.hucre (havuzla aynı model_kur + set_seed)",
+  "metrik": "AUCROC (birincil, lof_teshis ile aynı), AUCPR (ikincil) ×100"
+ },
+ "P_mekanik": [
+  {"id": "P1", "kural": "r=0 değerleri havuz_nb dosya_matrisi.csv (tekrarsız havuz) LOF/KNN/IForest hücreleriyle |Δ| < 1e-9 (seed 1–5, 4 dosya)", "kaynak": "aynı kod yolu (rakip_kos.hucre, havuz_ortak.veri)"},
+  {"id": "P2", "kural": "satır sayısı = 4 dosya × 5 seed × 3 detektör × (1 + 4×3) = 780", "kaynak": "tasarım"},
+  {"id": "P3", "kural": "AUCROC/AUCPR sonlu ve [0,100] içinde; NaN yok; istisna bastırılmaz, sayılır", "kaynak": "sessiz başarısızlık kuralı"},
+  {"id": "P4", "kural": "n_train_aug = (1+r)·n_train_tekil; ort_cokluk r ile artar (r=0'da 1.0)", "kaynak": "tasarım"},
+  {"id": "P5", "kural": "kollar farklı: r>0 için en az bir dosyada LOF değeri r=0'dan farklı; aynı r'de tekrarlar arasında enjeksiyon kümeleri farklı", "kaynak": "plasebo kol denetimi"}
+ ],
+ "E_bilimsel": [
+  {"id": "E1", "kural": "LOF AUCROC (4 dosya × 5 seed ortalaması) r=4'te r=0'dan en az 5 puan düşük", "kaynak": "lof_teshis.json birim_ort LOF E3_tekrarsiz 70.00 → E4_tekrarsiz_bootTrain 46.29 (−23.7; ADBench boyuna bootstrap, dosya çokluğu 1.5–12.5); r=4 dozu (çokluk ≈5) bu aralığın içinde"},
+  {"id": "E2", "kural": "LOF eğrisi (4 dosya ortalaması) r'de monoton azalan; ardışık adımlarda artış ≤ +1.0 puan (gürültü payı)", "kaynak": "mekanizma: kopya noktalar k-komşuluğunu doldurur, lrd şişer (beklenti-ihlali-k3-havuz-nb-kisa.md teşhisi)"},
+  {"id": "E3", "kural": "IForest (kontrol) |AUCROC(r=4) − AUCROC(r=0)| < 4 puan", "kaynak": "lof_teshis.json E: IForest E3→E4 dosya ortalaması 67.86 → 65.28 (−2.6); E0→E1 birim −0.03"},
+  {"id": "E4", "kural": "LOF düşüşü IForest düşüşünden en az 3 puan büyük ve KNN düşüşünden büyük (Δ_LOF < Δ_KNN)", "kaynak": "lof_teshis.json birim_ort: KNN E3→E4 57.48 → 51.73 (−5.7) < LOF −23.7; KNN E0→E1 +4.15 < LOF +19.73"}
+ ],
+ "dur_ve_incele": "Bir E maddesi düşerse tam koşum yorumlanmadan önce (a) yöntem/enjeksiyon hatası, (b) beklenti hatası (kaynağa dayanarak), (c) gerçek bulgu ayrımı yapılır ve raporlanır.",
+ "olcekleme": {"asama1_duman": "29_Pima, seed 1, LOF, r∈{0,4}, tekrar 1", "asama2_onucus": "15_Hepatitis (en küçük, en yüksek doğal çokluk) + 29_Pima (en büyük), seed 1, 3 detektör, r∈{0,4}, tekrar 1", "asama3_tam": "tasarımın tamamı; süre ≤5 dk ise foreground kosum.py, değilse kuyruk makale-lof-doz"}
+}

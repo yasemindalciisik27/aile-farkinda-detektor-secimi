@@ -1,0 +1,359 @@
+{
+ "val_projeksiyon_sa": 3.729,
+ "n_olcum": 1311,
+ "n_dosya": 31,
+ "p1_ihlal": 2,
+ "p1_tolerans_ile": 26,
+ "p2_isaret": 0,
+ "p4_gecersiz": 0,
+ "diger_venv_python_baslangic": 0,
+ "k_PCA": 0.1269,
+ "k_OCSVM": 0.1041,
+ "k_LOF": 0.1911,
+ "k_CBLOF": 0.1015,
+ "k_COF": 0.3097,
+ "k_HBOS": 0.21,
+ "k_KNN": 0.1539,
+ "k_SOD": 0.1746,
+ "k_COPOD": 0.1601,
+ "k_ECOD": 0.1612,
+ "k_DeepSVDD": 0.6174,
+ "k_DAGMM": 0.3527,
+ "k_LODA": 0.1584,
+ "k_IForest": 0.1944,
+ "n_kirli_yeniden": 3,
+ "MetaOD_MF_medyan_dosya_sn": 51.6874,
+ "ELECT_secim_medyan_dosya_sn": 0.0285,
+ "MetaEns_secim_medyan_dosya_sn": 0.6922,
+ "egitim_sure_sn": 14691.99,
+ "cihaz": "cpu (tek süreç, tek iş parçacığı)",
+ "asama": "tam",
+ "R_fit": 22.374,
+ "R_fit_kalibre": 21.243,
+ "R_fit_uyum_isareti": 0,
+ "R_fitskor": 18.748,
+ "R_fitskor_kalibre": 17.785,
+ "R_fitskor_uyum_isareti": 0,
+ "p3_isaret": 1,
+ "p5_isaret": 0,
+ "R_fit_GA90": [
+  21.291,
+  23.419
+ ],
+ "R_fit_GA95": [
+  21.081,
+  23.598
+ ],
+ "K3_kategori_fit": "teyit",
+ "R_fitskor_GA90": [
+  17.898,
+  19.564
+ ],
+ "R_fitskor_GA95": [
+  17.736,
+  19.716
+ ],
+ "K3_kategori_fitskor": "teyit",
+ "kol_maliyet": [
+  {
+   "kol": "SabitIF",
+   "olcu": "fit",
+   "dogrudan_sn": 0.1214
+  },
+  {
+   "kol": "SabitIF",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.1331
+  },
+  {
+   "kol": "ENS-z",
+   "olcu": "fit",
+   "dogrudan_sn": 86.0951
+  },
+  {
+   "kol": "ENS-z",
+   "olcu": "fitskor",
+   "dogrudan_sn": 99.2291
+  },
+  {
+   "kol": "H04/H07",
+   "olcu": "fit",
+   "dogrudan_sn": 3.8479
+  },
+  {
+   "kol": "H04/H07",
+   "olcu": "fitskor",
+   "dogrudan_sn": 5.2927
+  },
+  {
+   "kol": "z_hizli4",
+   "olcu": "fit",
+   "dogrudan_sn": 0.8964
+  },
+  {
+   "kol": "z_hizli4",
+   "olcu": "fitskor",
+   "dogrudan_sn": 1.3706
+  },
+  {
+   "kol": "K5b-ic01",
+   "olcu": "fit",
+   "dogrudan_sn": 0.073
+  },
+  {
+   "kol": "K5b-ic01",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.0841
+  },
+  {
+   "kol": "K5b-ic02",
+   "olcu": "fit",
+   "dogrudan_sn": 0.1944
+  },
+  {
+   "kol": "K5b-ic02",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.2172
+  },
+  {
+   "kol": "K5b-ic03",
+   "olcu": "fit",
+   "dogrudan_sn": 0.3307
+  },
+  {
+   "kol": "K5b-ic03",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.4189
+  },
+  {
+   "kol": "K5b-ic04",
+   "olcu": "fit",
+   "dogrudan_sn": 0.4576
+  },
+  {
+   "kol": "K5b-ic04",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.6067
+  },
+  {
+   "kol": "K5b-ic05",
+   "olcu": "fit",
+   "dogrudan_sn": 0.6373
+  },
+  {
+   "kol": "K5b-ic05",
+   "olcu": "fitskor",
+   "dogrudan_sn": 1.058
+  },
+  {
+   "kol": "K5b-ic06",
+   "olcu": "fit",
+   "dogrudan_sn": 0.8163
+  },
+  {
+   "kol": "K5b-ic06",
+   "olcu": "fitskor",
+   "dogrudan_sn": 1.5081
+  },
+  {
+   "kol": "K5b-ic07",
+   "olcu": "fit",
+   "dogrudan_sn": 1.0589
+  },
+  {
+   "kol": "K5b-ic07",
+   "olcu": "fitskor",
+   "dogrudan_sn": 1.8414
+  },
+  {
+   "kol": "K5b-ic08",
+   "olcu": "fit",
+   "dogrudan_sn": 1.5813
+  },
+  {
+   "kol": "K5b-ic08",
+   "olcu": "fitskor",
+   "dogrudan_sn": 2.5435
+  },
+  {
+   "kol": "K5b-ic09",
+   "olcu": "fit",
+   "dogrudan_sn": 2.1417
+  },
+  {
+   "kol": "K5b-ic09",
+   "olcu": "fitskor",
+   "dogrudan_sn": 3.1119
+  },
+  {
+   "kol": "K5b-ic10",
+   "olcu": "fit",
+   "dogrudan_sn": 3.8479
+  },
+  {
+   "kol": "K5b-ic10",
+   "olcu": "fitskor",
+   "dogrudan_sn": 5.2927
+  },
+  {
+   "kol": "K5b-ic11",
+   "olcu": "fit",
+   "dogrudan_sn": 12.2812
+  },
+  {
+   "kol": "K5b-ic11",
+   "olcu": "fitskor",
+   "dogrudan_sn": 13.7286
+  },
+  {
+   "kol": "K5b-ic12",
+   "olcu": "fit",
+   "dogrudan_sn": 14.8327
+  },
+  {
+   "kol": "K5b-ic12",
+   "olcu": "fitskor",
+   "dogrudan_sn": 16.8626
+  },
+  {
+   "kol": "K5b-ic13",
+   "olcu": "fit",
+   "dogrudan_sn": 21.6897
+  },
+  {
+   "kol": "K5b-ic13",
+   "olcu": "fitskor",
+   "dogrudan_sn": 23.7492
+  },
+  {
+   "kol": "K5b-ic14",
+   "olcu": "fit",
+   "dogrudan_sn": 86.0951
+  },
+  {
+   "kol": "K5b-ic14",
+   "olcu": "fitskor",
+   "dogrudan_sn": 99.2291
+  },
+  {
+   "kol": "K5e-H04+DeepSVDD",
+   "olcu": "fit",
+   "dogrudan_sn": 12.2812
+  },
+  {
+   "kol": "K5e-H04+DeepSVDD",
+   "olcu": "fitskor",
+   "dogrudan_sn": 13.7286
+  },
+  {
+   "kol": "K5e-H04+OCSVM",
+   "olcu": "fit",
+   "dogrudan_sn": 6.3995
+  },
+  {
+   "kol": "K5e-H04+OCSVM",
+   "olcu": "fitskor",
+   "dogrudan_sn": 8.4267
+  },
+  {
+   "kol": "K5e-H04+DAGMM",
+   "olcu": "fit",
+   "dogrudan_sn": 10.7049
+  },
+  {
+   "kol": "K5e-H04+DAGMM",
+   "olcu": "fitskor",
+   "dogrudan_sn": 12.1793
+  },
+  {
+   "kol": "K5e-H04+COF",
+   "olcu": "fit",
+   "dogrudan_sn": 68.2533
+  },
+  {
+   "kol": "K5e-H04+COF",
+   "olcu": "fitskor",
+   "dogrudan_sn": 80.7726
+  },
+  {
+   "kol": "R1-skor",
+   "olcu": "fit",
+   "dogrudan_sn": 0.5298
+  },
+  {
+   "kol": "R1-skor",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.5377
+  },
+  {
+   "kol": "R1-sira",
+   "olcu": "fit",
+   "dogrudan_sn": 0.1292
+  },
+  {
+   "kol": "R1-sira",
+   "olcu": "fitskor",
+   "dogrudan_sn": 0.1897
+  },
+  {
+   "kol": "H01",
+   "olcu": "fit",
+   "dogrudan_sn": 22.7953
+  },
+  {
+   "kol": "H01",
+   "olcu": "fitskor",
+   "dogrudan_sn": 26.2608
+  },
+  {
+   "kol": "MetaOD",
+   "olcu": "fit",
+   "dogrudan_sn": 57.55
+  },
+  {
+   "kol": "MetaOD",
+   "olcu": "fitskor",
+   "dogrudan_sn": 58.3159
+  },
+  {
+   "kol": "ELECT",
+   "olcu": "fit",
+   "dogrudan_sn": 86.1235
+  },
+  {
+   "kol": "ELECT",
+   "olcu": "fitskor",
+   "dogrudan_sn": 99.2575
+  },
+  {
+   "kol": "H05",
+   "olcu": "fit",
+   "dogrudan_sn": 47.2384
+  },
+  {
+   "kol": "H05",
+   "olcu": "fitskor",
+   "dogrudan_sn": 54.3718
+  },
+  {
+   "kol": "H06",
+   "olcu": "fit",
+   "dogrudan_sn": 86.0951
+  },
+  {
+   "kol": "H06",
+   "olcu": "fitskor",
+   "dogrudan_sn": 99.2291
+  },
+  {
+   "kol": "MetaEns",
+   "olcu": "fit",
+   "dogrudan_sn": 86.7878
+  },
+  {
+   "kol": "MetaEns",
+   "olcu": "fitskor",
+   "dogrudan_sn": 99.9218
+  }
+ ]
+}

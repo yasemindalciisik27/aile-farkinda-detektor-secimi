@@ -1,0 +1,2987 @@
+{
+ "tanimlar": {
+  "hucre": "(birim|set) × detektör; değer = 5 seed ortalaması (NaN seed atlanır; ADBench D4 / secici_metrik.kahin_d4 ile aynı)",
+  "kazanan": "hücre değeri en yüksek detektör; |fark| ≤ 1e-9 eşitlikte hepsi eş-kazanan; 'tekil' sayımda DET14 sırasındaki ilk",
+  "seed_basina": "aynı kural tek seed'in değerleriyle; o seed'de NaN detektör aday değil",
+  "tam_seed_duyarlilik": "5 seed'in hepsi geçerli olmayan hücre aday dışı",
+  "detektor_ortalamasi": "birim/set üzerinden hücre değerlerinin ortalaması (NaN hücre atlanır)",
+  "validation": "havuz_nb (bootstrap'sız bölme), 57 ADBench birimi (CV/NLP sınıf dosyaları birim içinde ortalanmış)",
+  "test": "havuz_harici, 60 harici set (48 OddBench + 12 klasik), 5 seed; test kilidi bir kez açıldı, bu türetim betimseldir",
+  "DET14": [
+   "PCA",
+   "OCSVM",
+   "LOF",
+   "CBLOF",
+   "COF",
+   "HBOS",
+   "KNN",
+   "SOD",
+   "COPOD",
+   "ECOD",
+   "DeepSVDD",
+   "DAGMM",
+   "LODA",
+   "IForest"
+  ]
+ },
+ "kazanan": {
+  "val": {
+   "aucpr": {
+    "n_birim": 57,
+    "farkli_kazanan_esdahil": 14,
+    "farkli_kazanan_tekil": 14,
+    "esitlikli_birim": 3,
+    "esitlikli_birimler": {
+     "Lymphography": {
+      "es_kazananlar": [
+       "OCSVM",
+       "LOF",
+       "CBLOF",
+       "HBOS",
+       "KNN",
+       "IForest"
+      ],
+      "deger": 100.0
+     },
+     "WBC": {
+      "es_kazananlar": [
+       "OCSVM",
+       "IForest"
+      ],
+      "deger": 92.02380952380952
+     },
+     "musk": {
+      "es_kazananlar": [
+       "CBLOF",
+       "HBOS"
+      ],
+      "deger": 99.99999999999997
+     }
+    },
+    "dagilim_tek_basina": {
+     "KNN": 8,
+     "LOF": 7,
+     "CBLOF": 6,
+     "COPOD": 5,
+     "DeepSVDD": 5,
+     "HBOS": 4,
+     "IForest": 4,
+     "PCA": 4,
+     "ECOD": 3,
+     "OCSVM": 2,
+     "DAGMM": 2,
+     "COF": 2,
+     "SOD": 1,
+     "LODA": 1
+    },
+    "IForest_tek_basina": 4,
+    "dagilim_tekil": {
+     "KNN": 8,
+     "LOF": 7,
+     "CBLOF": 7,
+     "COPOD": 5,
+     "DeepSVDD": 5,
+     "OCSVM": 4,
+     "HBOS": 4,
+     "IForest": 4,
+     "PCA": 4,
+     "ECOD": 3,
+     "DAGMM": 2,
+     "COF": 2,
+     "SOD": 1,
+     "LODA": 1
+    },
+    "dagilim_esdahil": {
+     "KNN": 9,
+     "LOF": 8,
+     "CBLOF": 8,
+     "HBOS": 6,
+     "IForest": 6,
+     "COPOD": 5,
+     "DeepSVDD": 5,
+     "OCSVM": 4,
+     "PCA": 4,
+     "ECOD": 3,
+     "DAGMM": 2,
+     "COF": 2,
+     "SOD": 1,
+     "LODA": 1
+    },
+    "IForest_en_iyi_birim_tekil": 4,
+    "IForest_en_iyi_birim_esdahil": 6,
+    "hic_kazanmayan": [],
+    "tam_seed_duyarlilik": {
+     "farkli_kazanan_esdahil": 14,
+     "IForest": 6,
+     "dagilim_tekil": {
+      "KNN": 8,
+      "LOF": 7,
+      "CBLOF": 6,
+      "COPOD": 5,
+      "DeepSVDD": 5,
+      "OCSVM": 4,
+      "HBOS": 4,
+      "IForest": 4,
+      "PCA": 4,
+      "COF": 3,
+      "ECOD": 3,
+      "DAGMM": 2,
+      "SOD": 1,
+      "LODA": 1
+     }
+    },
+    "seed_basina": {
+     "1": {
+      "n_birim": 57,
+      "farkli_kazanan": 13,
+      "IForest_kazandigi_birim_esdahil": 6,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "KNN": 8,
+       "CBLOF": 7,
+       "COPOD": 6,
+       "DeepSVDD": 6,
+       "PCA": 6,
+       "LOF": 5,
+       "ECOD": 4,
+       "IForest": 4,
+       "OCSVM": 3,
+       "HBOS": 3,
+       "COF": 2,
+       "LODA": 2,
+       "DAGMM": 1
+      }
+     },
+     "2": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 9,
+      "IForest_kazandigi_birim_tekil": 6,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "LOF": 8,
+       "CBLOF": 7,
+       "KNN": 6,
+       "HBOS": 6,
+       "IForest": 6,
+       "PCA": 5,
+       "COF": 4,
+       "DeepSVDD": 4,
+       "LODA": 3,
+       "COPOD": 2,
+       "SOD": 2,
+       "DAGMM": 2,
+       "ECOD": 2
+      }
+     },
+     "3": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 6,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "LOF": 7,
+       "PCA": 7,
+       "CBLOF": 6,
+       "COPOD": 6,
+       "KNN": 6,
+       "DeepSVDD": 5,
+       "LODA": 4,
+       "IForest": 4,
+       "HBOS": 3,
+       "COF": 2,
+       "DAGMM": 2,
+       "SOD": 2,
+       "ECOD": 2,
+       "OCSVM": 1
+      }
+     },
+     "4": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 5,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "CBLOF": 7,
+       "PCA": 7,
+       "LOF": 6,
+       "LODA": 6,
+       "DeepSVDD": 5,
+       "KNN": 5,
+       "COF": 4,
+       "ECOD": 4,
+       "DAGMM": 3,
+       "COPOD": 3,
+       "HBOS": 3,
+       "IForest": 3,
+       "SOD": 1
+      }
+     },
+     "5": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 6,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 6,
+      "dagilim_tekil": {
+       "PCA": 9,
+       "KNN": 6,
+       "LOF": 5,
+       "CBLOF": 5,
+       "OCSVM": 4,
+       "DeepSVDD": 4,
+       "COPOD": 4,
+       "COF": 4,
+       "SOD": 3,
+       "HBOS": 3,
+       "ECOD": 3,
+       "IForest": 3,
+       "DAGMM": 2,
+       "LODA": 2
+      }
+     }
+    },
+    "seed_basina_farkli_kazanan_aralik": [
+     13,
+     14
+    ],
+    "seed_basina_IForest_aralik": [
+     5,
+     9
+    ],
+    "detektor_ortalamasi": {
+     "CBLOF": 34.6815,
+     "COF": 25.6608,
+     "COPOD": 31.9909,
+     "DAGMM": 21.2605,
+     "DeepSVDD": 26.7996,
+     "ECOD": 32.8265,
+     "HBOS": 33.5535,
+     "IForest": 34.9237,
+     "KNN": 31.4575,
+     "LODA": 28.3365,
+     "LOF": 24.5545,
+     "OCSVM": 30.6627,
+     "PCA": 34.8519,
+     "SOD": 26.5602
+    },
+    "detektor_ortalamasi_n_hucre": {
+     "CBLOF": 57,
+     "COF": 57,
+     "COPOD": 57,
+     "DAGMM": 42,
+     "DeepSVDD": 57,
+     "ECOD": 57,
+     "HBOS": 57,
+     "IForest": 57,
+     "KNN": 57,
+     "LODA": 57,
+     "LOF": 57,
+     "OCSVM": 57,
+     "PCA": 57,
+     "SOD": 57
+    },
+    "detektor_ortalama_sirasi": {
+     "CBLOF": 3,
+     "COF": 12,
+     "COPOD": 6,
+     "DAGMM": 14,
+     "DeepSVDD": 10,
+     "ECOD": 5,
+     "HBOS": 4,
+     "IForest": 1,
+     "KNN": 7,
+     "LODA": 9,
+     "LOF": 13,
+     "OCSVM": 8,
+     "PCA": 2,
+     "SOD": 11
+    }
+   },
+   "aucroc": {
+    "n_birim": 57,
+    "farkli_kazanan_esdahil": 13,
+    "farkli_kazanan_tekil": 13,
+    "esitlikli_birim": 5,
+    "esitlikli_birimler": {
+     "Hepatitis": {
+      "es_kazananlar": [
+       "COF",
+       "COPOD"
+      ],
+      "deger": 76.5
+     },
+     "Lymphography": {
+      "es_kazananlar": [
+       "OCSVM",
+       "LOF",
+       "CBLOF",
+       "HBOS",
+       "KNN",
+       "IForest"
+      ],
+      "deger": 100.0
+     },
+     "WBC": {
+      "es_kazananlar": [
+       "OCSVM",
+       "IForest"
+      ],
+      "deger": 99.0625
+     },
+     "WDBC": {
+      "es_kazananlar": [
+       "HBOS",
+       "COPOD"
+      ],
+      "deger": 99.69135802469137
+     },
+     "musk": {
+      "es_kazananlar": [
+       "CBLOF",
+       "HBOS"
+      ],
+      "deger": 100.0
+     }
+    },
+    "dagilim_tek_basina": {
+     "KNN": 12,
+     "LOF": 5,
+     "ECOD": 5,
+     "CBLOF": 5,
+     "DeepSVDD": 5,
+     "COPOD": 5,
+     "HBOS": 4,
+     "IForest": 4,
+     "PCA": 4,
+     "SOD": 1,
+     "COF": 1,
+     "LODA": 1
+    },
+    "IForest_tek_basina": 4,
+    "dagilim_tekil": {
+     "KNN": 12,
+     "CBLOF": 6,
+     "LOF": 5,
+     "ECOD": 5,
+     "DeepSVDD": 5,
+     "COPOD": 5,
+     "HBOS": 5,
+     "IForest": 4,
+     "PCA": 4,
+     "COF": 2,
+     "OCSVM": 2,
+     "SOD": 1,
+     "LODA": 1
+    },
+    "dagilim_esdahil": {
+     "KNN": 13,
+     "CBLOF": 7,
+     "COPOD": 7,
+     "HBOS": 7,
+     "LOF": 6,
+     "IForest": 6,
+     "ECOD": 5,
+     "DeepSVDD": 5,
+     "PCA": 4,
+     "COF": 2,
+     "OCSVM": 2,
+     "SOD": 1,
+     "LODA": 1
+    },
+    "IForest_en_iyi_birim_tekil": 4,
+    "IForest_en_iyi_birim_esdahil": 6,
+    "hic_kazanmayan": [
+     "DAGMM"
+    ],
+    "tam_seed_duyarlilik": {
+     "farkli_kazanan_esdahil": 13,
+     "IForest": 6,
+     "dagilim_tekil": {
+      "KNN": 12,
+      "CBLOF": 6,
+      "LOF": 5,
+      "ECOD": 5,
+      "DeepSVDD": 5,
+      "COPOD": 5,
+      "HBOS": 5,
+      "IForest": 4,
+      "PCA": 4,
+      "COF": 2,
+      "OCSVM": 2,
+      "SOD": 1,
+      "LODA": 1
+     }
+    },
+    "seed_basina": {
+     "1": {
+      "n_birim": 57,
+      "farkli_kazanan": 13,
+      "IForest_kazandigi_birim_esdahil": 7,
+      "IForest_kazandigi_birim_tekil": 5,
+      "esitlikli_birim": 5,
+      "dagilim_tekil": {
+       "KNN": 11,
+       "COPOD": 9,
+       "LOF": 6,
+       "CBLOF": 6,
+       "PCA": 6,
+       "IForest": 5,
+       "DeepSVDD": 5,
+       "ECOD": 3,
+       "HBOS": 3,
+       "OCSVM": 1,
+       "LODA": 1,
+       "DAGMM": 1
+      }
+     },
+     "2": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 7,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "KNN": 8,
+       "PCA": 7,
+       "CBLOF": 6,
+       "COPOD": 6,
+       "DeepSVDD": 5,
+       "LOF": 5,
+       "ECOD": 5,
+       "COF": 4,
+       "HBOS": 4,
+       "IForest": 4,
+       "DAGMM": 2,
+       "SOD": 1
+      }
+     },
+     "3": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 5,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "KNN": 9,
+       "PCA": 7,
+       "CBLOF": 6,
+       "COPOD": 6,
+       "LOF": 5,
+       "HBOS": 4,
+       "DeepSVDD": 4,
+       "SOD": 4,
+       "LODA": 3,
+       "ECOD": 3,
+       "IForest": 3,
+       "COF": 2,
+       "OCSVM": 1
+      }
+     },
+     "4": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 6,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 4,
+      "dagilim_tekil": {
+       "KNN": 9,
+       "LOF": 8,
+       "DeepSVDD": 7,
+       "PCA": 6,
+       "LODA": 5,
+       "CBLOF": 4,
+       "ECOD": 4,
+       "COPOD": 4,
+       "HBOS": 4,
+       "IForest": 4,
+       "COF": 1,
+       "DAGMM": 1
+      }
+     },
+     "5": {
+      "n_birim": 57,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 7,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 6,
+      "dagilim_tekil": {
+       "PCA": 9,
+       "KNN": 7,
+       "COPOD": 7,
+       "COF": 5,
+       "CBLOF": 5,
+       "LOF": 4,
+       "HBOS": 4,
+       "IForest": 4,
+       "DeepSVDD": 3,
+       "OCSVM": 2,
+       "ECOD": 2,
+       "SOD": 2,
+       "DAGMM": 2,
+       "LODA": 1
+      }
+     }
+    },
+    "seed_basina_farkli_kazanan_aralik": [
+     13,
+     14
+    ],
+    "seed_basina_IForest_aralik": [
+     5,
+     7
+    ],
+    "detektor_ortalamasi": {
+     "CBLOF": 73.7445,
+     "COF": 65.973,
+     "COPOD": 72.2204,
+     "DAGMM": 62.6604,
+     "DeepSVDD": 69.2643,
+     "ECOD": 71.8538,
+     "HBOS": 71.9214,
+     "IForest": 73.6955,
+     "KNN": 71.2862,
+     "LODA": 64.5764,
+     "LOF": 65.1976,
+     "OCSVM": 68.4029,
+     "PCA": 71.7052,
+     "SOD": 69.0912
+    },
+    "detektor_ortalamasi_n_hucre": {
+     "CBLOF": 57,
+     "COF": 57,
+     "COPOD": 57,
+     "DAGMM": 42,
+     "DeepSVDD": 57,
+     "ECOD": 57,
+     "HBOS": 57,
+     "IForest": 57,
+     "KNN": 57,
+     "LODA": 57,
+     "LOF": 57,
+     "OCSVM": 57,
+     "PCA": 57,
+     "SOD": 57
+    },
+    "detektor_ortalama_sirasi": {
+     "CBLOF": 1,
+     "COF": 11,
+     "COPOD": 3,
+     "DAGMM": 14,
+     "DeepSVDD": 8,
+     "ECOD": 5,
+     "HBOS": 4,
+     "IForest": 2,
+     "KNN": 7,
+     "LODA": 13,
+     "LOF": 12,
+     "OCSVM": 10,
+     "PCA": 6,
+     "SOD": 9
+    }
+   }
+  },
+  "test": {
+   "aucpr": {
+    "n_birim": 60,
+    "farkli_kazanan_esdahil": 13,
+    "farkli_kazanan_tekil": 13,
+    "esitlikli_birim": 1,
+    "esitlikli_birimler": {
+     "odd_NetworkTrafficAnomalies": {
+      "es_kazananlar": [
+       "PCA",
+       "OCSVM"
+      ],
+      "deger": 100.0
+     }
+    },
+    "dagilim_tek_basina": {
+     "ECOD": 8,
+     "CBLOF": 7,
+     "HBOS": 6,
+     "OCSVM": 6,
+     "DAGMM": 5,
+     "COPOD": 4,
+     "DeepSVDD": 4,
+     "COF": 4,
+     "LOF": 4,
+     "PCA": 3,
+     "SOD": 3,
+     "KNN": 3,
+     "IForest": 2
+    },
+    "IForest_tek_basina": 2,
+    "dagilim_tekil": {
+     "ECOD": 8,
+     "CBLOF": 7,
+     "HBOS": 6,
+     "OCSVM": 6,
+     "DAGMM": 5,
+     "COPOD": 4,
+     "PCA": 4,
+     "DeepSVDD": 4,
+     "COF": 4,
+     "LOF": 4,
+     "SOD": 3,
+     "KNN": 3,
+     "IForest": 2
+    },
+    "dagilim_esdahil": {
+     "ECOD": 8,
+     "CBLOF": 7,
+     "OCSVM": 7,
+     "HBOS": 6,
+     "DAGMM": 5,
+     "COPOD": 4,
+     "PCA": 4,
+     "DeepSVDD": 4,
+     "COF": 4,
+     "LOF": 4,
+     "SOD": 3,
+     "KNN": 3,
+     "IForest": 2
+    },
+    "IForest_en_iyi_birim_tekil": 2,
+    "IForest_en_iyi_birim_esdahil": 2,
+    "hic_kazanmayan": [
+     "LODA"
+    ],
+    "tam_seed_duyarlilik": {
+     "farkli_kazanan_esdahil": 13,
+     "IForest": 2,
+     "dagilim_tekil": {
+      "ECOD": 8,
+      "CBLOF": 7,
+      "HBOS": 6,
+      "OCSVM": 6,
+      "DAGMM": 5,
+      "COPOD": 4,
+      "PCA": 4,
+      "DeepSVDD": 4,
+      "COF": 4,
+      "LOF": 4,
+      "SOD": 3,
+      "KNN": 3,
+      "IForest": 2
+     }
+    },
+    "seed_basina": {
+     "1": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 4,
+      "IForest_kazandigi_birim_tekil": 4,
+      "esitlikli_birim": 2,
+      "dagilim_tekil": {
+       "HBOS": 7,
+       "ECOD": 7,
+       "SOD": 6,
+       "DeepSVDD": 5,
+       "DAGMM": 5,
+       "OCSVM": 5,
+       "PCA": 4,
+       "KNN": 4,
+       "IForest": 4,
+       "CBLOF": 4,
+       "LODA": 3,
+       "COPOD": 2,
+       "COF": 2,
+       "LOF": 2
+      }
+     },
+     "2": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 3,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 3,
+      "dagilim_tekil": {
+       "ECOD": 8,
+       "HBOS": 6,
+       "KNN": 5,
+       "OCSVM": 5,
+       "CBLOF": 5,
+       "PCA": 4,
+       "COF": 4,
+       "DeepSVDD": 4,
+       "DAGMM": 4,
+       "COPOD": 4,
+       "SOD": 4,
+       "IForest": 3,
+       "LOF": 2,
+       "LODA": 2
+      }
+     },
+     "3": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 1,
+      "IForest_kazandigi_birim_tekil": 1,
+      "esitlikli_birim": 2,
+      "dagilim_tekil": {
+       "CBLOF": 9,
+       "DAGMM": 8,
+       "ECOD": 6,
+       "HBOS": 5,
+       "COF": 5,
+       "PCA": 4,
+       "DeepSVDD": 4,
+       "COPOD": 4,
+       "OCSVM": 4,
+       "LODA": 3,
+       "SOD": 3,
+       "LOF": 2,
+       "KNN": 2,
+       "IForest": 1
+      }
+     },
+     "4": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 2,
+      "IForest_kazandigi_birim_tekil": 2,
+      "esitlikli_birim": 1,
+      "dagilim_tekil": {
+       "ECOD": 7,
+       "HBOS": 6,
+       "DeepSVDD": 6,
+       "PCA": 5,
+       "SOD": 5,
+       "DAGMM": 5,
+       "LOF": 5,
+       "OCSVM": 4,
+       "CBLOF": 4,
+       "LODA": 3,
+       "COF": 3,
+       "KNN": 3,
+       "IForest": 2,
+       "COPOD": 2
+      }
+     },
+     "5": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 1,
+      "IForest_kazandigi_birim_tekil": 1,
+      "esitlikli_birim": 1,
+      "dagilim_tekil": {
+       "HBOS": 7,
+       "CBLOF": 6,
+       "ECOD": 6,
+       "KNN": 6,
+       "DeepSVDD": 5,
+       "OCSVM": 5,
+       "COF": 4,
+       "PCA": 4,
+       "DAGMM": 4,
+       "LOF": 4,
+       "SOD": 3,
+       "COPOD": 3,
+       "LODA": 2,
+       "IForest": 1
+      }
+     }
+    },
+    "seed_basina_farkli_kazanan_aralik": [
+     14,
+     14
+    ],
+    "seed_basina_IForest_aralik": [
+     1,
+     4
+    ],
+    "detektor_ortalamasi": {
+     "CBLOF": 20.2194,
+     "COF": 13.5705,
+     "COPOD": 20.8432,
+     "DAGMM": 16.5552,
+     "DeepSVDD": 15.3416,
+     "ECOD": 21.3833,
+     "HBOS": 20.5558,
+     "IForest": 21.4349,
+     "KNN": 16.3217,
+     "LODA": 17.4379,
+     "LOF": 14.6174,
+     "OCSVM": 21.2981,
+     "PCA": 21.209,
+     "SOD": 14.9505
+    },
+    "detektor_ortalamasi_n_hucre": {
+     "CBLOF": 60,
+     "COF": 59,
+     "COPOD": 60,
+     "DAGMM": 52,
+     "DeepSVDD": 60,
+     "ECOD": 60,
+     "HBOS": 60,
+     "IForest": 60,
+     "KNN": 60,
+     "LODA": 60,
+     "LOF": 60,
+     "OCSVM": 60,
+     "PCA": 60,
+     "SOD": 59
+    },
+    "detektor_ortalama_sirasi": {
+     "CBLOF": 7,
+     "COF": 14,
+     "COPOD": 5,
+     "DAGMM": 9,
+     "DeepSVDD": 11,
+     "ECOD": 2,
+     "HBOS": 6,
+     "IForest": 1,
+     "KNN": 10,
+     "LODA": 8,
+     "LOF": 13,
+     "OCSVM": 3,
+     "PCA": 4,
+     "SOD": 12
+    }
+   },
+   "aucroc": {
+    "n_birim": 60,
+    "farkli_kazanan_esdahil": 13,
+    "farkli_kazanan_tekil": 13,
+    "esitlikli_birim": 2,
+    "esitlikli_birimler": {
+     "HeartDisease": {
+      "es_kazananlar": [
+       "COF",
+       "IForest"
+      ],
+      "deger": 74.4
+     },
+     "odd_NetworkTrafficAnomalies": {
+      "es_kazananlar": [
+       "PCA",
+       "OCSVM"
+      ],
+      "deger": 100.0
+     }
+    },
+    "dagilim_tek_basina": {
+     "KNN": 9,
+     "ECOD": 9,
+     "COPOD": 6,
+     "HBOS": 5,
+     "CBLOF": 5,
+     "OCSVM": 5,
+     "DeepSVDD": 4,
+     "LOF": 4,
+     "COF": 3,
+     "PCA": 3,
+     "IForest": 2,
+     "SOD": 2,
+     "DAGMM": 1
+    },
+    "IForest_tek_basina": 2,
+    "dagilim_tekil": {
+     "KNN": 9,
+     "ECOD": 9,
+     "COPOD": 6,
+     "HBOS": 5,
+     "CBLOF": 5,
+     "OCSVM": 5,
+     "COF": 4,
+     "DeepSVDD": 4,
+     "LOF": 4,
+     "PCA": 4,
+     "IForest": 2,
+     "SOD": 2,
+     "DAGMM": 1
+    },
+    "dagilim_esdahil": {
+     "KNN": 9,
+     "ECOD": 9,
+     "OCSVM": 6,
+     "COPOD": 6,
+     "HBOS": 5,
+     "CBLOF": 5,
+     "COF": 4,
+     "DeepSVDD": 4,
+     "LOF": 4,
+     "PCA": 4,
+     "IForest": 3,
+     "SOD": 2,
+     "DAGMM": 1
+    },
+    "IForest_en_iyi_birim_tekil": 2,
+    "IForest_en_iyi_birim_esdahil": 3,
+    "hic_kazanmayan": [
+     "LODA"
+    ],
+    "tam_seed_duyarlilik": {
+     "farkli_kazanan_esdahil": 13,
+     "IForest": 3,
+     "dagilim_tekil": {
+      "KNN": 9,
+      "ECOD": 9,
+      "COPOD": 6,
+      "HBOS": 5,
+      "CBLOF": 5,
+      "OCSVM": 5,
+      "COF": 4,
+      "DeepSVDD": 4,
+      "LOF": 4,
+      "PCA": 4,
+      "IForest": 2,
+      "SOD": 2,
+      "DAGMM": 1
+     }
+    },
+    "seed_basina": {
+     "1": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 5,
+      "IForest_kazandigi_birim_tekil": 5,
+      "esitlikli_birim": 2,
+      "dagilim_tekil": {
+       "ECOD": 10,
+       "CBLOF": 8,
+       "KNN": 7,
+       "IForest": 5,
+       "OCSVM": 5,
+       "COF": 5,
+       "DeepSVDD": 4,
+       "HBOS": 4,
+       "COPOD": 4,
+       "PCA": 2,
+       "DAGMM": 2,
+       "SOD": 2,
+       "LODA": 1,
+       "LOF": 1
+      }
+     },
+     "2": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 3,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 3,
+      "dagilim_tekil": {
+       "KNN": 10,
+       "ECOD": 9,
+       "CBLOF": 5,
+       "SOD": 5,
+       "COPOD": 5,
+       "DeepSVDD": 4,
+       "DAGMM": 4,
+       "IForest": 3,
+       "HBOS": 3,
+       "OCSVM": 3,
+       "LOF": 3,
+       "COF": 2,
+       "LODA": 2,
+       "PCA": 2
+      }
+     },
+     "3": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 4,
+      "IForest_kazandigi_birim_tekil": 3,
+      "esitlikli_birim": 2,
+      "dagilim_tekil": {
+       "ECOD": 9,
+       "CBLOF": 7,
+       "COPOD": 6,
+       "LOF": 5,
+       "OCSVM": 4,
+       "DeepSVDD": 4,
+       "PCA": 4,
+       "HBOS": 4,
+       "LODA": 4,
+       "KNN": 4,
+       "IForest": 3,
+       "SOD": 2,
+       "COF": 2,
+       "DAGMM": 2
+      }
+     },
+     "4": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 1,
+      "IForest_kazandigi_birim_tekil": 1,
+      "esitlikli_birim": 1,
+      "dagilim_tekil": {
+       "KNN": 8,
+       "CBLOF": 7,
+       "ECOD": 7,
+       "HBOS": 5,
+       "DAGMM": 5,
+       "COPOD": 4,
+       "OCSVM": 4,
+       "LOF": 4,
+       "DeepSVDD": 4,
+       "LODA": 3,
+       "SOD": 3,
+       "PCA": 3,
+       "COF": 2,
+       "IForest": 1
+      }
+     },
+     "5": {
+      "n_birim": 60,
+      "farkli_kazanan": 14,
+      "IForest_kazandigi_birim_esdahil": 2,
+      "IForest_kazandigi_birim_tekil": 2,
+      "esitlikli_birim": 1,
+      "dagilim_tekil": {
+       "ECOD": 11,
+       "DeepSVDD": 7,
+       "KNN": 7,
+       "CBLOF": 6,
+       "COPOD": 6,
+       "HBOS": 5,
+       "COF": 4,
+       "PCA": 4,
+       "IForest": 2,
+       "DAGMM": 2,
+       "OCSVM": 2,
+       "SOD": 2,
+       "LODA": 1,
+       "LOF": 1
+      }
+     }
+    },
+    "seed_basina_farkli_kazanan_aralik": [
+     14,
+     14
+    ],
+    "seed_basina_IForest_aralik": [
+     1,
+     5
+    ],
+    "detektor_ortalamasi": {
+     "CBLOF": 65.6044,
+     "COF": 59.063,
+     "COPOD": 68.0321,
+     "DAGMM": 61.2942,
+     "DeepSVDD": 59.84,
+     "ECOD": 70.0052,
+     "HBOS": 61.1757,
+     "IForest": 67.8589,
+     "KNN": 60.6647,
+     "LODA": 57.0567,
+     "LOF": 59.8994,
+     "OCSVM": 65.9338,
+     "PCA": 68.143,
+     "SOD": 59.4487
+    },
+    "detektor_ortalamasi_n_hucre": {
+     "CBLOF": 60,
+     "COF": 59,
+     "COPOD": 60,
+     "DAGMM": 52,
+     "DeepSVDD": 60,
+     "ECOD": 60,
+     "HBOS": 60,
+     "IForest": 60,
+     "KNN": 60,
+     "LODA": 60,
+     "LOF": 60,
+     "OCSVM": 60,
+     "PCA": 60,
+     "SOD": 59
+    },
+    "detektor_ortalama_sirasi": {
+     "CBLOF": 6,
+     "COF": 13,
+     "COPOD": 3,
+     "DAGMM": 7,
+     "DeepSVDD": 11,
+     "ECOD": 1,
+     "HBOS": 8,
+     "IForest": 4,
+     "KNN": 9,
+     "LODA": 14,
+     "LOF": 10,
+     "OCSVM": 5,
+     "PCA": 2,
+     "SOD": 12
+    }
+   }
+  }
+ },
+ "secim": {
+  "validation:ELECT_pr": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 13,
+   "dagilim": {
+    "CBLOF": 264,
+    "KNN": 99,
+    "IForest": 66,
+    "HBOS": 41,
+    "COPOD": 35,
+    "LOF": 27,
+    "ECOD": 27,
+    "LODA": 13,
+    "PCA": 13,
+    "COF": 9,
+    "OCSVM": 6,
+    "DeepSVDD": 4,
+    "SOD": 1
+   }
+  },
+  "validation:ELECT_roc": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 13,
+   "dagilim": {
+    "KNN": 212,
+    "CBLOF": 157,
+    "COPOD": 44,
+    "LOF": 44,
+    "IForest": 37,
+    "ECOD": 36,
+    "PCA": 20,
+    "HBOS": 16,
+    "OCSVM": 13,
+    "SOD": 9,
+    "LODA": 9,
+    "COF": 6,
+    "DeepSVDD": 2
+   }
+  },
+  "validation:MetaOD_pr": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 14,
+   "dagilim": {
+    "PCA": 117,
+    "OCSVM": 66,
+    "LODA": 66,
+    "CBLOF": 53,
+    "DAGMM": 52,
+    "KNN": 41,
+    "DeepSVDD": 39,
+    "LOF": 37,
+    "SOD": 27,
+    "COF": 26,
+    "HBOS": 25,
+    "COPOD": 20,
+    "ECOD": 18,
+    "IForest": 18
+   }
+  },
+  "validation:MetaOD_roc": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 14,
+   "dagilim": {
+    "PCA": 145,
+    "CBLOF": 91,
+    "OCSVM": 83,
+    "LOF": 71,
+    "KNN": 50,
+    "HBOS": 38,
+    "COF": 23,
+    "LODA": 21,
+    "SOD": 21,
+    "DeepSVDD": 17,
+    "COPOD": 17,
+    "DAGMM": 15,
+    "ECOD": 9,
+    "IForest": 4
+   }
+  },
+  "validation:R1-skor_pr": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 3,
+   "dagilim": {
+    "CBLOF": 586,
+    "IForest": 18,
+    "KNN": 1
+   }
+  },
+  "validation:R1-skor_roc": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 2,
+   "dagilim": {
+    "CBLOF": 406,
+    "KNN": 199
+   }
+  },
+  "validation:R1-sira_pr": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 2,
+   "dagilim": {
+    "KNN": 590,
+    "CBLOF": 15
+   }
+  },
+  "validation:R1-sira_roc": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 2,
+   "dagilim": {
+    "KNN": 580,
+    "CBLOF": 25
+   }
+  },
+  "validation:MetaEns": {
+   "n_secim_olayi": 605,
+   "farkli_secim": 305,
+   "dagilim": {
+    "CBLOF+COF": 32,
+    "CBLOF+COF+KNN": 23,
+    "CBLOF+LODA+KNN": 16,
+    "CBLOF+SOD": 11,
+    "CBLOF+DAGMM": 9,
+    "CBLOF+SOD+KNN": 9,
+    "CBLOF+LODA": 9,
+    "KNN+LOF": 7,
+    "CBLOF+DAGMM+KNN": 7,
+    "CBLOF+COF+LODA": 7,
+    "CBLOF+IForest": 6,
+    "KNN+COF": 6,
+    "COPOD+LODA": 6,
+    "CBLOF+COF+HBOS": 6,
+    "CBLOF+LOF": 6,
+    "HBOS+SOD+CBLOF": 5,
+    "CBLOF+DAGMM+LODA": 5,
+    "CBLOF+IForest+COF": 5,
+    "CBLOF+OCSVM+COF": 4,
+    "CBLOF+LOF+COF": 4,
+    "HBOS+LODA": 4,
+    "IForest+HBOS+CBLOF": 4,
+    "KNN+DAGMM+COF": 4,
+    "LOF+IForest+LODA": 4,
+    "CBLOF+KNN+COF": 4,
+    "CBLOF+KNN": 4,
+    "KNN+DAGMM+LOF": 4,
+    "KNN+DAGMM+SOD": 4,
+    "KNN+LODA": 4,
+    "CBLOF+HBOS": 4,
+    "CBLOF+COF+LOF": 4,
+    "CBLOF+LODA+COF": 4,
+    "CBLOF+IForest+LOF": 4,
+    "IForest+ECOD": 4,
+    "IForest+KNN+CBLOF": 3,
+    "LOF+KNN": 3,
+    "COPOD+CBLOF+LODA": 3,
+    "CBLOF+DeepSVDD+KNN": 3,
+    "CBLOF+LOF+KNN": 3,
+    "CBLOF+LOF+LODA": 3,
+    "IForest+LODA": 3,
+    "KNN+IForest+COF": 3,
+    "CBLOF+COPOD": 3,
+    "CBLOF+COF+IForest": 3,
+    "KNN+CBLOF": 3,
+    "KNN+ECOD+COF": 3,
+    "IForest+LODA+CBLOF": 3,
+    "KNN+LOF+COF": 3,
+    "KNN+IForest+CBLOF": 3,
+    "IForest+COF+CBLOF": 3,
+    "IForest+SOD": 3,
+    "ECOD+KNN": 3,
+    "KNN+COPOD": 3,
+    "ECOD+LODA": 3,
+    "HBOS+LOF+CBLOF": 3,
+    "KNN+OCSVM": 3,
+    "KNN+COF+SOD": 3,
+    "KNN+COF+CBLOF": 3,
+    "KNN+COF+LOF": 3,
+    "CBLOF+DAGMM+COF": 3,
+    "CBLOF+KNN+LODA": 2,
+    "KNN+LODA+CBLOF": 2,
+    "IForest+HBOS+KNN": 2,
+    "COPOD+COF+LODA": 2,
+    "IForest+HBOS": 2,
+    "LOF+DAGMM+LODA": 2,
+    "KNN+LODA+COF": 2,
+    "CBLOF+IForest+KNN": 2,
+    "KNN+HBOS+CBLOF": 2,
+    "IForest+DeepSVDD+CBLOF": 2,
+    "PCA+COF+CBLOF": 2,
+    "COPOD+DeepSVDD+COF": 2,
+    "CBLOF+SOD+COF": 2,
+    "HBOS+COF+KNN": 2,
+    "HBOS+COF+CBLOF": 2,
+    "CBLOF+DAGMM+SOD": 2,
+    "IForest+LOF+CBLOF": 2,
+    "CBLOF+COF+PCA": 2,
+    "CBLOF+OCSVM+KNN": 2,
+    "CBLOF+OCSVM": 2,
+    "IForest+CBLOF": 2,
+    "IForest+CBLOF+PCA": 2,
+    "PCA+CBLOF": 2,
+    "ECOD+LOF": 2,
+    "KNN+DAGMM": 2,
+    "COPOD+IForest": 2,
+    "CBLOF+OCSVM+PCA": 2,
+    "KNN+ECOD+LODA": 2,
+    "LODA+COF+LOF": 2,
+    "CBLOF+HBOS+COF": 2,
+    "CBLOF+LODA+LOF": 2,
+    "KNN+IForest": 2,
+    "CBLOF+ECOD": 2,
+    "CBLOF+COF+SOD": 2,
+    "CBLOF+COF+DeepSVDD": 2,
+    "COPOD+CBLOF": 2,
+    "LOF+KNN+CBLOF": 2,
+    "IForest+COF": 2,
+    "KNN+SOD": 2,
+    "IForest+SOD+CBLOF": 2,
+    "HBOS+DAGMM": 2,
+    "LODA+DAGMM": 2,
+    "IForest+COPOD+PCA": 2,
+    "ECOD+OCSVM": 1,
+    "HBOS+OCSVM": 1,
+    "IForest+PCA+KNN": 1,
+    "COPOD+LOF+COF": 1,
+    "COPOD+LODA+CBLOF": 1,
+    "OCSVM+CBLOF+PCA": 1,
+    "IForest+COF+LODA": 1,
+    "LODA+DAGMM+SOD": 1,
+    "LODA+IForest+CBLOF": 1,
+    "COPOD+DAGMM+LODA": 1,
+    "DeepSVDD+DAGMM+KNN": 1,
+    "ECOD+LODA+CBLOF": 1,
+    "ECOD+LODA+KNN": 1,
+    "COPOD+CBLOF+KNN": 1,
+    "CBLOF+DAGMM+ECOD": 1,
+    "COPOD+COF+ECOD": 1,
+    "CBLOF+DAGMM+HBOS": 1,
+    "HBOS+COF+ECOD": 1,
+    "CBLOF+LOF+ECOD": 1,
+    "LOF+LODA+IForest": 1,
+    "LOF+HBOS+LODA+IForest": 1,
+    "KNN+LODA+IForest": 1,
+    "HBOS+LODA+IForest": 1,
+    "IForest+LODA+KNN": 1,
+    "KNN+HBOS+COF": 1,
+    "HBOS+COPOD+IForest": 1,
+    "IForest+OCSVM+COF": 1,
+    "LOF+OCSVM+COF": 1,
+    "CBLOF+HBOS+IForest": 1,
+    "ECOD+CBLOF": 1,
+    "IForest+ECOD+CBLOF": 1,
+    "IForest+CBLOF+KNN+COF": 1,
+    "CBLOF+DAGMM+LOF": 1,
+    "LOF+SOD": 1,
+    "ECOD+HBOS": 1,
+    "KNN+ECOD+COF+CBLOF": 1,
+    "IForest+SOD+COF": 1,
+    "LODA+KNN+COF+CBLOF": 1,
+    "CBLOF+IForest+COF+PCA": 1,
+    "ECOD+DeepSVDD+KNN": 1,
+    "HBOS+SOD+COF": 1,
+    "HBOS+PCA+KNN+COF": 1,
+    "CBLOF+OCSVM+COF+PCA": 1,
+    "LOF+DeepSVDD+KNN": 1,
+    "IForest+KNN": 1,
+    "IForest+LOF+KNN": 1,
+    "HBOS+LODA+CBLOF": 1,
+    "IForest+DAGMM+KNN": 1,
+    "HBOS+SOD+KNN": 1,
+    "COPOD+COF+DAGMM": 1,
+    "LOF+LODA+DAGMM": 1,
+    "LOF+DAGMM+COF": 1,
+    "HBOS+DAGMM+CBLOF": 1,
+    "ECOD+LODA+COF": 1,
+    "IForest+ECOD+COF+LOF": 1,
+    "CBLOF+HBOS+LOF+COF+PCA": 1,
+    "ECOD+SOD+PCA": 1,
+    "HBOS+COF+CBLOF+KNN+PCA": 1,
+    "IForest+DeepSVDD+KNN": 1,
+    "CBLOF+DeepSVDD+LODA": 1,
+    "COPOD+LOF+LODA": 1,
+    "KNN+LODA+LOF": 1,
+    "CBLOF+HBOS+DAGMM": 1,
+    "KNN+HBOS+LOF": 1,
+    "CBLOF+COPOD+KNN": 1,
+    "LOF+HBOS+SOD": 1,
+    "KNN+HBOS+LODA+COF+CBLOF+SOD+DeepSVDD+LOF": 1,
+    "CBLOF+IForest+LODA+KNN": 1,
+    "LOF+HBOS+SOD+COF": 1,
+    "CBLOF+SOD+KNN+LODA+LOF+COF": 1,
+    "ECOD+CBLOF+PCA": 1,
+    "IForest+LODA+COF": 1,
+    "KNN+HBOS+LOF+COF": 1,
+    "CBLOF+LOF+SOD": 1,
+    "COF+DAGMM+LOF": 1,
+    "CBLOF+LOF+PCA": 1,
+    "CBLOF+SOD+COF+LOF": 1,
+    "IForest+KNN+PCA": 1,
+    "ECOD+CBLOF+LOF": 1,
+    "DeepSVDD+LOF+COF": 1,
+    "KNN+DeepSVDD+COF": 1,
+    "OCSVM+LODA+CBLOF": 1,
+    "COPOD+LOF+CBLOF": 1,
+    "IForest+ECOD+KNN": 1,
+    "HBOS+CBLOF+KNN": 1,
+    "CBLOF+PCA": 1,
+    "KNN+ECOD": 1,
+    "IForest+OCSVM+PCA": 1,
+    "COF+SOD": 1,
+    "IForest+ECOD+COF": 1,
+    "LODA+HBOS": 1,
+    "ECOD+CBLOF+KNN": 1,
+    "HBOS+CBLOF": 1,
+    "ECOD+OCSVM+CBLOF": 1,
+    "LOF+DAGMM": 1,
+    "HBOS+KNN": 1,
+    "HBOS+COF": 1,
+    "KNN+COF+DAGMM": 1,
+    "CBLOF+COF+COPOD": 1,
+    "COF+LODA+HBOS": 1,
+    "KNN+IForest+LODA": 1,
+    "COPOD+COF+CBLOF": 1,
+    "COF+LODA+SOD": 1,
+    "LOF+COPOD+LODA": 1,
+    "CBLOF+IForest+LODA": 1,
+    "KNN+IForest+HBOS": 1,
+    "KNN+IForest+LODA+COF": 1,
+    "KNN+CBLOF+LOF": 1,
+    "DeepSVDD+COPOD+LODA": 1,
+    "KNN+OCSVM+COF+CBLOF": 1,
+    "COF+LODA+IForest": 1,
+    "HBOS+DeepSVDD+IForest": 1,
+    "IForest+CBLOF+LOF": 1,
+    "PCA+IForest+KNN": 1,
+    "COF+HBOS": 1,
+    "KNN+DAGMM+IForest": 1,
+    "LOF+ECOD+COF": 1,
+    "CBLOF+LODA+COF+KNN": 1,
+    "LOF+LODA": 1,
+    "CBLOF+ECOD+LODA": 1,
+    "COPOD+OCSVM+COF": 1,
+    "KNN+LOF+LODA": 1,
+    "KNN+CBLOF+COF": 1,
+    "CBLOF+ECOD+KNN": 1,
+    "CBLOF+DAGMM+COF+KNN": 1,
+    "CBLOF+LODA+SOD": 1,
+    "HBOS+COF+LODA": 1,
+    "KNN+LODA+CBLOF+LOF+PCA": 1,
+    "PCA+DeepSVDD+COF+LOF": 1,
+    "KNN+LOF+CBLOF": 1,
+    "CBLOF+HBOS+COF+KNN": 1,
+    "COPOD+HBOS": 1,
+    "COPOD+SOD+LODA": 1,
+    "COPOD+COF+LOF+LODA": 1,
+    "LODA+SOD+PCA": 1,
+    "PCA+OCSVM+CBLOF": 1,
+    "COF+HBOS+LODA": 1,
+    "LODA+COF": 1,
+    "LOF+OCSVM": 1,
+    "CBLOF+DeepSVDD+COF": 1,
+    "COF+ECOD": 1,
+    "COF+DAGMM+DeepSVDD": 1,
+    "KNN+COF+LODA": 1,
+    "ECOD+COF+SOD+CBLOF+LODA+KNN+LOF": 1,
+    "KNN+LODA+DeepSVDD+COF": 1,
+    "CBLOF+COPOD+LOF": 1,
+    "CBLOF+DeepSVDD+COF+KNN": 1,
+    "PCA+COF+KNN": 1,
+    "IForest+CBLOF+KNN": 1,
+    "LODA+KNN+PCA": 1,
+    "ECOD+KNN+CBLOF": 1,
+    "ECOD+COF+KNN": 1,
+    "CBLOF+HBOS+LOF": 1,
+    "KNN+DeepSVDD+CBLOF": 1,
+    "HBOS+PCA+LODA": 1,
+    "CBLOF+OCSVM+LOF+KNN+LODA+COF+DeepSVDD+PCA": 1,
+    "PCA+COPOD+COF": 1,
+    "CBLOF+LOF+DAGMM": 1,
+    "COPOD+CBLOF+COF": 1,
+    "CBLOF+KNN+DeepSVDD": 1,
+    "CBLOF+DeepSVDD+DAGMM": 1,
+    "CBLOF+SOD+DAGMM": 1,
+    "OCSVM+HBOS": 1,
+    "HBOS+LODA+LOF": 1,
+    "COPOD+SOD+CBLOF": 1,
+    "HBOS+LOF+KNN": 1,
+    "ECOD+HBOS+KNN": 1,
+    "OCSVM+CBLOF": 1,
+    "IForest+COF+SOD": 1,
+    "PCA+DAGMM+CBLOF": 1,
+    "PCA+LODA+LOF": 1,
+    "COPOD+KNN+CBLOF": 1,
+    "CBLOF+DeepSVDD+LOF": 1,
+    "HBOS+OCSVM+PCA": 1,
+    "IForest+SOD+KNN": 1,
+    "HBOS+DeepSVDD": 1,
+    "LODA+SOD": 1,
+    "SOD+DAGMM": 1,
+    "LODA+DeepSVDD+LOF": 1,
+    "CBLOF+LOF+IForest": 1,
+    "LOF+IForest+KNN": 1,
+    "OCSVM+HBOS+SOD": 1,
+    "CBLOF+DAGMM+IForest": 1,
+    "DeepSVDD+LODA+SOD": 1,
+    "IForest+DeepSVDD+SOD": 1,
+    "LOF+COF+DeepSVDD": 1,
+    "COPOD+LODA+IForest": 1,
+    "HBOS+LODA+KNN": 1,
+    "ECOD+LODA+IForest": 1,
+    "KNN+HBOS+IForest": 1,
+    "IForest+PCA": 1,
+    "OCSVM+COF+KNN": 1,
+    "KNN+DeepSVDD": 1,
+    "ECOD+SOD": 1,
+    "HBOS+LODA+DAGMM": 1,
+    "IForest+DAGMM": 1,
+    "COPOD+DAGMM": 1,
+    "KNN+IForest+DAGMM": 1,
+    "PCA+DAGMM": 1,
+    "PCA+KNN+LOF": 1,
+    "IForest+PCA+LOF": 1,
+    "ECOD+OCSVM+LOF": 1
+   },
+   "uye_frekansi": {
+    "CBLOF": 360,
+    "KNN": 235,
+    "COF": 224,
+    "LODA": 152,
+    "IForest": 124,
+    "LOF": 119,
+    "HBOS": 87,
+    "DAGMM": 75,
+    "SOD": 73,
+    "ECOD": 52,
+    "COPOD": 50,
+    "PCA": 42,
+    "DeepSVDD": 35,
+    "OCSVM": 33
+   },
+   "ort_topluluk_boyu": 2.7454545454545456
+  },
+  "test:ELECT_pr": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 11,
+   "dagilim": {
+    "CBLOF": 108,
+    "IForest": 68,
+    "COPOD": 32,
+    "HBOS": 23,
+    "ECOD": 23,
+    "KNN": 19,
+    "PCA": 12,
+    "LOF": 6,
+    "OCSVM": 4,
+    "LODA": 3,
+    "COF": 2
+   }
+  },
+  "test:ELECT_roc": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 11,
+   "dagilim": {
+    "CBLOF": 101,
+    "KNN": 53,
+    "COPOD": 36,
+    "IForest": 29,
+    "ECOD": 25,
+    "PCA": 19,
+    "OCSVM": 14,
+    "HBOS": 9,
+    "LOF": 7,
+    "LODA": 6,
+    "COF": 1
+   }
+  },
+  "test:MetaOD_pr": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 14,
+   "dagilim": {
+    "PCA": 54,
+    "CBLOF": 46,
+    "OCSVM": 40,
+    "IForest": 28,
+    "ECOD": 26,
+    "HBOS": 24,
+    "LODA": 18,
+    "COF": 17,
+    "COPOD": 13,
+    "DeepSVDD": 11,
+    "KNN": 10,
+    "LOF": 5,
+    "DAGMM": 5,
+    "SOD": 3
+   }
+  },
+  "test:MetaOD_roc": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 13,
+   "dagilim": {
+    "PCA": 115,
+    "OCSVM": 63,
+    "LOF": 39,
+    "HBOS": 23,
+    "COF": 17,
+    "CBLOF": 11,
+    "DAGMM": 11,
+    "COPOD": 6,
+    "KNN": 4,
+    "ECOD": 4,
+    "SOD": 3,
+    "DeepSVDD": 3,
+    "LODA": 1
+   }
+  },
+  "test:R1-skor_pr": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 1,
+   "dagilim": {
+    "CBLOF": 300
+   }
+  },
+  "test:R1-skor_roc": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 2,
+   "dagilim": {
+    "CBLOF": 180,
+    "KNN": 120
+   }
+  },
+  "test:MetaEns": {
+   "n_secim_olayi": 300,
+   "farkli_secim": 188,
+   "dagilim": {
+    "CBLOF+KNN": 9,
+    "CBLOF+LODA+KNN": 7,
+    "IForest+HBOS+CBLOF": 7,
+    "CBLOF+HBOS": 6,
+    "IForest+ECOD": 5,
+    "CBLOF+HBOS+KNN": 5,
+    "COPOD+CBLOF": 4,
+    "IForest+OCSVM+CBLOF": 4,
+    "CBLOF+OCSVM": 4,
+    "IForest+ECOD+CBLOF": 4,
+    "CBLOF+DAGMM+COF": 4,
+    "CBLOF+LOF+COF": 4,
+    "CBLOF+LOF+KNN": 4,
+    "COPOD+KNN+CBLOF": 3,
+    "IForest+DeepSVDD+CBLOF": 3,
+    "COPOD+LODA+CBLOF": 3,
+    "HBOS+CBLOF+KNN": 3,
+    "IForest+CBLOF": 3,
+    "HBOS+COPOD": 3,
+    "IForest+HBOS": 3,
+    "CBLOF+DAGMM+LOF": 3,
+    "KNN+LODA+COF": 3,
+    "CBLOF+LODA+PCA": 3,
+    "CBLOF+SOD+KNN": 3,
+    "IForest+CBLOF+KNN": 2,
+    "HBOS+LODA+COF": 2,
+    "CBLOF+COF": 2,
+    "COPOD+OCSVM+CBLOF": 2,
+    "IForest+LODA+CBLOF": 2,
+    "IForest+COF": 2,
+    "ECOD+CBLOF": 2,
+    "ECOD+OCSVM": 2,
+    "CBLOF+HBOS+COF": 2,
+    "HBOS+LODA+CBLOF": 2,
+    "CBLOF+KNN+COF": 2,
+    "IForest+CBLOF+LOF": 2,
+    "ECOD+HBOS": 2,
+    "IForest+COF+CBLOF": 2,
+    "CBLOF+DeepSVDD+COF": 2,
+    "CBLOF+COF+PCA": 2,
+    "KNN+COF+CBLOF": 2,
+    "COPOD+LODA+COF": 2,
+    "ECOD+LOF": 2,
+    "CBLOF+COF+LOF": 2,
+    "CBLOF+OCSVM+KNN": 2,
+    "CBLOF+LODA+COF": 2,
+    "CBLOF+DeepSVDD": 2,
+    "HBOS+CBLOF": 2,
+    "KNN+OCSVM": 2,
+    "IForest+COPOD": 2,
+    "CBLOF+IForest+LOF": 2,
+    "COPOD+KNN+LOF+CBLOF": 2,
+    "HBOS+IForest": 2,
+    "CBLOF+PCA": 2,
+    "CBLOF+DAGMM": 2,
+    "CBLOF+IForest": 2,
+    "CBLOF+OCSVM+COF": 2,
+    "ECOD+COPOD": 2,
+    "IForest+ECOD+LOF": 2,
+    "IForest+DAGMM": 2,
+    "IForest+DeepSVDD+KNN": 1,
+    "CBLOF+DeepSVDD+COF+PCA": 1,
+    "CBLOF+LOF": 1,
+    "OCSVM+LOF+KNN": 1,
+    "IForest+KNN": 1,
+    "PCA+IForest+CBLOF": 1,
+    "CBLOF+LOF+KNN+COF+PCA": 1,
+    "HBOS+OCSVM+CBLOF": 1,
+    "IForest+KNN+CBLOF": 1,
+    "LOF+OCSVM+COF": 1,
+    "CBLOF+DeepSVDD+OCSVM": 1,
+    "PCA+LOF": 1,
+    "CBLOF+DAGMM+KNN": 1,
+    "COPOD+COF": 1,
+    "CBLOF+OCSVM+COF+KNN+PCA": 1,
+    "CBLOF+COPOD+PCA": 1,
+    "IForest+CBLOF+PCA": 1,
+    "ECOD+CBLOF+KNN": 1,
+    "COPOD+COF+KNN": 1,
+    "COPOD+DAGMM+CBLOF": 1,
+    "KNN+COPOD+LOF+PCA": 1,
+    "IForest+LODA+LOF+CBLOF": 1,
+    "CBLOF+LODA+LOF+COF": 1,
+    "KNN+DeepSVDD+COF": 1,
+    "HBOS+DeepSVDD+CBLOF": 1,
+    "HBOS+LODA+COF+CBLOF+LOF+DeepSVDD": 1,
+    "IForest+LODA+CBLOF+LOF": 1,
+    "CBLOF+OCSVM+PCA": 1,
+    "ECOD+LODA": 1,
+    "ECOD+DAGMM": 1,
+    "ECOD+IForest": 1,
+    "ECOD+SOD+CBLOF": 1,
+    "IForest+DeepSVDD+LOF": 1,
+    "ECOD+CBLOF+DeepSVDD": 1,
+    "COPOD+CBLOF+PCA": 1,
+    "IForest+LODA+PCA": 1,
+    "CBLOF+COF+IForest": 1,
+    "IForest+PCA": 1,
+    "KNN+DAGMM+COF+PCA": 1,
+    "COF+DAGMM+LOF": 1,
+    "CBLOF+LOF+COF+PCA": 1,
+    "IForest+SOD": 1,
+    "ECOD+HBOS+PCA": 1,
+    "ECOD+SOD+PCA": 1,
+    "ECOD+SOD+LOF+CBLOF": 1,
+    "COPOD+DAGMM+LOF+KNN": 1,
+    "LOF+SOD+KNN": 1,
+    "COPOD+CBLOF+LOF": 1,
+    "LOF+IForest+KNN": 1,
+    "HBOS+KNN+LOF": 1,
+    "KNN+SOD+CBLOF": 1,
+    "CBLOF+KNN+LOF": 1,
+    "LODA+HBOS+LOF": 1,
+    "KNN+LODA": 1,
+    "IForest+OCSVM": 1,
+    "COPOD+DAGMM+LOF": 1,
+    "COPOD+COF+CBLOF": 1,
+    "COPOD+HBOS+PCA": 1,
+    "IForest+HBOS+KNN": 1,
+    "LODA+IForest+CBLOF": 1,
+    "CBLOF+HBOS+PCA": 1,
+    "IForest+SOD+KNN": 1,
+    "CBLOF+COPOD+KNN": 1,
+    "HBOS+ECOD+CBLOF": 1,
+    "ECOD+CBLOF+PCA": 1,
+    "KNN+ECOD+COF": 1,
+    "CBLOF+ECOD+KNN": 1,
+    "IForest+ECOD+KNN": 1,
+    "COPOD+ECOD": 1,
+    "COF+HBOS+LOF": 1,
+    "CBLOF+COPOD+COF": 1,
+    "KNN+LOF": 1,
+    "CBLOF+IForest+KNN": 1,
+    "KNN+COF+LOF": 1,
+    "KNN+CBLOF+LOF": 1,
+    "COPOD+SOD+CBLOF": 1,
+    "CBLOF+IForest+PCA": 1,
+    "IForest+DeepSVDD+COF+KNN+CBLOF": 1,
+    "LOF+CBLOF+COF": 1,
+    "CBLOF+LODA": 1,
+    "IForest+OCSVM+LOF+CBLOF": 1,
+    "COPOD+HBOS+CBLOF": 1,
+    "IForest+COPOD+CBLOF": 1,
+    "PCA+IForest": 1,
+    "CBLOF+DeepSVDD+LOF": 1,
+    "IForest+ECOD+PCA": 1,
+    "CBLOF+HBOS+LOF": 1,
+    "LODA+KNN": 1,
+    "IForest+LODA+KNN": 1,
+    "PCA+COPOD": 1,
+    "CBLOF+DAGMM+PCA": 1,
+    "OCSVM+HBOS+COF+CBLOF+KNN+PCA": 1,
+    "LOF+COF+CBLOF": 1,
+    "COPOD+HBOS": 1,
+    "OCSVM+ECOD+CBLOF": 1,
+    "KNN+OCSVM+COF": 1,
+    "HBOS+COF+CBLOF+LOF": 1,
+    "COPOD+LODA": 1,
+    "CBLOF+SOD+LOF+KNN": 1,
+    "ECOD+KNN+CBLOF": 1,
+    "CBLOF+SOD+COF": 1,
+    "KNN+ECOD+LOF": 1,
+    "HBOS+CBLOF+LOF": 1,
+    "COPOD+IForest+KNN": 1,
+    "OCSVM+LODA+CBLOF": 1,
+    "LOF+SOD+COF": 1,
+    "PCA+LOF+CBLOF": 1,
+    "ECOD+SOD": 1,
+    "CBLOF+COF+KNN": 1,
+    "IForest+OCSVM+COF": 1,
+    "PCA+HBOS+KNN": 1,
+    "CBLOF+SOD": 1,
+    "PCA+LOF+KNN": 1,
+    "PCA+ECOD+COF": 1,
+    "IForest+KNN+PCA": 1,
+    "PCA+DAGMM+KNN": 1,
+    "HBOS+ECOD+KNN": 1,
+    "ECOD+IForest+LOF": 1,
+    "CBLOF+IForest+COF": 1,
+    "IForest+HBOS+LOF": 1,
+    "PCA+CBLOF": 1,
+    "PCA+IForest+COF": 1,
+    "KNN+LODA+CBLOF": 1,
+    "IForest+LODA+COF": 1,
+    "CBLOF+ECOD+LOF": 1,
+    "PCA+CBLOF+LOF": 1,
+    "HBOS+DAGMM+LOF": 1,
+    "COPOD+KNN": 1
+   },
+   "uye_frekansi": {
+    "CBLOF": 200,
+    "KNN": 95,
+    "IForest": 86,
+    "COF": 69,
+    "LOF": 66,
+    "HBOS": 60,
+    "COPOD": 45,
+    "ECOD": 45,
+    "LODA": 42,
+    "PCA": 41,
+    "OCSVM": 31,
+    "DAGMM": 21,
+    "DeepSVDD": 17,
+    "SOD": 16
+   },
+   "ort_topluluk_boyu": 2.78
+  }
+ },
+ "isaretli_set_katkisi": {
+  "R10_corn": {
+   "H04_eksi_SabitIF_aucpr": 18.506770214058168,
+   "H04_eksi_SabitIF_aucroc": 0.9540999999999968,
+   "60_set_ortalamasina_katkisi_aucpr": 0.3084461702343028
+  },
+  "ecoli": {
+   "H04_eksi_SabitIF_aucpr": 11.773361442479084,
+   "H04_eksi_SabitIF_aucroc": 1.156499999999994,
+   "60_set_ortalamasina_katkisi_aucpr": 0.19622269070798473
+  },
+  "ozet": {
+   "tum_60": -0.5686055110448809,
+   "isaretli_haric_58": -1.1102838330901743,
+   "iki_setin_toplam_katkisi": 0.5416783220452934,
+   "test_tahlil_json_tum": -0.5686055110448807,
+   "test_tahlil_json_isaretli_haric": -1.110283833090174,
+   "tanim": "set düzeyi Δ = H04 − SabitIF (5 seed ortalaması); 60-set ortalaması = seed düzeyi Δ̄ (eksiksiz set × seed)"
+  }
+ },
+ "test_en_buyuk_kayiplar_aucpr": {
+  "odd_NetworkTrafficAnomalies": -19.797,
+  "odd_TreeUsage": -9.39,
+  "odd_DoctorVisits": -8.505,
+  "odd_ChemicalReactionAnalysis": -8.132,
+  "odd_EcoregionSoil": -7.6,
+  "arrhythmia": -7.29
+ },
+ "ikincil_holm_t": {
+  "aucpr": {
+   "MetaEns": {
+    "t_p": 0.5169830304542882,
+    "holm_t": 0.5169830304542882,
+    "holm_wilcoxon_json": 0.532629161831665
+   },
+   "ELECT": {
+    "t_p": 0.009671446690964165,
+    "holm_t": 0.03868578676385666,
+    "holm_wilcoxon_json": 0.9823803041798845
+   },
+   "MetaOD": {
+    "t_p": 0.034960507974531624,
+    "holm_t": 0.10488152392359487,
+    "holm_wilcoxon_json": 0.7226546865513725
+   },
+   "R1-skor": {
+    "t_p": 0.0759894472714463,
+    "holm_t": 0.1519788945428926,
+    "holm_wilcoxon_json": 0.532629161831665
+   }
+  },
+  "aucroc": {
+   "MetaEns": {
+    "t_p": 0.012207726605006046,
+    "holm_t": 0.036623179815018135,
+    "holm_wilcoxon_json": 0.04767306229231091
+   },
+   "ELECT": {
+    "t_p": 0.013720433650748402,
+    "holm_t": 0.036623179815018135,
+    "holm_wilcoxon_json": 0.04080038184627674
+   },
+   "MetaOD": {
+    "t_p": 0.004504178460264165,
+    "holm_t": 0.01801671384105666,
+    "holm_wilcoxon_json": 0.00011589270728850014
+   },
+   "R1-skor": {
+    "t_p": 0.02315713192796143,
+    "holm_t": 0.036623179815018135,
+    "holm_wilcoxon_json": 0.006426313227646153
+   }
+  }
+ },
+ "siralar_8_kol": {
+  "val_aucpr": {
+   "sira": [
+    [
+     "H04",
+     36.244
+    ],
+    [
+     "ENS-z",
+     36.041
+    ],
+    [
+     "z_hızlı4",
+     35.973
+    ],
+    [
+     "SabitIF",
+     34.924
+    ],
+    [
+     "R1-skor",
+     34.559
+    ],
+    [
+     "ELECT",
+     33.547
+    ],
+    [
+     "MetaEns",
+     33.159
+    ],
+    [
+     "MetaOD",
+     31.825
+    ]
+   ],
+   "aralik": 4.419639999999994
+  },
+  "val_aucroc": {
+   "sira": [
+    [
+     "ENS-z",
+     75.361
+    ],
+    [
+     "H04",
+     75.001
+    ],
+    [
+     "MetaEns",
+     73.934
+    ],
+    [
+     "SabitIF",
+     73.695
+    ],
+    [
+     "z_hızlı4",
+     73.253
+    ],
+    [
+     "ELECT",
+     72.955
+    ],
+    [
+     "R1-skor",
+     71.536
+    ],
+    [
+     "MetaOD",
+     69.393
+    ]
+   ],
+   "aralik": 5.967740000000006
+  },
+  "test_aucpr": {
+   "sira": [
+    [
+     "ELECT",
+     21.754
+    ],
+    [
+     "SabitIF",
+     21.435
+    ],
+    [
+     "z_hızlı4",
+     21.293
+    ],
+    [
+     "H04",
+     20.866
+    ],
+    [
+     "ENS-z",
+     20.851
+    ],
+    [
+     "MetaEns",
+     20.687
+    ],
+    [
+     "R1-skor",
+     20.219
+    ],
+    [
+     "MetaOD",
+     19.874
+    ]
+   ],
+   "aralik": 1.8802199999999942
+  },
+  "test_aucroc": {
+   "sira": [
+    [
+     "z_hızlı4",
+     69.035
+    ],
+    [
+     "ENS-z",
+     68.809
+    ],
+    [
+     "H04",
+     68.793
+    ],
+    [
+     "SabitIF",
+     67.859
+    ],
+    [
+     "MetaEns",
+     67.284
+    ],
+    [
+     "ELECT",
+     66.111
+    ],
+    [
+     "MetaOD",
+     64.308
+    ],
+    [
+     "R1-skor",
+     63.698
+    ]
+   ],
+   "aralik": 5.337000000000003
+  }
+ },
+ "ELECT_eksi_SabitIF_test_aucpr": {
+  "delta": 0.3200000000000003,
+  "SabitIF_regret_D4": 10.06,
+  "kahin_acigi_payi": 0.03180914512922468
+ },
+ "harici_karakter": {
+  "ODDS/DAMI/ADRepo/OpenML": {
+   "k": 12,
+   "medyan_d": 40.5,
+   "medyan_n": 2028.5,
+   "medyan_oran": 0.02825,
+   "medyan_test_anomali_seed_ort": 15.5
+  },
+  "OddBench": {
+   "k": 48,
+   "medyan_d": 5.0,
+   "medyan_n": 9723.5,
+   "medyan_oran": 0.0457,
+   "medyan_test_anomali_seed_ort": 60.5
+  },
+  "test_anomali_seedler_arasi_ayni": false
+ },
+ "R1skor_roc_test_seed": {
+  "1": 59.542,
+  "2": 65.776,
+  "3": 66.031,
+  "4": 67.569,
+  "5": 59.571
+ },
+ "kaynak_haritasi": [
+  {
+   "anahtar": "val_aucpr_farkli_kazanan",
+   "deger": 14,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "kazanan tanımı; makale/kazanan_dagilimi_val.csv",
+   "belgedeki_deger": 14,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_aucpr_IForest_en_iyi_birim_esdahil",
+   "deger": 6,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "eş-kazanan dahil",
+   "belgedeki_deger": 6,
+   "eslesme": true,
+   "not": "karar.md 6'sı eşitlikli 2 birimi (Lymphography 6'lı eşitlik AUCPR=100; WBC IForest=OCSVM) içerir"
+  },
+  {
+   "anahtar": "val_aucpr_IForest_tek_basina",
+   "deger": 4,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "eşitliksiz (tek başına) en iyi",
+   "belgedeki_deger": null,
+   "eslesme": null,
+   "not": "makalede '4 birimde tek başına, 2'sinde eşitlikle (toplam 6)' yazılmalı"
+  },
+  {
+   "anahtar": "val_aucpr_kazanan_KNN_tek_basina",
+   "deger": 8,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 8,
+   "eslesme": true,
+   "not": "eş dahil 9; karar.md bu detektörlerde tek-başına sayımı, IForest'te eş-dahil sayımı kullanmış (karışık tanım)"
+  },
+  {
+   "anahtar": "val_aucpr_kazanan_LOF_tek_basina",
+   "deger": 7,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 7,
+   "eslesme": true,
+   "not": "eş dahil 8; karar.md bu detektörlerde tek-başına sayımı, IForest'te eş-dahil sayımı kullanmış (karışık tanım)"
+  },
+  {
+   "anahtar": "val_aucpr_kazanan_CBLOF_tek_basina",
+   "deger": 6,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 6,
+   "eslesme": true,
+   "not": "eş dahil 8; karar.md bu detektörlerde tek-başına sayımı, IForest'te eş-dahil sayımı kullanmış (karışık tanım)"
+  },
+  {
+   "anahtar": "test_aucpr_farkli_kazanan",
+   "deger": 13,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "kazanan tanımı; makale/kazanan_dagilimi_test.csv",
+   "belgedeki_deger": 13,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_IForest_en_iyi_set",
+   "deger": 2,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "eş-kazanan dahil",
+   "belgedeki_deger": 2,
+   "eslesme": true,
+   "not": "tek başına 2"
+  },
+  {
+   "anahtar": "test_aucpr_kazanan_ECOD_tek_basina",
+   "deger": 8,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 8,
+   "eslesme": true,
+   "not": "eş dahil 8 (tek eşitlik: odd_NetworkTrafficAnomalies PCA=OCSVM=100)"
+  },
+  {
+   "anahtar": "test_aucpr_kazanan_CBLOF_tek_basina",
+   "deger": 7,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 7,
+   "eslesme": true,
+   "not": "eş dahil 7 (tek eşitlik: odd_NetworkTrafficAnomalies PCA=OCSVM=100)"
+  },
+  {
+   "anahtar": "test_aucpr_kazanan_OCSVM_tek_basina",
+   "deger": 6,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 6,
+   "eslesme": true,
+   "not": "eş dahil 7 (tek eşitlik: odd_NetworkTrafficAnomalies PCA=OCSVM=100)"
+  },
+  {
+   "anahtar": "test_aucpr_kazanan_HBOS_tek_basina",
+   "deger": 6,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 6,
+   "eslesme": true,
+   "not": "eş dahil 6 (tek eşitlik: odd_NetworkTrafficAnomalies PCA=OCSVM=100)"
+  },
+  {
+   "anahtar": "test_aucpr_kazanan_DAGMM_tek_basina",
+   "deger": 5,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "tek başına kazanan",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": "eş dahil 5 (tek eşitlik: odd_NetworkTrafficAnomalies PCA=OCSVM=100)"
+  },
+  {
+   "anahtar": "val_aucpr_IForest_detektor_ortalama_sirasi",
+   "deger": 1,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "14 detektör ortalaması içinde sıra",
+   "belgedeki_deger": 1,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_aucroc_IForest_detektor_ortalama_sirasi",
+   "deger": 2,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "14 detektör ortalaması içinde sıra",
+   "belgedeki_deger": null,
+   "eslesme": null,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_IForest_detektor_ortalama_sirasi",
+   "deger": 1,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "14 detektör ortalaması içinde sıra",
+   "belgedeki_deger": 1,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucroc_IForest_detektor_ortalama_sirasi",
+   "deger": 4,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "14 detektör ortalaması içinde sıra",
+   "belgedeki_deger": null,
+   "eslesme": null,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_LOF",
+   "deger": 14.6174,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 14.62,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_SOD",
+   "deger": 14.9505,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 14.95,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_KNN",
+   "deger": 16.3217,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 16.32,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_IForest",
+   "deger": 21.4349,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 21.43,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_ECOD",
+   "deger": 21.3833,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 21.38,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_OCSVM",
+   "deger": 21.2981,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 21.3,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_aucpr_detektor_ort_PCA",
+   "deger": 21.209,
+   "kaynak_dosya": "sonuclar/havuz_harici/birim_matrisi.csv",
+   "konum": "detektör ortalaması (hücre ort.)",
+   "belgedeki_deger": 21.21,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_aucpr_detektor_ort_IForest",
+   "deger": 34.9237,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "detektör ortalaması",
+   "belgedeki_deger": 34.92,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_CBLOF",
+   "deger": 108,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 108,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_IForest",
+   "deger": 68,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 68,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_COPOD",
+   "deger": 32,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 32,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_ECOD",
+   "deger": 23,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 23,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_HBOS",
+   "deger": 23,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 23,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_secim_KNN",
+   "deger": 19,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı (300 olay)",
+   "belgedeki_deger": 19,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_pr_IForest_CBLOF_orani",
+   "deger": 0.5866666666666667,
+   "kaynak_dosya": "runs/*_ELECT_pr-test_s1..5/secimler.csv",
+   "konum": "(CBLOF+IForest)/300",
+   "belgedeki_deger": 0.59,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_R1skor_pr_CBLOF",
+   "deger": 300,
+   "kaynak_dosya": "runs/*_R1-skor_pr-test_s1..5/secimler.csv",
+   "konum": "secim sayımı",
+   "belgedeki_deger": 300,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "R10_corn_H04_eksi_IF_aucpr",
+   "deger": 18.506770214058168,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": 18.5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "ecoli_H04_eksi_IF_aucpr",
+   "deger": 11.773361442479084,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": 11.8,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_H04_eksi_IF_aucpr_isaretli_haric",
+   "deger": -1.1102838330901743,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "58 set ortalaması",
+   "belgedeki_deger": -1.11,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_odd_NetworkTrafficAnomalies",
+   "deger": -19.7967,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -19.8,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_odd_TreeUsage",
+   "deger": -9.3902,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -9.4,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_odd_DoctorVisits",
+   "deger": -8.504799999999996,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -8.5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_odd_ChemicalReactionAnalysis",
+   "deger": -8.132199999999997,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -8.1,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_odd_EcoregionSoil",
+   "deger": -7.600300000000004,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -7.6,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_kayip_arrhythmia",
+   "deger": -7.289699999999996,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "H04_aucpr − SabitIF_aucpr",
+   "belgedeki_deger": -7.3,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "odd_NetworkTrafficAnomalies_d",
+   "deger": 3,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv",
+   "konum": "d",
+   "belgedeki_deger": 3,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_MetaEns_aucpr_holm_t",
+   "deger": 0.5169830304542882,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucpr.MetaEns.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.52,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_ELECT_aucpr_holm_t",
+   "deger": 0.03868578676385666,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucpr.ELECT.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.039,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_MetaOD_aucpr_holm_t",
+   "deger": 0.10488152392359487,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucpr.MetaOD.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.105,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_R1-skor_aucpr_holm_t",
+   "deger": 0.1519788945428926,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucpr.R1-skor.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.152,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_MetaEns_aucroc_holm_t",
+   "deger": 0.036623179815018135,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.MetaEns.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.037,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_ELECT_aucroc_holm_t",
+   "deger": 0.036623179815018135,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.ELECT.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.037,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_MetaOD_aucroc_holm_t",
+   "deger": 0.01801671384105666,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.MetaOD.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.018,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_H04_vs_R1-skor_aucroc_holm_t",
+   "deger": 0.036623179815018135,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.R1-skor.t_p → Holm (m=4, metrik başına)",
+   "belgedeki_deger": 0.037,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "aralik_val_aucpr",
+   "deger": 4.419639999999994,
+   "kaynak_dosya": "sonuclar/makale/seed_degerleri.csv",
+   "konum": "8 kolun 5-seed ortalamaları; maks − min",
+   "belgedeki_deger": 4.42,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "aralik_test_aucpr",
+   "deger": 1.8802199999999942,
+   "kaynak_dosya": "sonuclar/makale/seed_degerleri.csv",
+   "konum": "8 kolun 5-seed ortalamaları; maks − min",
+   "belgedeki_deger": 1.88,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "aralik_val_aucroc",
+   "deger": 5.967740000000006,
+   "kaynak_dosya": "sonuclar/makale/seed_degerleri.csv",
+   "konum": "8 kolun 5-seed ortalamaları; maks − min",
+   "belgedeki_deger": 5.97,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "aralik_test_aucroc",
+   "deger": 5.337000000000003,
+   "kaynak_dosya": "sonuclar/makale/seed_degerleri.csv",
+   "konum": "8 kolun 5-seed ortalamaları; maks − min",
+   "belgedeki_deger": 5.33,
+   "eslesme": false,
+   "not": "karar.md değeri yuvarlanmış ortalamaların farkı (69.03 − 63.70); kesin fark yuvarlanınca 5.34"
+  },
+  {
+   "anahtar": "test_ELECT_eksi_SabitIF_aucpr",
+   "deger": 0.3200000000000003,
+   "kaynak_dosya": "sonuclar/leaderboard/test_aucpr.csv",
+   "konum": "ort(ELECT) − ort(SabitIF)",
+   "belgedeki_deger": 0.32,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ELECT_kahin_acigi_payi",
+   "deger": 0.03180914512922468,
+   "kaynak_dosya": "sonuclar/leaderboard/test_aucpr.csv",
+   "konum": "(ELECT − SabitIF) / SabitIF regret_D4",
+   "belgedeki_deger": 0.032,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "OddBench_medyan_d",
+   "deger": 5.0,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "OddBench_medyan_n",
+   "deger": 9723.5,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 9724,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "OddBench_medyan_oran",
+   "deger": 0.0457,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 0.046,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "OddBench_medyan_test_anomali",
+   "deger": 60.5,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 60.5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "klasik_medyan_d",
+   "deger": 40.5,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 40.5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "klasik_medyan_n",
+   "deger": 2028.5,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 2029,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "klasik_medyan_oran",
+   "deger": 0.02825,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 0.028,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "klasik_medyan_test_anomali",
+   "deger": 15.5,
+   "kaynak_dosya": "sonuclar/test/set_tablosu.csv + runs/*_H04-test_s*/secimler.csv (test_anomali)",
+   "konum": "medyan",
+   "belgedeki_deger": 15.5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E0_adbench",
+   "deger": 49.77895283144268,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "birim_ort.LOF.E0_adbench.ort",
+   "belgedeki_deger": 49.78,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E1_trainTekil",
+   "deger": 69.5074951569569,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "birim_ort.LOF.E1_ad_trainTekil.ort",
+   "belgedeki_deger": 69.51,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E1_eksi_E0",
+   "deger": 19.728542325514226,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "E1 − E0",
+   "belgedeki_deger": 19.73,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E1_eksi_E0_s1",
+   "deger": 19.18924067063422,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "seed 1",
+   "belgedeki_deger": 19.19,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E1_eksi_E0_s2",
+   "deger": 20.267843980394247,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "seed 2",
+   "belgedeki_deger": 20.27,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E3_tekrarsiz",
+   "deger": 69.99791995930994,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "birim_ort.LOF.E3_tekrarsiz.ort",
+   "belgedeki_deger": 70.0,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "LOF_E4_bootTrain",
+   "deger": 46.29040557939973,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "birim_ort.LOF.E4_tekrarsiz_bootTrain_ort.ort",
+   "belgedeki_deger": 46.29,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "KNN_E1_eksi_E0",
+   "deger": 4.146700075707514,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "KNN E1 − E0",
+   "belgedeki_deger": 4.15,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "IForest_E1_eksi_E0",
+   "deger": -0.02589180556307724,
+   "kaynak_dosya": "sonuclar/lof_teshis.json",
+   "konum": "IForest E1 − E0",
+   "belgedeki_deger": -0.03,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "n_lt_1000_dosya_sayisi",
+   "deger": 28,
+   "kaynak_dosya": "data/splits/adbench_split_sizinti.csv",
+   "konum": "seed 1, n<1000",
+   "belgedeki_deger": 28,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "n_lt_1000_test_satiri_trainde_ort_oran",
+   "deger": 0.8632142857142856,
+   "kaynak_dosya": "data/splits/adbench_split_sizinti.csv",
+   "konum": "seed 1, n<1000 dosyaların test_satiri_trainde_adbench/n_test ortalaması",
+   "belgedeki_deger": 0.863,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "seed1_test_satiri_trainde_toplam",
+   "deger": 14072,
+   "kaynak_dosya": "data/splits/adbench_split_sizinti.csv",
+   "konum": "seed 1 toplam",
+   "belgedeki_deger": 14072,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "seed1_test_satiri_toplam",
+   "deger": 204855,
+   "kaynak_dosya": "data/splits/adbench_split_sizinti.csv",
+   "konum": "seed 1 toplam n_test",
+   "belgedeki_deger": 204855,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_DAGMM_nan_hucre",
+   "deger": 116,
+   "kaynak_dosya": "sonuclar/havuz_nb/dosya_matrisi.csv",
+   "konum": "DAGMM dosya×seed hücrelerinde aucroc NaN (605 hücreden)",
+   "belgedeki_deger": 90,
+   "eslesme": false,
+   "not": "karar.md'deki 90 hiçbir dosyadan üretilemedi; dosya×seed 116/605 (ZeroDivisionError 85, LinAlgError 29, sonlu olmayan skor 2), birim×seed 81/285"
+  },
+  {
+   "anahtar": "val_DAGMM_nan_birim_seed",
+   "deger": 81,
+   "kaynak_dosya": "sonuclar/havuz_nb/birim_matrisi.csv",
+   "konum": "DAGMM birim×seed NaN (285 hücreden)",
+   "belgedeki_deger": null,
+   "eslesme": null,
+   "not": ""
+  },
+  {
+   "anahtar": "val_secici_maskeli_hucre_seed_toplam",
+   "deger": 118,
+   "kaynak_dosya": "runs/*_ELECT_pr_nb_s1..5/metrics.json",
+   "konum": "n_maskeli_hucre seed başına [25, 23, 23, 23, 24] (DAGMM + CBLOF 2)",
+   "belgedeki_deger": null,
+   "eslesme": null,
+   "not": ""
+  },
+  {
+   "anahtar": "test_DAGMM_nan_hucre",
+   "deger": 40,
+   "kaynak_dosya": "sonuclar/havuz_harici/ozet.json",
+   "konum": "nan_detektor.DAGMM (300 hücreden)",
+   "belgedeki_deger": 40,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_ENSz_eksi_IF_aucroc",
+   "deger": 1.665,
+   "kaynak_dosya": "sonuclar/leaderboard.csv",
+   "konum": "ENS-z.val_aucroc_d_SabitIF",
+   "belgedeki_deger": 1.67,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "val_ENSz_eksi_IF_aucroc_p_birim",
+   "deger": 0.0005768,
+   "kaynak_dosya": "sonuclar/leaderboard.csv",
+   "konum": "ENS-z.val_aucroc_p_birim",
+   "belgedeki_deger": 0.0006,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_H04_vs_MetaEns_aucroc_pozitif_seed",
+   "deger": 5,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.MetaEns.pozitif_seed",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_H04_vs_ELECT_aucroc_pozitif_seed",
+   "deger": 5,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.ELECT.pozitif_seed",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_H04_vs_MetaOD_aucroc_pozitif_seed",
+   "deger": 5,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.MetaOD.pozitif_seed",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_H04_vs_R1-skor_aucroc_pozitif_seed",
+   "deger": 5,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.R1-skor.pozitif_seed",
+   "belgedeki_deger": 5,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "test_ikincil_aucroc_holmW_maks",
+   "deger": 0.04767306229231091,
+   "kaynak_dosya": "sonuclar/test/test_tahlil.json",
+   "konum": "ikincil.aucroc.*.holm_wilcoxon_p maks",
+   "belgedeki_deger": 0.048,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "R6_fit_orani",
+   "deger": 22.375,
+   "kaynak_dosya": "sonuclar/r6_zamanlama/kol_maliyet_tam.csv",
+   "konum": "ENS-z fit H04_orani",
+   "belgedeki_deger": 22.37,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "H00_ELECT_LOOd_aucpr_sisme",
+   "deger": 0.36644000000000077,
+   "kaynak_dosya": "sonuclar/tahlil_tur3/h00_final.csv",
+   "konum": "kol=ELECT, sema=LOOd, metrik=aucpr, delta_ort",
+   "belgedeki_deger": 0.37,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "H00_MetaOD_LOOd_aucpr_sisme",
+   "deger": 0.38963333333333355,
+   "kaynak_dosya": "sonuclar/tahlil_tur3/h00_final.csv",
+   "konum": "kol=MetaOD, sema=LOOd, metrik=aucpr, delta_ort",
+   "belgedeki_deger": 0.39,
+   "eslesme": true,
+   "not": ""
+  },
+  {
+   "anahtar": "H00_ELECT_LOOd_aucroc_sisme",
+   "deger": 0.43893999999999667,
+   "kaynak_dosya": "sonuclar/tahlil_tur3/h00_final.csv",
+   "konum": "kol=ELECT, sema=LOOd, metrik=aucroc, delta_ort",
+   "belgedeki_deger": 0.44,
+   "eslesme": true,
+   "not": ""
+  }
+ ],
+ "eslesmeyen": [
+  {
+   "anahtar": "aralik_test_aucroc",
+   "deger": 5.337000000000003,
+   "kaynak_dosya": "sonuclar/makale/seed_degerleri.csv",
+   "konum": "8 kolun 5-seed ortalamaları; maks − min",
+   "belgedeki_deger": 5.33,
+   "eslesme": false,
+   "not": "karar.md değeri yuvarlanmış ortalamaların farkı (69.03 − 63.70); kesin fark yuvarlanınca 5.34"
+  },
+  {
+   "anahtar": "val_DAGMM_nan_hucre",
+   "deger": 116,
+   "kaynak_dosya": "sonuclar/havuz_nb/dosya_matrisi.csv",
+   "konum": "DAGMM dosya×seed hücrelerinde aucroc NaN (605 hücreden)",
+   "belgedeki_deger": 90,
+   "eslesme": false,
+   "not": "karar.md'deki 90 hiçbir dosyadan üretilemedi; dosya×seed 116/605 (ZeroDivisionError 85, LinAlgError 29, sonlu olmayan skor 2), birim×seed 81/285"
+  }
+ ],
+ "koken": {
+  "betik": "scripts/analiz/makale_turetim.py",
+  "betik_sha256_16": "7fb1c58db617a7e9",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:21",
+  "girdiler": {
+   "sonuclar/havuz_nb/birim_matrisi.csv": "ca7057f7fc64dcc8",
+   "sonuclar/havuz_harici/birim_matrisi.csv": "513c32e0297c2f51",
+   "sonuclar/test/set_tablosu.csv": "7a669b4f14fd3500",
+   "sonuclar/test/test_tahlil.json": "746e14dfde6e0585",
+   "sonuclar/leaderboard/test_aucpr.csv": "fb3d9d4b40270c1a",
+   "sonuclar/leaderboard.csv": "6f3efa1862a0746e",
+   "sonuclar/lof_teshis.json": "3123cd359a8bfafe",
+   "data/splits/adbench_split_sizinti.csv": "880018517cfdeefd",
+   "sonuclar/havuz_nb/dosya_matrisi.csv": "55fc47ce589ea1f8",
+   "sonuclar/havuz_harici/ozet.json": "9fb218522cb5b72c",
+   "sonuclar/r6_zamanlama/kol_maliyet_tam.csv": "878079a0b608b9c1",
+   "sonuclar/tahlil_tur3/h00_final.csv": "51eacd58e8c42c96",
+   "sonuclar/makale/seed_degerleri.csv": "4e155d365dbdedd8"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ }
+}

@@ -1,0 +1,11 @@
+varyant,seed,tau_uc_orani,tau_idx_dagilim,hedge_orani,n_gecis,gecis_dosya_dmet_ort,gecis_kazanan,gecis_kaybeden,gecis_birimleri,tavan_kazanc_payi
+H06_pr_nb,1,0.0,"{""1"": 47, ""9"": 1}",0.11570247933884298,14,2.3027751595304093,8,6,ALOI InternetAds MVTec-AD PageBlocks SpamBase agnews fault http mnist optdigits satimage-2 skin smtp wine,0.1523
+H06_pr_nb,2,0.1875,"{""0"": 9, ""1"": 2, ""2"": 37}",0.10743801652892562,13,-4.409029401806874,1,12,ALOI InternetAds MNIST-C MVTec-AD agnews campaign landsat letter satimage-2 vowels,-0.3592
+H06_pr_nb,3,0.0,"{""1"": 48}",0.11570247933884298,14,0.38756378747744613,7,7,InternetAds MVTec-AD SpamBase agnews fault landsat musk optdigits satellite satimage-2 shuttle skin,0.0632
+H06_pr_nb,4,0.020833333333333332,"{""0"": 1, ""1"": 47}",0.09090909090909091,11,0.07282421446804835,4,6,InternetAds Lymphography SpamBase agnews campaign musk optdigits skin,0.0339
+H06_pr_nb,5,0.0,"{""1"": 47, ""4"": 1}",0.11570247933884298,14,-2.3942608001932144,6,8,InternetAds MVTec-AD SpamBase agnews fault fraud landsat optdigits satimage-2 shuttle skin wine,-0.2866
+H06_roc_nb,1,0.0,"{""1"": 48}",0.10743801652892562,13,1.1838381978031953,7,6,ALOI InternetAds MVTec-AD PageBlocks SpamBase agnews fault http mnist optdigits satimage-2 skin wine,0.2886
+H06_roc_nb,2,0.020833333333333332,"{""0"": 1, ""1"": 47}",0.09917355371900827,12,-2.8923219092732997,3,9,InternetAds MVTec-AD SpamBase agnews landsat letter optdigits satimage-2 skin,-0.1133
+H06_roc_nb,3,0.0,"{""1"": 48}",0.11570247933884298,14,-0.2888773328598181,4,10,InternetAds MVTec-AD SpamBase agnews fault landsat musk optdigits satellite satimage-2 shuttle skin,0.2963
+H06_roc_nb,4,0.9791666666666666,"{""0"": 47, ""1"": 1}",0.008264462809917356,1,-10.711988304093566,0,1,optdigits,-0.2612
+H06_roc_nb,5,0.14583333333333334,"{""0"": 7, ""1"": 41}",0.024793388429752067,3,-2.3288292279520326,1,2,MVTec-AD optdigits wine,-0.2508

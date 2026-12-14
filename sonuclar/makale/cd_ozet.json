@@ -1,0 +1,257 @@
+{
+ "etiket": "BETİMSEL — ön-kayıtlı karar kurallarının yerine geçmez; test kümesi için test sonrası betimsel türetim",
+ "yontem": "Demšar 2006 (Friedman, Iman–Davenport, Nemenyi CD, kontrol-Holm) + Benavoli vd. 2016 (çift Wilcoxon + Holm)",
+ "q_alpha_denetimi": "Demšar 2006 Tablo 5a ile |fark| < 0.002 (k=2..10)",
+ "val_aucpr": {
+  "N_blok": 57,
+  "k_kol": 8,
+  "friedman_chi2": 15.529239766082071,
+  "friedman_p": 0.029783068288443355,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 15.726311336717227,
+  "friedman_scipy_p": 0.027737888882272913,
+  "iman_davenport_F": 2.2678063547012437,
+  "iman_davenport_p": 0.02840710534734709,
+  "df": [
+   7,
+   392
+  ],
+  "q_alpha_0.05": 3.030878449614413,
+  "CD_nemenyi_0.05": 1.3906624075815222,
+  "se_sira": 0.45883146774112354,
+  "nemenyi_anlamli_ciftler": [],
+  "holm_wilcoxon_anlamli_ciftler_0.05": [
+   "H04 vs MetaOD",
+   "ENS-z vs MetaOD"
+  ],
+  "kontrol": "SabitIF",
+  "kontrol_holm_anlamli_0.05": [],
+  "seed_degerleri_ile_maks_fark": 3.175835565372154e-05
+ },
+ "detektor_val_aucpr": {
+  "N_blok": 57,
+  "k_kol": 13,
+  "friedman_chi2": 32.67611336032402,
+  "friedman_p": 0.0010872644864596734,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 32.73765029697204,
+  "friedman_scipy_p": 0.0010635633511591044,
+  "iman_davenport_F": 2.8094506983596284,
+  "iman_davenport_p": 0.0009210483881164597,
+  "df": [
+   12,
+   672
+  ],
+  "q_alpha_0.05": 3.3127385933508187,
+  "CD_nemenyi_0.05": 2.416628028604267,
+  "se_sira": 0.7294955398698875,
+  "kontrol": "IForest",
+  "kontrol_holm_anlamli_0.05": [],
+  "dislanan_blok": [],
+  "not": "DAGMM hariç 13 detektör; kontrol = IForest",
+  "nemenyi_anlamli_cift_sayisi": 0
+ },
+ "val_aucroc": {
+  "N_blok": 57,
+  "k_kol": 8,
+  "friedman_chi2": 57.65350877192972,
+  "friedman_p": 4.431622998220929e-10,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 58.38515228426377,
+  "friedman_scipy_p": 3.1688487470498433e-10,
+  "iman_davenport_F": 9.458414175029212,
+  "iman_davenport_p": 7.358724069494873e-11,
+  "df": [
+   7,
+   392
+  ],
+  "q_alpha_0.05": 3.030878449614413,
+  "CD_nemenyi_0.05": 1.3906624075815222,
+  "se_sira": 0.45883146774112354,
+  "nemenyi_anlamli_ciftler": [
+   "SabitIF vs ENS-z",
+   "SabitIF vs MetaOD",
+   "H04 vs MetaOD",
+   "ENS-z vs MetaOD",
+   "ELECT vs MetaOD",
+   "MetaEns vs MetaOD",
+   "MetaOD vs R1-skor",
+   "MetaOD vs R1-sira"
+  ],
+  "holm_wilcoxon_anlamli_ciftler_0.05": [
+   "SabitIF vs H04",
+   "SabitIF vs ENS-z",
+   "SabitIF vs MetaOD",
+   "H04 vs MetaOD",
+   "ENS-z vs ELECT",
+   "ENS-z vs MetaOD",
+   "ELECT vs MetaOD",
+   "MetaEns vs MetaOD",
+   "MetaOD vs R1-skor",
+   "MetaOD vs R1-sira"
+  ],
+  "kontrol": "SabitIF",
+  "kontrol_holm_anlamli_0.05": [
+   "ENS-z",
+   "MetaOD"
+  ],
+  "seed_degerleri_ile_maks_fark": 1.8045316977577386e-05
+ },
+ "detektor_val_aucroc": {
+  "N_blok": 57,
+  "k_kol": 13,
+  "friedman_chi2": 57.484673221515756,
+  "friedman_p": 6.46085090936406e-08,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 57.61240459858928,
+  "friedman_scipy_p": 6.126154249641623e-08,
+  "iman_davenport_F": 5.138169112250733,
+  "iman_davenport_p": 2.871371055733154e-08,
+  "df": [
+   12,
+   672
+  ],
+  "q_alpha_0.05": 3.3127385933508187,
+  "CD_nemenyi_0.05": 2.416628028604267,
+  "se_sira": 0.7294955398698875,
+  "kontrol": "IForest",
+  "kontrol_holm_anlamli_0.05": [
+   "OCSVM",
+   "LOF",
+   "COF",
+   "DeepSVDD",
+   "LODA"
+  ],
+  "dislanan_blok": [],
+  "not": "DAGMM hariç 13 detektör; kontrol = IForest",
+  "nemenyi_anlamli_cift_sayisi": 11
+ },
+ "test_aucpr": {
+  "N_blok": 60,
+  "k_kol": 7,
+  "friedman_chi2": 5.49821428571434,
+  "friedman_p": 0.48167255886493365,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 5.503127792672054,
+  "friedman_scipy_p": 0.4810787490399884,
+  "iman_davenport_F": 0.9150719571229332,
+  "iman_davenport_p": 0.4840016605632108,
+  "df": [
+   6,
+   354
+  ],
+  "q_alpha_0.05": 2.948320017529671,
+  "CD_nemenyi_0.05": 1.162833096654346,
+  "se_sira": 0.39440531887330776,
+  "nemenyi_anlamli_ciftler": [],
+  "holm_wilcoxon_anlamli_ciftler_0.05": [],
+  "kontrol": "SabitIF",
+  "kontrol_holm_anlamli_0.05": [],
+  "seed_degerleri_ile_maks_fark": 2.0116561390892684e-05
+ },
+ "detektor_test_aucpr": {
+  "N_blok": 59,
+  "k_kol": 13,
+  "friedman_chi2": 48.868876885825834,
+  "friedman_p": 2.20504259751884e-06,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 48.88025709095987,
+  "friedman_scipy_p": 2.194968028519904e-06,
+  "iman_davenport_F": 4.30019879198896,
+  "iman_davenport_p": 1.3234256508977736e-06,
+  "df": [
+   12,
+   696
+  ],
+  "q_alpha_0.05": 3.3127385933508187,
+  "CD_nemenyi_0.05": 2.3753151035650752,
+  "se_sira": 0.7170246117012378,
+  "kontrol": "IForest",
+  "kontrol_holm_anlamli_0.05": [
+   "LOF",
+   "COF",
+   "DeepSVDD",
+   "LODA"
+  ],
+  "dislanan_blok": [
+   "Parkinson"
+  ],
+  "not": "DAGMM hariç 13 detektör; kontrol = IForest",
+  "nemenyi_anlamli_cift_sayisi": 6
+ },
+ "test_aucroc": {
+  "N_blok": 60,
+  "k_kol": 7,
+  "friedman_chi2": 38.22678571428554,
+  "friedman_p": 1.014312628909294e-06,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 38.23816612086919,
+  "friedman_scipy_p": 1.0091267013122265e-06,
+  "iman_davenport_F": 7.009223443751942,
+  "iman_davenport_p": 4.636275622775407e-07,
+  "df": [
+   6,
+   354
+  ],
+  "q_alpha_0.05": 2.948320017529671,
+  "CD_nemenyi_0.05": 1.162833096654346,
+  "se_sira": 0.39440531887330776,
+  "nemenyi_anlamli_ciftler": [
+   "SabitIF vs MetaOD",
+   "H04 vs MetaOD",
+   "H04 vs R1-skor",
+   "ENS-z vs MetaOD",
+   "MetaEns vs MetaOD"
+  ],
+  "holm_wilcoxon_anlamli_ciftler_0.05": [
+   "SabitIF vs MetaOD",
+   "H04 vs MetaOD",
+   "H04 vs R1-skor",
+   "ENS-z vs MetaOD",
+   "ENS-z vs R1-skor",
+   "MetaEns vs MetaOD"
+  ],
+  "kontrol": "SabitIF",
+  "kontrol_holm_anlamli_0.05": [
+   "MetaOD"
+  ],
+  "seed_degerleri_ile_maks_fark": 2.6296280751125778e-05
+ },
+ "detektor_test_aucroc": {
+  "N_blok": 59,
+  "k_kol": 13,
+  "friedman_chi2": 86.79269882659744,
+  "friedman_p": 2.0561824389633588e-13,
+  "friedman_scipy_chi2_esitlik_duzeltmeli": 86.80482466353101,
+  "friedman_scipy_p": 2.0451465571745047e-13,
+  "iman_davenport_F": 8.103537293322116,
+  "iman_davenport_p": 2.345458204040244e-14,
+  "df": [
+   12,
+   696
+  ],
+  "q_alpha_0.05": 3.3127385933508187,
+  "CD_nemenyi_0.05": 2.3753151035650752,
+  "se_sira": 0.7170246117012378,
+  "kontrol": "IForest",
+  "kontrol_holm_anlamli_0.05": [
+   "LOF",
+   "COF",
+   "HBOS",
+   "SOD",
+   "DeepSVDD",
+   "LODA"
+  ],
+  "dislanan_blok": [
+   "Parkinson"
+  ],
+  "not": "DAGMM hariç 13 detektör; kontrol = IForest",
+  "nemenyi_anlamli_cift_sayisi": 23
+ },
+ "test_not": "R1-sira harici testte ön-kayıtlı kol değildi (koşulmadı) → test CD 7 kolla.",
+ "koken": {
+  "betik": "scripts/analiz/makale_cd.py",
+  "betik_sha256_16": "11c92c30a8275ca3",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:25",
+  "girdiler": {
+   "sonuclar/makale/seed_degerleri.csv": "4e155d365dbdedd8",
+   "sonuclar/havuz_nb/birim_matrisi.csv": "ca7057f7fc64dcc8",
+   "sonuclar/havuz_harici/birim_matrisi.csv": "513c32e0297c2f51"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ }
+}

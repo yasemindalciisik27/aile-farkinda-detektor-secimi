@@ -1,0 +1,41 @@
+{
+ "satir": 16,
+ "gunluk_sapma": [],
+ "tahlil_karsilastirma_farki": {
+  "H04": {
+   "delta_fark": 0.0,
+   "p_t_fark": 0.0,
+   "p_birim_fark": 0.0
+  },
+  "H05": {
+   "delta_fark": 0.0,
+   "p_t_fark": 0.0,
+   "p_birim_fark": 0.0
+  },
+  "H06": {
+   "delta_fark": 0.0,
+   "p_t_fark": 0.0,
+   "p_birim_fark": 0.0
+  },
+  "H07": {
+   "delta_fark": 0.0,
+   "p_t_fark": 0.0,
+   "p_birim_fark": 0.0
+  }
+ },
+ "not": "GA95 bootstrap rng sırası tahlil betiklerinden farklı olduğundan GA sınırları ±0.02 mertebesinde farklı olabilir; Δ ve p'ler deterministik.",
+ "koken": {
+  "betik": "scripts/analiz/makale_tur_akisi.py",
+  "betik_sha256_16": "8aa81d4ae1c10716",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:27",
+  "girdiler": {
+   "sonuclar/basarisiz-denemeler.csv": "d9d95fdb40cd1849",
+   "sonuclar/leaderboard.csv": "6f3efa1862a0746e",
+   "sonuclar/tahlil_tur2/karsilastirmalar.csv": "4974a395119e6e29",
+   "sonuclar/tahlil_tur3/karsilastirmalar.csv": "794eaaeb0be256b4",
+   "gunluk/deney-gunlugu.md": "5a01dc521ba49640"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ }
+}

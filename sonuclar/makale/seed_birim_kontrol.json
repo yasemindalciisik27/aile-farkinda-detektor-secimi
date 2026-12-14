@@ -1,0 +1,42 @@
+{
+ "seed_degerleri": {
+  "satir": 80,
+  "beklenen_satir": 80,
+  "val_nan": 0,
+  "test_nan_test_kollarinda": 0,
+  "leaderboard_maks_mutlak_fark": {
+   "kol": "H05",
+   "sutun": "val_aucpr",
+   "ort_fark": 0.004959999999996967,
+   "std_fark": 0.00016394229374028235,
+   "n_karsilastirma": 48
+  }
+ },
+ "val_birim_tablosu": {
+  "satir": 57,
+  "sutun": 37,
+  "nan": 0,
+  "kahinD4_aucpr_ort": 44.82917553847378,
+  "kahinD4_aucroc_ort": 80.77261444183736,
+  "k5_birim_tablosu_maks_fark": {
+   "SabitIF_aucpr": 4.9481813448437606e-05,
+   "ENS-z_aucpr": 4.953518916295252e-05,
+   "H04_aucpr": 4.65383101726502e-05,
+   "SabitIF_aucroc": 4.9039264823136364e-05,
+   "ENS-z_aucroc": 5.000000000165983e-05,
+   "H04_aucroc": 5.000000000165983e-05
+  }
+ },
+ "koken": {
+  "betik": "scripts/analiz/makale_seed_birim.py",
+  "betik_sha256_16": "d81213c7dcc78ea6",
+  "ortak_sha256_16": "4267d6a01465696f",
+  "uretim": "2026-10-29T08:25:19",
+  "girdiler": {
+   "sonuclar/leaderboard.csv": "6f3efa1862a0746e",
+   "sonuclar/havuz_nb/birim_matrisi.csv": "ca7057f7fc64dcc8",
+   "sonuclar/hata_analizi/k5_birim_tablosu.csv": "427085f91de8c321"
+  },
+  "not": "makale için sonradan eklendi (deney-gelistirici, Faz 1.5); yeni koşum yok, mevcut çıktılardan betimsel türetim"
+ }
+}

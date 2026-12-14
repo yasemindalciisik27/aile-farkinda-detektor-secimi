@@ -1,0 +1,15 @@
+metrik,kol,ortalama_sira,ortalama_deger,medyan_deger,birinci_oldugu_blok
+aucpr,ELECT,3.7083,21.7540,13.6265,6
+aucpr,H04,3.7167,20.8663,11.7801,8
+aucpr,SabitIF,3.8167,21.4349,12.6925,12
+aucpr,ENS-z,3.9500,20.8514,11.2801,7
+aucpr,MetaOD,4.2167,19.8738,11.0204,10
+aucpr,MetaEns,4.2500,20.6871,10.1520,5
+aucpr,R1-skor,4.3417,20.2194,9.9871,12
+aucroc,H04,3.2500,68.7930,69.5562,7
+aucroc,ENS-z,3.3000,68.8090,69.6814,4
+aucroc,SabitIF,3.5833,67.8589,68.1240,15
+aucroc,MetaEns,4.0167,67.2842,66.3403,6
+aucroc,ELECT,4.1750,66.1113,65.2974,12
+aucroc,R1-skor,4.4417,63.6978,63.6172,9
+aucroc,MetaOD,5.2333,64.3079,62.8459,7

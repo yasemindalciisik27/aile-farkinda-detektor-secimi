@@ -1,0 +1,430 @@
+{
+ "P1_gecen": 432,
+ "P1_toplam": 434,
+ "P1_ihlal": [
+  {
+   "detektor": "CBLOF",
+   "dosya": "imdb",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=1.17e-06",
+   "bit_esit": 0,
+   "tolerans_ile": 0,
+   "gecti": 0
+  },
+  {
+   "detektor": "LOF",
+   "dosya": "9_census",
+   "dtype": "float64",
+   "durum": "maks|Δ|=9.82e+08, AUC|Δ|=4.61e-05",
+   "bit_esit": 0,
+   "tolerans_ile": 0,
+   "gecti": 0
+  }
+ ],
+ "P1_tolerans_ile_gecen": [
+  {
+   "detektor": "CBLOF",
+   "dosya": "MNIST-C_canny_edges",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "20_letter",
+   "dtype": "float64",
+   "durum": "maks|Δ|=5.55e-16, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "36_speech",
+   "dtype": "float64",
+   "durum": "maks|Δ|=8.88e-16, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "CIFAR10_2",
+   "dtype": "float32",
+   "durum": "maks|Δ|=8.34e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "CIFAR10_4",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "20news_2",
+   "dtype": "float32",
+   "durum": "maks|Δ|=4.77e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "9_census",
+   "dtype": "float64",
+   "durum": "maks|Δ|=8.44e-15, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MVTec-AD_pill",
+   "dtype": "float32",
+   "durum": "maks|Δ|=2.38e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "LOF",
+   "dosya": "3_backdoor",
+   "dtype": "float64",
+   "durum": "maks|Δ|=0.625, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "3_backdoor",
+   "dtype": "float64",
+   "durum": "maks|Δ|=1.09e-14, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MNIST-C_scale",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=2.22e-16",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "FashionMNIST_9",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MVTec-AD_screw",
+   "dtype": "float32",
+   "durum": "maks|Δ|=2.38e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MVTec-AD_hazelnut",
+   "dtype": "float32",
+   "durum": "maks|Δ|=3.58e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "16_http",
+   "dtype": "float64",
+   "durum": "maks|Δ|=2.36e-16, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "32_shuttle",
+   "dtype": "float64",
+   "durum": "maks|Δ|=2.24e-15, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MNIST-C_impulse_noise",
+   "dtype": "float32",
+   "durum": "maks|Δ|=1.43e-06, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "agnews_2",
+   "dtype": "float32",
+   "durum": "maks|Δ|=7.15e-07, AUC|Δ|=1.11e-16",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "38_thyroid",
+   "dtype": "float64",
+   "durum": "maks|Δ|=6.66e-16, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "FashionMNIST_7",
+   "dtype": "float32",
+   "durum": "maks|Δ|=7.15e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "CIFAR10_3",
+   "dtype": "float32",
+   "durum": "maks|Δ|=7.15e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "MNIST-C_translate",
+   "dtype": "float32",
+   "durum": "maks|Δ|=1.19e-06, AUC|Δ|=2.78e-17",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "SVHN_8",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "44_Wilt",
+   "dtype": "float64",
+   "durum": "maks|Δ|=1.8e-16, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "SVHN_4",
+   "dtype": "float32",
+   "durum": "maks|Δ|=9.54e-07, AUC|Δ|=1.11e-16",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  },
+  {
+   "detektor": "CBLOF",
+   "dosya": "20news_4",
+   "dtype": "float32",
+   "durum": "maks|Δ|=7.15e-07, AUC|Δ|=0.00e+00",
+   "bit_esit": 0,
+   "tolerans_ile": 1,
+   "gecti": 1
+  }
+ ],
+ "P1_kural": "v2: bit-eşit VEYA (AUC|Δ|≤1e-9 ve maks|Δ| ≤ rtol·max(|ref|,1); rtol 1e-5 float32 / 1e-9 float64)",
+ "isinma_dosyalari": [
+  "42_WBC",
+  "MVTec-AD_toothbrush"
+ ],
+ "P2_medyan_cv": 0.016527003651019785,
+ "P2_cv25_orani": 0.004608294930875576,
+ "P4_gecersiz_tekrar": 0,
+ "P4_anliklar": [
+  {
+   "zaman": "2026-10-29T02:03:49",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T02:14:29",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T02:26:28",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T02:37:05",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T02:50:00",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:00:05",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:10:19",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:20:49",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:33:59",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:44:08",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T03:54:09",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T04:06:48",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T04:17:31",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T04:31:11",
+   "diger_venv_python": []
+  },
+  {
+   "zaman": "2026-10-29T04:44:39",
+   "diger_venv_python": []
+  }
+ ],
+ "P6_kritik_olay": 0,
+ "baslama": {
+  "diger_venv_python_baslangic": [],
+  "zaman": "2026-10-29T02:03:49"
+ },
+ "P2_isaret": 0,
+ "P3": {
+  "IForest": {
+   "r6_fit": 0.156,
+   "kurulum": 0.2,
+   "oran": 0.782,
+   "isaret": 0
+  },
+  "PCA": {
+   "r6_fit": 0.891,
+   "kurulum": 1.1,
+   "oran": 0.81,
+   "isaret": 0
+  },
+  "LODA": {
+   "r6_fit": 0.066,
+   "kurulum": 0.1,
+   "oran": 0.663,
+   "isaret": 1
+  },
+  "COPOD": {
+   "r6_fit": 0.378,
+   "kurulum": 1.3,
+   "oran": 0.291,
+   "isaret": 1
+  },
+  "ECOD": {
+   "r6_fit": 0.371,
+   "kurulum": 1.3,
+   "oran": 0.285,
+   "isaret": 1
+  },
+  "KNN": {
+   "r6_fit": 0.188,
+   "kurulum": 1.3,
+   "oran": 0.145,
+   "isaret": 1
+  },
+  "LOF": {
+   "r6_fit": 0.211,
+   "kurulum": 1.4,
+   "oran": 0.151,
+   "isaret": 1
+  },
+  "HBOS": {
+   "r6_fit": 0.112,
+   "kurulum": 2.6,
+   "oran": 0.043,
+   "isaret": 1
+  },
+  "CBLOF": {
+   "r6_fit": 0.372,
+   "kurulum": 2.8,
+   "oran": 0.133,
+   "isaret": 1
+  },
+  "OCSVM": {
+   "r6_fit": 6.513,
+   "kurulum": 8.4,
+   "oran": 0.775,
+   "isaret": 0
+  },
+  "SOD": {
+   "r6_fit": 4.132,
+   "kurulum": 11.0,
+   "oran": 0.376,
+   "isaret": 1
+  },
+  "DAGMM": {
+   "r6_fit": 15.217,
+   "kurulum": 16.6,
+   "oran": 0.917,
+   "isaret": 0
+  },
+  "DeepSVDD": {
+   "r6_fit": 17.073,
+   "kurulum": 18.5,
+   "oran": 0.923,
+   "isaret": 0
+  },
+  "COF": {
+   "r6_fit": 190.616,
+   "kurulum": 229.0,
+   "oran": 0.832,
+   "isaret": 0
+  }
+ },
+ "P3_tum14_fit": {
+  "r6": 236.3,
+  "kurulum": 295.6,
+  "oran": 0.799
+ },
+ "p3_isaret": 1,
+ "P5_medyan_goreli_fark": 0.09440214466105322,
+ "p5_isaret": 0
+}

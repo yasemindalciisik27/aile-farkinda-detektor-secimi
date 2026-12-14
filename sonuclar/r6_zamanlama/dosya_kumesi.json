@@ -1,0 +1,103 @@
+{
+ "tohum": 20261028,
+ "tabaka_degiskeni": "ENS-z (14 det.) yük altındaki fit+skor s/dosya, havuz_nb, 5-seed ort. (etiket/doğruluk YOK)",
+ "tabaka_sinirlari_sn": [
+  [
+   1.339,
+   10.312
+  ],
+  [
+   11.693,
+   76.604
+  ],
+  [
+   76.622,
+   268.702
+  ],
+  [
+   270.022,
+   847.406
+  ],
+  [
+   848.474,
+   2185.77
+  ]
+ ],
+ "N_h": [
+  25,
+  24,
+  24,
+  24,
+  24
+ ],
+ "dosyalar": {
+  "14_glass": 1,
+  "18_Ionosphere": 1,
+  "20_letter": 1,
+  "45_wine": 1,
+  "MVTec-AD_capsule": 1,
+  "MVTec-AD_transistor": 1,
+  "16_http": 2,
+  "38_thyroid": 2,
+  "44_Wilt": 2,
+  "MVTec-AD_hazelnut": 2,
+  "MVTec-AD_pill": 2,
+  "MVTec-AD_screw": 2,
+  "20news_2": 3,
+  "20news_4": 3,
+  "32_shuttle": 3,
+  "36_speech": 3,
+  "CIFAR10_4": 3,
+  "SVHN_8": 3,
+  "3_backdoor": 4,
+  "CIFAR10_2": 4,
+  "CIFAR10_3": 4,
+  "FashionMNIST_7": 4,
+  "FashionMNIST_9": 4,
+  "SVHN_4": 4,
+  "MNIST-C_canny_edges": 5,
+  "MNIST-C_impulse_noise": 5,
+  "MNIST-C_scale": 5,
+  "MNIST-C_translate": 5,
+  "agnews_2": 5,
+  "imdb": 5
+ },
+ "kopru": "9_census",
+ "kopru_kumede": false,
+ "isinma": "42_WBC",
+ "yuklu_ensz_fitskor_sn": {
+  "45_wine": 1.3388,
+  "MVTec-AD_transistor": 3.8024,
+  "14_glass": 1.4934,
+  "MVTec-AD_capsule": 4.6892,
+  "20_letter": 10.3124,
+  "18_Ionosphere": 2.728,
+  "MVTec-AD_pill": 11.693,
+  "MVTec-AD_screw": 12.6762,
+  "MVTec-AD_hazelnut": 13.631,
+  "16_http": 44.7698,
+  "38_thyroid": 23.8702,
+  "44_Wilt": 30.7848,
+  "CIFAR10_4": 268.6908,
+  "20news_2": 267.4934,
+  "20news_4": 127.2558,
+  "SVHN_8": 260.8386,
+  "32_shuttle": 81.4624,
+  "36_speech": 152.4122,
+  "CIFAR10_2": 283.8844,
+  "SVHN_4": 530.6256,
+  "FashionMNIST_9": 361.4692,
+  "3_backdoor": 343.2088,
+  "CIFAR10_3": 278.1432,
+  "FashionMNIST_7": 364.4024,
+  "MNIST-C_canny_edges": 875.4966,
+  "MNIST-C_translate": 860.1336,
+  "imdb": 2185.7696,
+  "MNIST-C_impulse_noise": 880.289,
+  "MNIST-C_scale": 912.3858,
+  "agnews_2": 1288.383,
+  "9_census": 783.2908
+ },
+ "yazim": "2026-10-28T19:33:28",
+ "plan": "hipotezler/K5-ablasyon-plani.md §R6-1"
+}
