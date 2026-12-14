@@ -5,6 +5,8 @@ type: software
 authors:
   - name: "Anonim (çift-kör değerlendirme)"
 license: MIT
+repository-code: "https://github.com/yasemindalciisik27/aile-farkinda-detektor-secimi"
+url: "https://github.com/yasemindalciisik27/aile-farkinda-detektor-secimi"
 keywords:
   - denetimsiz anomali tespiti
   - tablo verisi

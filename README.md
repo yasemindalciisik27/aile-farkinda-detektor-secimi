@@ -126,6 +126,8 @@ data/           veri setleri buraya iner (depoda yok); ayrıntı data/README.md
 | **Rakip depolar** | ADBench `3dac822`, MetaOD `aa1b734`, ELECT `c5081de`, MetaEns `185beda` |
 
 ```bash
+git clone https://github.com/yasemindalciisik27/aile-farkinda-detektor-secimi.git
+cd aile-farkinda-detektor-secimi
 python -m venv .venv
 .venv/Scripts/activate                    # Linux/macOS: source .venv/bin/activate
 pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
@@ -187,7 +189,18 @@ koşumlarıyla yeniden üretilir.
 ## Atıf
 
 Makale çift-kör hakem değerlendirmesinde olduğundan yazar bilgileri paylaşılmamıştır. Atıf bilgisi değerlendirme
-sonrasında eklenecektir.
+sonrasında eklenecektir. Bu depoya şimdilik aşağıdaki biçimde atıf yapılabilir; GitHub'daki **Cite this repository**
+düğmesi de aynı bilgiyi `CITATION.cff` dosyasından üretir.
+
+```bibtex
+@misc{aile_farkinda_detektor_secimi,
+  title        = {Seçici de Kazanmıyor: Tablo anomali tespitinde meta-öğrenilmiş detektör seçimi için
+                  aile-farkında ve harici testli bir değerlendirme protokolü},
+  howpublished = {https://github.com/yasemindalciisik27/aile-farkinda-detektor-secimi},
+  note         = {Kod ve sonuç dosyaları},
+  year         = {2026}
+}
+```
 
 ## Lisans
 
