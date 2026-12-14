@@ -1,0 +1,11 @@
+detektor,dataset,n_seed,seedler,hata
+CBLOF,40_vowels,1,1,ValueError: Could not form valid cluster separation. Please change n_clusters or change clustering method
+CBLOF,41_Waveform,1,5,ValueError: Could not form valid cluster separation. Please change n_clusters or change clustering method
+DAGMM,16_http,5,"1,2,3,4,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,17_InternetAds,4,"1,2,3,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,23_mammography,5,"1,2,3,4,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,33_skin,5,"1,2,3,4,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,34_smtp,2,"1,4",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,35_SpamBase,5,"1,2,3,4,5",skor sonlu değil (1/1263)
+DAGMM,42_WBC,5,"1,2,3,4,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).
+DAGMM,4_breastw,5,"1,2,3,4,5",_LinAlgError: cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 2 is not positive-definite).

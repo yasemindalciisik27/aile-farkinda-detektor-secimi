@@ -1,0 +1,13 @@
+{
+ "split": "tekrarsiz",
+ "asama": 1,
+ "ek": "_nbkduman",
+ "indeks": {
+  "DAGMM": {
+   "1": "sonuclar\\dogrulama\\havuz_nb_kisayol_duman\\birlesik\\DAGMM_s1.npz"
+  },
+  "IForest": {
+   "1": "sonuclar\\dogrulama\\havuz_nb_kisayol_duman\\birlesik\\IForest_s1.npz"
+  }
+ }
+}

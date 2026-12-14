@@ -1,0 +1,105 @@
+{
+ "split": "adbench",
+ "asama": 3,
+ "ek": "",
+ "indeks": {
+  "DeepSVDD": {
+   "1": "runs\\20261028-010544_DeepSVDD_s1\\skorlar.npz",
+   "2": "runs\\20261028-010544_DeepSVDD_s2\\skorlar.npz",
+   "3": "runs\\20261028-010544_DeepSVDD_s3\\skorlar.npz",
+   "4": "runs\\20261028-013135_DeepSVDD_s4\\skorlar.npz",
+   "5": "runs\\20261028-013135_DeepSVDD_s5\\skorlar.npz"
+  },
+  "DAGMM": {
+   "1": "runs\\20261028-013152_DAGMM_s1\\skorlar.npz",
+   "2": "runs\\20261028-015909_DAGMM_s2\\skorlar.npz",
+   "3": "runs\\20261028-020000_DAGMM_s3\\skorlar.npz",
+   "4": "runs\\20261028-020001_DAGMM_s4\\skorlar.npz",
+   "5": "runs\\20261028-022719_DAGMM_s5\\skorlar.npz"
+  },
+  "COF": {
+   "1": "runs\\20261028-022723_COF_s1\\skorlar.npz",
+   "2": "runs\\20261028-022723_COF_s2\\skorlar.npz",
+   "3": "runs\\20261028-022723_COF_s3\\skorlar.npz",
+   "4": "runs\\20261028-022723_COF_s4\\skorlar.npz",
+   "5": "runs\\20261028-022723_COF_s5\\skorlar.npz"
+  },
+  "OCSVM": {
+   "1": "runs\\20261028-022723_OCSVM_s1\\skorlar.npz",
+   "2": "runs\\20261028-022723_OCSVM_s2\\skorlar.npz",
+   "3": "runs\\20261028-025556_OCSVM_s3\\skorlar.npz",
+   "4": "runs\\20261028-025623_OCSVM_s4\\skorlar.npz",
+   "5": "runs\\20261028-025635_OCSVM_s5\\skorlar.npz"
+  },
+  "SOD": {
+   "1": "runs\\20261028-022723_SOD_s1\\skorlar.npz",
+   "2": "runs\\20261028-022723_SOD_s2\\skorlar.npz",
+   "3": "runs\\20261028-022723_SOD_s3\\skorlar.npz",
+   "4": "runs\\20261028-022723_SOD_s4\\skorlar.npz",
+   "5": "runs\\20261028-022723_SOD_s5\\skorlar.npz"
+  },
+  "CBLOF": {
+   "1": "runs\\20261028-025654_CBLOF_s1\\skorlar.npz",
+   "2": "runs\\20261028-025719_CBLOF_s2\\skorlar.npz",
+   "3": "runs\\20261028-030934_CBLOF_s3\\skorlar.npz",
+   "4": "runs\\20261028-031006_CBLOF_s4\\skorlar.npz",
+   "5": "runs\\20261028-032237_CBLOF_s5\\skorlar.npz"
+  },
+  "HBOS": {
+   "1": "runs\\20261028-032251_HBOS_s1\\skorlar.npz",
+   "2": "runs\\20261028-032312_HBOS_s2\\skorlar.npz",
+   "3": "runs\\20261028-032322_HBOS_s3\\skorlar.npz",
+   "4": "runs\\20261028-032445_HBOS_s4\\skorlar.npz",
+   "5": "runs\\20261028-032507_HBOS_s5\\skorlar.npz"
+  },
+  "COPOD": {
+   "1": "runs\\20261028-032518_COPOD_s1\\skorlar.npz",
+   "2": "runs\\20261028-032642_COPOD_s2\\skorlar.npz",
+   "3": "runs\\20261028-032707_COPOD_s3\\skorlar.npz",
+   "4": "runs\\20261028-033210_COPOD_s4\\skorlar.npz",
+   "5": "runs\\20261028-033337_COPOD_s5\\skorlar.npz"
+  },
+  "ECOD": {
+   "1": "runs\\20261028-033349_ECOD_s1\\skorlar.npz",
+   "2": "runs\\20261028-033357_ECOD_s2\\skorlar.npz",
+   "3": "runs\\20261028-033842_ECOD_s3\\skorlar.npz",
+   "4": "runs\\20261028-034011_ECOD_s4\\skorlar.npz",
+   "5": "runs\\20261028-034019_ECOD_s5\\skorlar.npz"
+  },
+  "PCA": {
+   "1": "runs\\20261028-034028_PCA_s1\\skorlar.npz",
+   "2": "runs\\20261028-034528_PCA_s2\\skorlar.npz",
+   "3": "runs\\20261028-034648_PCA_s3\\skorlar.npz",
+   "4": "runs\\20261028-034656_PCA_s4\\skorlar.npz",
+   "5": "runs\\20261028-035424_PCA_s5\\skorlar.npz"
+  },
+  "KNN": {
+   "1": "runs\\20261028-035841_KNN_s1\\skorlar.npz",
+   "2": "runs\\20261028-035900_KNN_s2\\skorlar.npz",
+   "3": "runs\\20261028-035918_KNN_s3\\skorlar.npz",
+   "4": "runs\\20261028-040151_KNN_s4\\skorlar.npz",
+   "5": "runs\\20261028-040208_KNN_s5\\skorlar.npz"
+  },
+  "LOF": {
+   "1": "runs\\20261028-040228_LOF_s1\\skorlar.npz",
+   "2": "runs\\20261028-040312_LOF_s2\\skorlar.npz",
+   "3": "runs\\20261028-040340_LOF_s3\\skorlar.npz",
+   "4": "runs\\20261028-040401_LOF_s4\\skorlar.npz",
+   "5": "runs\\20261028-040405_LOF_s5\\skorlar.npz"
+  },
+  "IForest": {
+   "1": "runs\\20261028-040439_IForest_s1\\skorlar.npz",
+   "2": "runs\\20261028-040455_IForest_s2\\skorlar.npz",
+   "3": "runs\\20261028-040517_IForest_s3\\skorlar.npz",
+   "4": "runs\\20261028-040551_IForest_s4\\skorlar.npz",
+   "5": "runs\\20261028-040611_IForest_s5\\skorlar.npz"
+  },
+  "LODA": {
+   "1": "runs\\20261028-040612_LODA_s1\\skorlar.npz",
+   "2": "runs\\20261028-040630_LODA_s2\\skorlar.npz",
+   "3": "runs\\20261028-040631_LODA_s3\\skorlar.npz",
+   "4": "runs\\20261028-040634_LODA_s4\\skorlar.npz",
+   "5": "runs\\20261028-040659_LODA_s5\\skorlar.npz"
+  }
+ }
+}

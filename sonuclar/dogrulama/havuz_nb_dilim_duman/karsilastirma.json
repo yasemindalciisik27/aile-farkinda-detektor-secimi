@@ -1,0 +1,41 @@
+{
+ "bit_esit_hucre": 2,
+ "farkli_hucre": [],
+ "ab_de_eksik": [],
+ "degisen_birimler": [
+  "20news",
+  "Hepatitis",
+  "Ionosphere",
+  "Lymphography",
+  "MVTec-AD",
+  "Pima",
+  "Stamps",
+  "WBC",
+  "WDBC",
+  "WPBC",
+  "breastw",
+  "glass",
+  "vertebral",
+  "wine"
+ ],
+ "detektor": {
+  "IForest": {
+   "aucroc": {
+    "ort_fark_57": 1.2212,
+    "degisen_birim_ort_abs_fark": 3.6637,
+    "degisen_birim_fark": {
+     "glass": 3.664
+    },
+    "ayni_birim_maks_abs_fark": 0.0
+   },
+   "aucpr": {
+    "ort_fark_57": 0.6392,
+    "degisen_birim_ort_abs_fark": 1.9177,
+    "degisen_birim_fark": {
+     "glass": 1.918
+    },
+    "ayni_birim_maks_abs_fark": 0.0
+   }
+  }
+ }
+}

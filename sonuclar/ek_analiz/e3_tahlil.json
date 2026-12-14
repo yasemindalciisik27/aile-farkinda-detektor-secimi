@@ -1,0 +1,54 @@
+{
+ "n_dosya": 28,
+ "ort_delta_r4": {
+  "LOF": -7.65190465952381,
+  "KNN": -1.3235518452380932,
+  "IForest": -0.3845321523809519
+ },
+ "ga95_delta_r4": {
+  "LOF": [
+   -13.777926447976192,
+   -2.238994606607146
+  ],
+  "KNN": [
+   -2.9428037140476166,
+   -0.043330346309521664
+  ],
+  "IForest": [
+   -0.7669698222619047,
+   -0.029194735654758112
+  ]
+ },
+ "ort_delta_LOF_rho": -4.978104174312382,
+ "medyan_delta_LOF_rho": -1.642264183386665,
+ "n_uc_disi": 3,
+ "ort_rho": 2.9357321428571423,
+ "ort_d_LOF_adb_nb": -7.667404126461365,
+ "E": {
+  "E3-E1_LOF_ort_r4_le_-5": {
+   "deger": -7.65190465952381,
+   "gecer": true
+  },
+  "E3-E2_LOF_negatif_pay_ge_0.75": {
+   "deger": 0.6428571428571429,
+   "gecer": false
+  },
+  "E3-E3_IForest_abs_lt_4": {
+   "deger": -0.3845321523809519,
+   "gecer": true
+  },
+  "E3-E4_LOF_lt_KNN": {
+   "LOF": -7.65190465952381,
+   "KNN": -1.3235518452380932,
+   "gecer": true
+  },
+  "E3-E5_spearman_betimsel": {
+   "rho": 0.2950191570881226,
+   "p": 0.12749037350060163,
+   "n": 28,
+   "gecer": true
+  }
+ },
+ "E_hepsi": false,
+ "not": "ek ön-kayıtlı analiz; validation verisi, test kilidine dokunulmadı"
+}

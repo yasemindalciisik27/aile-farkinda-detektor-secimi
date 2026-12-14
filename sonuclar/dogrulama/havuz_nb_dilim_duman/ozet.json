@@ -1,0 +1,71 @@
+{
+ "n_kosum": 2,
+ "detektorler": [
+  "COF",
+  "IForest"
+ ],
+ "n_birim": 3,
+ "seedler": [
+  1
+ ],
+ "eksik_seed": {
+  "COF": [],
+  "IForest": []
+ },
+ "aucroc": {
+  "detektor_ort": {
+   "COF": 80.77180269673944,
+   "IForest": 90.22770562262316
+  },
+  "lit_ort_ayni_birimler": {
+   "COF": 78.17333333333333,
+   "IForest": 89.54
+  },
+  "fark": {
+   "COF": 2.5984693634061102,
+   "IForest": 0.6877056226231559
+  },
+  "kahin": 90.58612856169127,
+  "kahin_lit_ayni_detektor_birim": 89.54,
+  "buyuk_sapma_hucreleri": [
+   [
+    "glass",
+    "COF",
+    80.11,
+    72.24
+   ]
+  ],
+  "spearman_sira": 0.9999999999999999
+ },
+ "aucpr": {
+  "detektor_ort": {
+   "COF": 23.12760056726512,
+   "IForest": 46.30999759884824
+  },
+  "lit_ort_ayni_birimler": {
+   "COF": 22.993333333333336,
+   "IForest": 44.68333333333334
+  },
+  "fark": {
+   "COF": 0.13426723393178364,
+   "IForest": 1.6266642655149042
+  },
+  "kahin": 47.51639989220706,
+  "kahin_lit_ayni_detektor_birim": 44.95666666666667,
+  "buyuk_sapma_hucreleri": [
+   [
+    "cardio",
+    "COF",
+    34.48,
+    28.67
+   ],
+   [
+    "thyroid",
+    "COF",
+    18.11,
+    28.5
+   ]
+  ],
+  "spearman_sira": 0.9999999999999999
+ }
+}

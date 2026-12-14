@@ -1,0 +1,34 @@
+# test açıldıktan sonra, ek analiz olarak (betimsel; karar kuralına girmez). Δ = H04 − SabitIF (60 set, 5 tohum ort.; set_tablosu.csv). pozitif = H04 > SabitIF set sayısı.
+filtre,kova,n,aucpr_ort,aucpr_medyan,aucpr_pozitif,aucpr_negatif,aucroc_ort,aucroc_medyan,aucroc_pozitif,aucroc_negatif
+tümü,tümü,60,-0.5686,-0.0228,29,31,0.9341,0.2421,32,28
+tümü,OddBench,48,-1.2608,-0.0434,22,26,0.2869,0.2336,25,23
+tümü,klasik (ODDS/DAMI/ADRepo/OpenML),12,2.2002,0.4040,7,5,3.5230,1.0553,7,5
+tümü,d≤10,37,-0.9782,-0.1900,15,22,0.1473,0.2458,19,18
+tümü,d 11–50,15,-0.9570,0.0008,8,7,0.8234,0.2384,8,7
+tümü,d>50,8,2.0538,0.3632,6,2,4.7805,0.5915,5,3
+tümü,OddBench d≤10,36,-1.3324,-0.2565,14,22,0.1192,0.0956,18,18
+tümü,OddBench d>10,12,-1.0461,0.1691,8,4,0.7897,0.2336,7,5
+işaretliler hariç,tümü,58,-1.1103,-0.0434,27,31,0.9299,0.2336,30,28
+işaretliler hariç,OddBench,48,-1.2608,-0.0434,22,26,0.2869,0.2336,25,23
+işaretliler hariç,klasik (ODDS/DAMI/ADRepo/OpenML),10,-0.3878,-0.2515,5,5,4.0165,1.4263,5,5
+işaretliler hariç,d≤10,36,-1.3324,-0.2565,14,22,0.1192,0.0956,18,18
+işaretliler hariç,d 11–50,15,-0.9570,0.0008,8,7,0.8234,0.2384,8,7
+işaretliler hariç,d>50,7,-0.2966,0.3477,5,2,5.3272,0.2289,4,3
+işaretliler hariç,OddBench d≤10,36,-1.3324,-0.2565,14,22,0.1192,0.0956,18,18
+işaretliler hariç,OddBench d>10,12,-1.0461,0.1691,8,4,0.7897,0.2336,7,5
+test anomalisi ≥5,tümü,52,-0.8804,-0.0434,25,27,1.0069,0.2336,27,25
+test anomalisi ≥5,OddBench,43,-1.3149,-0.0401,21,22,0.4741,0.2384,23,20
+test anomalisi ≥5,klasik (ODDS/DAMI/ADRepo/OpenML),9,1.1956,-0.6088,4,5,3.5524,-0.0690,4,5
+test anomalisi ≥5,d≤10,31,-1.4189,-0.1900,13,18,0.3520,0.2458,16,15
+test anomalisi ≥5,d 11–50,13,-1.4018,-0.6915,6,7,0.2464,-0.1336,6,7
+test anomalisi ≥5,d>50,8,2.0538,0.3632,6,2,4.7805,0.5915,5,3
+test anomalisi ≥5,OddBench d≤10,31,-1.4189,-0.1900,13,18,0.3520,0.2458,16,15
+test anomalisi ≥5,OddBench d>10,12,-1.0461,0.1691,8,4,0.7897,0.2336,7,5
+bilgilendirici (kâhin D4 AUCROC ≥70),tümü,42,-0.6581,-0.1848,19,23,0.9411,0.2373,22,20
+bilgilendirici (kâhin D4 AUCROC ≥70),OddBench,33,-1.7111,-0.4119,13,20,-0.0089,-0.0024,16,17
+bilgilendirici (kâhin D4 AUCROC ≥70),klasik (ODDS/DAMI/ADRepo/OpenML),9,3.2031,2.2419,6,3,4.4248,1.1565,6,3
+bilgilendirici (kâhin D4 AUCROC ≥70),d≤10,25,-1.3787,-0.6013,8,17,-0.4548,-0.1300,11,14
+bilgilendirici (kâhin D4 AUCROC ≥70),d 11–50,10,-1.0213,-0.0596,5,5,1.0227,1.0863,6,4
+bilgilendirici (kâhin D4 AUCROC ≥70),d>50,7,2.4342,0.3787,6,1,5.8100,0.9541,5,2
+bilgilendirici (kâhin D4 AUCROC ≥70),OddBench d≤10,24,-1.9267,-0.6061,7,17,-0.5219,-0.1380,10,14
+bilgilendirici (kâhin D4 AUCROC ≥70),OddBench d>10,9,-1.1364,0.3477,6,3,1.3590,0.3817,6,3

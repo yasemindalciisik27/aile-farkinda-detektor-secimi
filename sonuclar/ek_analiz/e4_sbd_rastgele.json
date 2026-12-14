@@ -1,0 +1,363 @@
+{
+ "val_r1skor_birim_pr_aucpr": 32.92436841280271,
+ "val_rastgele_aucpr": 30.328092836876333,
+ "val_rastgele_aucroc": 69.70546334561995,
+ "tablo": {
+  "R1-skor_pr": {
+   "aucpr": {
+    "ort": 34.558813407873245,
+    "sd": 1.3399649782300445,
+    "seed": [
+     32.7056,
+     33.6347,
+     35.8501,
+     35.0545,
+     35.5491
+    ]
+   },
+   "aucroc": {
+    "ort": 73.6461263108075,
+    "sd": 1.162988291534545,
+    "seed": [
+     73.5258,
+     71.8476,
+     74.5422,
+     74.8036,
+     73.5114
+    ]
+   },
+   "IForest_orani": {
+    "ort": 0.02975206611570248,
+    "sd": 0.06652764230577887,
+    "seed": [
+     0.1488,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "R1-skor_roc": {
+   "aucpr": {
+    "ort": 32.58988939859254,
+    "sd": 2.6175475667107535,
+    "seed": [
+     30.3237,
+     30.2695,
+     35.7198,
+     35.0545,
+     31.5821
+    ]
+   },
+   "aucroc": {
+    "ort": 71.53583765460715,
+    "sd": 2.5020424019327883,
+    "seed": [
+     71.9428,
+     68.61,
+     72.7978,
+     74.8036,
+     69.5249
+    ]
+   },
+   "IForest_orani": {
+    "ort": 0.0,
+    "sd": 0.0,
+    "seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "R1-skor-birim_pr": {
+   "aucpr": {
+    "ort": 32.92436841280271,
+    "sd": 1.896535966810677,
+    "seed": [
+     33.6067,
+     31.4495,
+     35.8501,
+     32.5326,
+     31.1829
+    ]
+   },
+   "aucroc": {
+    "ort": 71.87217807217291,
+    "sd": 2.0865729301147176,
+    "seed": [
+     73.5967,
+     70.2374,
+     74.5422,
+     71.1368,
+     69.8477
+    ]
+   },
+   "IForest_orani": {
+    "ort": 0.4115702479338843,
+    "sd": 0.46938220066073116,
+    "seed": [
+     0.9504,
+     0.8843,
+     0.0,
+     0.2066,
+     0.0165
+    ]
+   }
+  },
+  "R1-skor-birim_roc": {
+   "aucpr": {
+    "ort": 35.0208045107778,
+    "sd": 0.5307803091442356,
+    "seed": [
+     35.0793,
+     34.4893,
+     35.8501,
+     35.0545,
+     34.6308
+    ]
+   },
+   "aucroc": {
+    "ort": 74.11810150781143,
+    "sd": 0.7688170903736591,
+    "seed": [
+     74.551,
+     72.9361,
+     74.5422,
+     74.8036,
+     73.7576
+    ]
+   },
+   "IForest_orani": {
+    "ort": 0.6,
+    "sd": 0.5477225575051662,
+    "seed": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "Rastgele": {
+   "aucpr": {
+    "ort": 30.328092836876333,
+    "sd": 0.6165382331741169,
+    "seed": [
+     29.3556,
+     30.2474,
+     30.3188,
+     30.9022,
+     30.8164
+    ]
+   },
+   "aucroc": {
+    "ort": 69.70546334561995,
+    "sd": 0.4636932729835697,
+    "seed": [
+     69.8863,
+     68.9497,
+     69.7797,
+     70.2061,
+     69.7055
+    ]
+   },
+   "aucpr_tekrar_sd": {
+    "ort": 1.826113459889171,
+    "sd": 0.10994922385579255,
+    "seed": [
+     1.954,
+     1.7416,
+     1.8322,
+     1.91,
+     1.6928
+    ]
+   },
+   "aucroc_tekrar_sd": {
+    "ort": 1.456687293218153,
+    "sd": 0.162466917721567,
+    "seed": [
+     1.4144,
+     1.5258,
+     1.6976,
+     1.2722,
+     1.3734
+    ]
+   },
+   "aucpr_analitik": {
+    "ort": 30.274914915876998,
+    "sd": 0.5582292280648686,
+    "seed": [
+     29.565,
+     30.0114,
+     30.1249,
+     30.7381,
+     30.9352
+    ]
+   },
+   "aucroc_analitik": {
+    "ort": 69.5973721635639,
+    "sd": 0.5544185946353186,
+    "seed": [
+     69.9831,
+     68.6675,
+     69.5711,
+     70.0448,
+     69.7204
+    ]
+   }
+  }
+ },
+ "insample": {
+  "aucpr": {
+   "IForest_sira_seed": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ],
+   "birinci_seed": [
+    "IForest",
+    "IForest",
+    "CBLOF",
+    "PCA",
+    "CBLOF"
+   ]
+  },
+  "aucroc": {
+   "IForest_sira_seed": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "birinci_seed": [
+    "IForest",
+    "IForest",
+    "CBLOF",
+    "CBLOF",
+    "IForest"
+   ]
+  }
+ },
+ "P_R1skor_yeniden": {
+  "pr_s1": {
+   "kosum": "20261028-144402_R1-skor_pr_nb_s1",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "pr_s2": {
+   "kosum": "20261028-144516_R1-skor_pr_nb_s2",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "pr_s3": {
+   "kosum": "20261028-144605_R1-skor_pr_nb_s3",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "pr_s4": {
+   "kosum": "20261028-144635_R1-skor_pr_nb_s4",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "pr_s5": {
+   "kosum": "20261028-144711_R1-skor_pr_nb_s5",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "roc_s1": {
+   "kosum": "20261028-144404_R1-skor_roc_nb_s1",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "roc_s2": {
+   "kosum": "20261028-144522_R1-skor_roc_nb_s2",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "roc_s3": {
+   "kosum": "20261028-144611_R1-skor_roc_nb_s3",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "roc_s4": {
+   "kosum": "20261028-144641_R1-skor_roc_nb_s4",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  },
+  "roc_s5": {
+   "kosum": "20261028-144712_R1-skor_roc_nb_s5",
+   "secim_esit": true,
+   "val_fark_pr": 0.0,
+   "val_fark_roc": 0.0
+  }
+ },
+ "P_gecer": true,
+ "E": {
+  "E4-T1_IForest_orani_ge_0.8": false,
+  "E4-T1_val_aucpr_SabitIF_0.5_icinde": false,
+  "E4-T2_birim_gt_dosya": false,
+  "E4-T3_rastgele_lt_SabitIF_eksi3": true,
+  "E4-T3_rastgele_lt_her_secici": true
+ },
+ "leaderboard_ref": {
+  "SabitIF": {
+   "val_aucpr_ort": 34.92,
+   "val_aucroc_ort": 73.7
+  },
+  "MetaOD": {
+   "val_aucpr_ort": 31.82,
+   "val_aucroc_ort": 69.39
+  },
+  "ELECT": {
+   "val_aucpr_ort": 33.55,
+   "val_aucroc_ort": 72.96
+  },
+  "MetaEns": {
+   "val_aucpr_ort": 33.16,
+   "val_aucroc_ort": 73.93
+  },
+  "R1-skor": {
+   "val_aucpr_ort": 34.56,
+   "val_aucroc_ort": 71.54
+  },
+  "R1-sira": {
+   "val_aucpr_ort": 31.45,
+   "val_aucroc_ort": 71.27
+  },
+  "ENS-z": {
+   "val_aucpr_ort": 36.04,
+   "val_aucroc_ort": 75.36
+  },
+  "H04": {
+   "val_aucpr_ort": 36.24,
+   "val_aucroc_ort": 75.0
+  }
+ },
+ "not": "doğrulama (havuz_nb, aile-LODO-48); test verisi okunmadı",
+ "egitim_sure_sn": 47.7,
+ "cihaz": "cpu",
+ "alt_grup": {
+  "R1-skor_pr": 34.558813407873245,
+  "R1-skor_roc": 32.58988939859254,
+  "R1-skor-birim_pr": 32.92436841280271,
+  "R1-skor-birim_roc": 35.0208045107778,
+  "Rastgele": 30.328092836876333
+ }
+}

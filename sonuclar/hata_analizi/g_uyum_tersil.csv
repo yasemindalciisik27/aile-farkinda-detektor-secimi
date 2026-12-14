@@ -1,0 +1,4 @@
+uyum_tersil,n_birim,uyum_min,uyum_max,regret_LODO_aucroc,ens_z13_eksi_LODO_aucroc,ens_z13_kazanir_aucroc,regret_LODO_aucpr,ens_z13_eksi_LODO_aucpr,ens_z13_kazanir_aucpr
+dusuk,19,0.4926,0.7903,6.0820,0.8534,10,17.4252,6.6455,15
+orta,19,0.7909,0.8862,10.9847,3.5415,12,13.0098,3.7290,12
+yuksek,19,0.8911,0.9502,4.7526,0.1923,9,4.1210,-2.4244,6

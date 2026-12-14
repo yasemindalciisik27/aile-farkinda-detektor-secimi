@@ -1,0 +1,13 @@
+{
+ "split": "tekrarsiz",
+ "asama": 1,
+ "ek": "_nbduman",
+ "indeks": {
+  "IForest": {
+   "1": "runs\\20261028-074850_IForest_nbduman_s1\\skorlar.npz"
+  },
+  "COF": {
+   "1": "sonuclar\\_duman_nb_topla\\birlesik\\COF_s1.npz"
+  }
+ }
+}
