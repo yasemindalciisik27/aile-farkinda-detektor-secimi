@@ -1,0 +1,81 @@
+varyant,seed,run,kuyruk,n_dosya,n_birim,kapsam_hatasi,n_katlama,uye,kova,kova_kartla_ayni,kova_atamasi,tur2_bit_esit,olcek_baskinligi_maks,nan,val_vs_birim_fark
+H07_pr_nb,1,20261028-194423_H07_pr_nb_s1,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,HBOS} {IForest,CBLOF} {LOF,PCA} {KNN,LODA} {ECOD,COPOD}",,0.1276,False,1.1175730932677652e-05
+H07_pr_nb,2,20261028-194444_H07_pr_nb_s2,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,IForest} {LOF,HBOS} {KNN,CBLOF} {ECOD,PCA} {COPOD,LODA}",,0.1355,False,4.689530207713233e-05
+H07_pr_nb,3,20261028-194505_H07_pr_nb_s3,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,LOF} {KNN,IForest} {ECOD,HBOS} {COPOD,CBLOF} {LODA,PCA}",,0.1227,False,3.142664178312771e-05
+H07_pr_nb,4,20261028-194523_H07_pr_nb_s4,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,KNN} {ECOD,LOF} {COPOD,IForest} {LODA,HBOS} {PCA,CBLOF}",,0.1288,False,4.6397362638117556e-05
+H07_pr_nb,5,20261028-194542_H07_pr_nb_s5,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,ECOD} {COPOD,KNN} {LODA,LOF} {PCA,IForest} {CBLOF,HBOS}",,0.1292,False,2.0091730142723918e-05
+H07_roc_nb,1,20261028-194434_H07_roc_nb_s1,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,HBOS} {IForest,CBLOF} {LOF,PCA} {KNN,LODA} {ECOD,COPOD}",,0.1276,False,1.1175730932677652e-05
+H07_roc_nb,2,20261028-194455_H07_roc_nb_s2,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,IForest} {LOF,HBOS} {KNN,CBLOF} {ECOD,PCA} {COPOD,LODA}",,0.1355,False,4.689530207713233e-05
+H07_roc_nb,3,20261028-194515_H07_roc_nb_s3,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,LOF} {KNN,IForest} {ECOD,HBOS} {COPOD,CBLOF} {LODA,PCA}",,0.1227,False,3.142664178312771e-05
+H07_roc_nb,4,20261028-194533_H07_roc_nb_s4,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,KNN} {ECOD,LOF} {COPOD,IForest} {LODA,HBOS} {PCA,CBLOF}",,0.1288,False,4.6397362638117556e-05
+H07_roc_nb,5,20261028-194551_H07_roc_nb_s5,tur3-nb,121,57,0,48,10.0,5.0,1.0,"{SOD,ECOD} {COPOD,KNN} {LODA,LOF} {PCA,IForest} {CBLOF,HBOS}",,0.1292,False,2.0091730142723918e-05
+H04_pr_nb_t3,1,20261028-194423_H04_pr_nb_t3_s1,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.4505385354700593e-05
+H04_pr_nb_t3,2,20261028-194445_H04_pr_nb_t3_s2,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.8071248586059028e-05
+H04_pr_nb_t3,3,20261028-194505_H04_pr_nb_t3_s3,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.9629751239212965e-05
+H04_pr_nb_t3,4,20261028-194523_H04_pr_nb_t3_s4,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.063103558924695e-05
+H04_pr_nb_t3,5,20261028-194542_H04_pr_nb_t3_s5,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.5346300418505052e-05
+H04_roc_nb_t3,1,20261028-194434_H04_roc_nb_t3_s1,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.4505385354700593e-05
+H04_roc_nb_t3,2,20261028-194455_H04_roc_nb_t3_s2,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.8071248586059028e-05
+H04_roc_nb_t3,3,20261028-194515_H04_roc_nb_t3_s3,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.9629751239212965e-05
+H04_roc_nb_t3,4,20261028-194533_H04_roc_nb_t3_s4,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.063103558924695e-05
+H04_roc_nb_t3,5,20261028-194551_H04_roc_nb_t3_s5,tur3-nb,121,57,0,48,10.0,,,,1.0,,False,2.5346300418505052e-05
+ENS-z_pr_nb_t3,1,20261028-194423_ENS-z_pr_nb_t3_s1,tur3-nb,121,57,0,48,,,,,1.0,,False,4.3972459579322276e-05
+ENS-z_pr_nb_t3,2,20261028-194445_ENS-z_pr_nb_t3_s2,tur3-nb,121,57,0,48,,,,,1.0,,False,2.7857220047167175e-05
+ENS-z_pr_nb_t3,3,20261028-194506_ENS-z_pr_nb_t3_s3,tur3-nb,121,57,0,48,,,,,1.0,,False,2.0525470588950157e-05
+ENS-z_pr_nb_t3,4,20261028-194525_ENS-z_pr_nb_t3_s4,tur3-nb,121,57,0,48,,,,,1.0,,False,2.7356717950510756e-05
+ENS-z_pr_nb_t3,5,20261028-194544_ENS-z_pr_nb_t3_s5,tur3-nb,121,57,0,48,,,,,1.0,,False,3.994933184259253e-05
+ENS-z_roc_nb_t3,1,20261028-194434_ENS-z_roc_nb_t3_s1,tur3-nb,121,57,0,48,,,,,1.0,,False,4.3972459579322276e-05
+ENS-z_roc_nb_t3,2,20261028-194456_ENS-z_roc_nb_t3_s2,tur3-nb,121,57,0,48,,,,,1.0,,False,2.7857220047167175e-05
+ENS-z_roc_nb_t3,3,20261028-194516_ENS-z_roc_nb_t3_s3,tur3-nb,121,57,0,48,,,,,1.0,,False,2.0525470588950157e-05
+ENS-z_roc_nb_t3,4,20261028-194534_ENS-z_roc_nb_t3_s4,tur3-nb,121,57,0,48,,,,,1.0,,False,2.7356717950510756e-05
+ENS-z_roc_nb_t3,5,20261028-194553_ENS-z_roc_nb_t3_s5,tur3-nb,121,57,0,48,,,,,1.0,,False,3.994933184259253e-05
+SabitIF_pr_nb_t3,1,20261028-194423_SabitIF_pr_nb_t3_s1,tur3-nb,121,57,0,48,,,,,1.0,,False,3.554185586551739e-05
+SabitIF_pr_nb_t3,2,20261028-194445_SabitIF_pr_nb_t3_s2,tur3-nb,121,57,0,48,,,,,1.0,,False,3.155152215583712e-05
+SabitIF_pr_nb_t3,3,20261028-194506_SabitIF_pr_nb_t3_s3,tur3-nb,121,57,0,48,,,,,1.0,,False,3.9382315655700495e-05
+SabitIF_pr_nb_t3,4,20261028-194525_SabitIF_pr_nb_t3_s4,tur3-nb,121,57,0,48,,,,,1.0,,False,3.1418220089562965e-05
+SabitIF_pr_nb_t3,5,20261028-194544_SabitIF_pr_nb_t3_s5,tur3-nb,121,57,0,48,,,,,1.0,,False,1.529162067015477e-05
+SabitIF_roc_nb_t3,1,20261028-194435_SabitIF_roc_nb_t3_s1,tur3-nb,121,57,0,48,,,,,1.0,,False,3.554185586551739e-05
+SabitIF_roc_nb_t3,2,20261028-194456_SabitIF_roc_nb_t3_s2,tur3-nb,121,57,0,48,,,,,1.0,,False,3.155152215583712e-05
+SabitIF_roc_nb_t3,3,20261028-194516_SabitIF_roc_nb_t3_s3,tur3-nb,121,57,0,48,,,,,1.0,,False,3.9382315655700495e-05
+SabitIF_roc_nb_t3,4,20261028-194535_SabitIF_roc_nb_t3_s4,tur3-nb,121,57,0,48,,,,,1.0,,False,3.1418220089562965e-05
+SabitIF_roc_nb_t3,5,20261028-194553_SabitIF_roc_nb_t3_s5,tur3-nb,121,57,0,48,,,,,1.0,,False,1.529162067015477e-05
+H07_pr_ab,1,20261028-195113_H07_pr_ab_s1,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,HBOS} {IForest,CBLOF} {LOF,PCA} {KNN,LODA} {ECOD,COPOD}",,0.1336,False,3.334540731003699e-05
+H07_pr_ab,2,20261028-195143_H07_pr_ab_s2,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,IForest} {LOF,HBOS} {KNN,CBLOF} {ECOD,PCA} {COPOD,LODA}",,0.1398,False,4.491121649152774e-05
+H07_pr_ab,3,20261028-195214_H07_pr_ab_s3,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,LOF} {KNN,IForest} {ECOD,HBOS} {COPOD,CBLOF} {LODA,PCA}",,0.1289,False,4.715148460832097e-05
+H07_pr_ab,4,20261028-195246_H07_pr_ab_s4,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,KNN} {ECOD,LOF} {COPOD,IForest} {LODA,HBOS} {PCA,CBLOF}",,0.1404,False,2.36944917872961e-05
+H07_pr_ab,5,20261028-195317_H07_pr_ab_s5,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,ECOD} {COPOD,KNN} {LODA,LOF} {PCA,IForest} {CBLOF,HBOS}",,0.1361,False,4.8355299583136e-05
+H07_roc_ab,1,20261028-195127_H07_roc_ab_s1,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,HBOS} {IForest,CBLOF} {LOF,PCA} {KNN,LODA} {ECOD,COPOD}",,0.1336,False,3.334540731003699e-05
+H07_roc_ab,2,20261028-195159_H07_roc_ab_s2,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,IForest} {LOF,HBOS} {KNN,CBLOF} {ECOD,PCA} {COPOD,LODA}",,0.1398,False,4.491121649152774e-05
+H07_roc_ab,3,20261028-195229_H07_roc_ab_s3,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,LOF} {KNN,IForest} {ECOD,HBOS} {COPOD,CBLOF} {LODA,PCA}",,0.1289,False,4.715148460832097e-05
+H07_roc_ab,4,20261028-195302_H07_roc_ab_s4,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,KNN} {ECOD,LOF} {COPOD,IForest} {LODA,HBOS} {PCA,CBLOF}",,0.1404,False,2.36944917872961e-05
+H07_roc_ab,5,20261028-195333_H07_roc_ab_s5,tur3-adbench-v2,121,57,0,48,10.0,5.0,1.0,"{SOD,ECOD} {COPOD,KNN} {LODA,LOF} {PCA,IForest} {CBLOF,HBOS}",,0.1361,False,4.8355299583136e-05
+H04_pr_ab_t3,1,20261028-195113_H04_pr_ab_t3_s1,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,3.241470527370893e-05
+H04_pr_ab_t3,2,20261028-195143_H04_pr_ab_t3_s2,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,5.56515854555073e-06
+H04_pr_ab_t3,3,20261028-195214_H04_pr_ab_t3_s3,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,2.442982146533268e-05
+H04_pr_ab_t3,4,20261028-195246_H04_pr_ab_t3_s4,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,3.642979836371296e-05
+H04_pr_ab_t3,5,20261028-195318_H04_pr_ab_t3_s5,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,4.6724489038751926e-05
+H04_roc_ab_t3,1,20261028-195127_H04_roc_ab_t3_s1,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,3.241470527370893e-05
+H04_roc_ab_t3,2,20261028-195159_H04_roc_ab_t3_s2,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,5.56515854555073e-06
+H04_roc_ab_t3,3,20261028-195230_H04_roc_ab_t3_s3,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,2.442982146533268e-05
+H04_roc_ab_t3,4,20261028-195302_H04_roc_ab_t3_s4,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,3.642979836371296e-05
+H04_roc_ab_t3,5,20261028-195334_H04_roc_ab_t3_s5,tur3-adbench-v2,121,57,0,48,10.0,,,,1.0,,False,4.6724489038751926e-05
+ENS-z_pr_ab_t3,1,20261028-195113_ENS-z_pr_ab_t3_s1,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.521727097284156e-05
+ENS-z_pr_ab_t3,2,20261028-195144_ENS-z_pr_ab_t3_s2,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,2.0880592259686637e-05
+ENS-z_pr_ab_t3,3,20261028-195215_ENS-z_pr_ab_t3_s3,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.549267063680418e-05
+ENS-z_pr_ab_t3,4,20261028-195247_ENS-z_pr_ab_t3_s4,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,1.941293044893655e-05
+ENS-z_pr_ab_t3,5,20261028-195320_ENS-z_pr_ab_t3_s5,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,2.007852402385879e-05
+ENS-z_roc_ab_t3,1,20261028-195127_ENS-z_roc_ab_t3_s1,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.521727097284156e-05
+ENS-z_roc_ab_t3,2,20261028-195159_ENS-z_roc_ab_t3_s2,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,2.0880592259686637e-05
+ENS-z_roc_ab_t3,3,20261028-195230_ENS-z_roc_ab_t3_s3,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.549267063680418e-05
+ENS-z_roc_ab_t3,4,20261028-195304_ENS-z_roc_ab_t3_s4,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,1.941293044893655e-05
+ENS-z_roc_ab_t3,5,20261028-195337_ENS-z_roc_ab_t3_s5,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,2.007852402385879e-05
+SabitIF_pr_ab_t3,1,20261028-195113_SabitIF_pr_ab_t3_s1,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.36649289494062e-05
+SabitIF_pr_ab_t3,2,20261028-195144_SabitIF_pr_ab_t3_s2,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.126671621345167e-05
+SabitIF_pr_ab_t3,3,20261028-195216_SabitIF_pr_ab_t3_s3,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.9413759029448556e-05
+SabitIF_pr_ab_t3,4,20261028-195249_SabitIF_pr_ab_t3_s4,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.854187825742429e-05
+SabitIF_pr_ab_t3,5,20261028-195322_SabitIF_pr_ab_t3_s5,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.8198749649609454e-05
+SabitIF_roc_ab_t3,1,20261028-195127_SabitIF_roc_ab_t3_s1,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.36649289494062e-05
+SabitIF_roc_ab_t3,2,20261028-195200_SabitIF_roc_ab_t3_s2,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.126671621345167e-05
+SabitIF_roc_ab_t3,3,20261028-195231_SabitIF_roc_ab_t3_s3,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.9413759029448556e-05
+SabitIF_roc_ab_t3,4,20261028-195305_SabitIF_roc_ab_t3_s4,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,4.854187825742429e-05
+SabitIF_roc_ab_t3,5,20261028-195338_SabitIF_roc_ab_t3_s5,tur3-adbench-v2,121,57,0,48,,,,,1.0,,False,3.8198749649609454e-05
