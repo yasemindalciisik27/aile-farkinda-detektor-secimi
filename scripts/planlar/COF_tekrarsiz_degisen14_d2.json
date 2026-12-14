@@ -1,0 +1,51 @@
+{
+ "detektor": "COF",
+ "split": "tekrarsiz",
+ "kume": "20news,Hepatitis,Ionosphere,Lymphography,MVTec-AD,Pima,Stamps,WBC,WDBC,WPBC,breastw,glass,vertebral,wine",
+ "N": 2,
+ "dilimler": [
+  [
+   "20news_0",
+   "20news_4",
+   "20news_5"
+  ],
+  [
+   "20news_1",
+   "20news_2",
+   "20news_3",
+   "15_Hepatitis",
+   "18_Ionosphere",
+   "21_Lymphography",
+   "MVTec-AD_bottle",
+   "MVTec-AD_cable",
+   "MVTec-AD_capsule",
+   "MVTec-AD_carpet",
+   "MVTec-AD_grid",
+   "MVTec-AD_hazelnut",
+   "MVTec-AD_leather",
+   "MVTec-AD_metal_nut",
+   "MVTec-AD_pill",
+   "MVTec-AD_screw",
+   "MVTec-AD_tile",
+   "MVTec-AD_toothbrush",
+   "MVTec-AD_transistor",
+   "MVTec-AD_wood",
+   "MVTec-AD_zipper",
+   "29_Pima",
+   "37_Stamps",
+   "42_WBC",
+   "43_WDBC",
+   "46_WPBC",
+   "4_breastw",
+   "14_glass",
+   "39_vertebral",
+   "45_wine"
+  ]
+ ],
+ "tahmini_sn": [
+  137,
+  134
+ ],
+ "tahmini_toplam_sn": 272,
+ "maliyet_modeli": "n_train^2*(d+10)*2.46e-08 s (k3-havuz-cpu-v2 COF log kalibrasyonu, log-log r=0.993)"
+}

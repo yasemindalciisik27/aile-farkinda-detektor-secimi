@@ -1,0 +1,21 @@
+{
+ "detektor": "COF",
+ "split": "tekrarsiz",
+ "kume": "duman",
+ "N": 2,
+ "dilimler": [
+  [
+   "38_thyroid"
+  ],
+  [
+   "14_glass",
+   "6_cardio"
+  ]
+ ],
+ "tahmini_sn": [
+  3,
+  1
+ ],
+ "tahmini_toplam_sn": 4,
+ "maliyet_modeli": "n_train^2*(d+10)*2.46e-08 s (k3-havuz-cpu-v2 COF log kalibrasyonu, log-log r=0.993)"
+}

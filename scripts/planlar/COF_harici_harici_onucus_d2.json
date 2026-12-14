@@ -1,0 +1,26 @@
+{
+ "detektor": "COF",
+ "split": "harici",
+ "kume": "harici_onucus",
+ "N": 2,
+ "dilimler": [
+  [
+   "w7a",
+   "AID362",
+   "arrhythmia",
+   "Parkinson",
+   "chess_krkopt"
+  ],
+  [
+   "odd_GeographicSeverity",
+   "apascal",
+   "odd_SystemHealth",
+   "R10_corn"
+  ]
+ ],
+ "tahmini_sn": [
+  463,
+  469
+ ],
+ "maliyet_modeli": "n_train^2*(d+10)*2.46e-08 s (dilim_plani.py ile aynı)"
+}

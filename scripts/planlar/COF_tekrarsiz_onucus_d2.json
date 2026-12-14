@@ -1,0 +1,31 @@
+{
+ "detektor": "COF",
+ "split": "tekrarsiz",
+ "kume": "onucus",
+ "N": 2,
+ "dilimler": [
+  [
+   "9_census",
+   "agnews_0",
+   "agnews_2"
+  ],
+  [
+   "11_donors",
+   "3_backdoor",
+   "17_InternetAds",
+   "16_http",
+   "agnews_1",
+   "agnews_3",
+   "29_Pima",
+   "45_wine",
+   "40_vowels",
+   "31_satimage-2"
+  ]
+ ],
+ "tahmini_sn": [
+  2490,
+  2256
+ ],
+ "tahmini_toplam_sn": 4746,
+ "maliyet_modeli": "n_train^2*(d+10)*2.46e-08 s (k3-havuz-cpu-v2 COF log kalibrasyonu, log-log r=0.993)"
+}

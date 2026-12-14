@@ -1,0 +1,27 @@
+{
+ "detektor": "COF",
+ "split": "tekrarsiz",
+ "kume": "Pima,wine,20news,Hepatitis",
+ "N": 2,
+ "dilimler": [
+  [
+   "20news_0",
+   "20news_4",
+   "20news_5"
+  ],
+  [
+   "29_Pima",
+   "45_wine",
+   "20news_1",
+   "20news_2",
+   "20news_3",
+   "15_Hepatitis"
+  ]
+ ],
+ "tahmini_sn": [
+  137,
+  121
+ ],
+ "tahmini_toplam_sn": 259,
+ "maliyet_modeli": "n_train^2*(d+10)*2.46e-08 s (k3-havuz-cpu-v2 COF log kalibrasyonu, log-log r=0.993)"
+}
