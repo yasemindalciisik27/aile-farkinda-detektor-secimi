@@ -1,0 +1,44 @@
+{
+ "_aciklama": "ÖN-KAYIT (K4 tur 1, deney-yurutucu, 2026-10-28): koşumdan ÖNCE. MetaEns tam (5 seed, 8 katlama-dilimi/seed). Karşılaştırma referansları tur1-nb'de (R1-skor_pr_nb): +5 AUCPR İNCELE eşiği şef tarafından leaderboard ile denetlenir.",
+ "metrik": "val_hedef",
+ "yon": "max",
+ "asama": {
+  "3": {
+   "aciklama": "TAM (tek aşama; kod yolları tur1-nb aşama 1–2'de sınandı)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya",
+     "alt": 121,
+     "ust": 121
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_birim",
+     "alt": 57,
+     "ust": 57
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_R1s",
+     "alt": -10.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  }
+ },
+ "_kuyruk": "tur1-nb-metaens"
+}

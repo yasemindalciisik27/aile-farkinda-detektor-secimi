@@ -1,0 +1,74 @@
+{
+ "_aciklama": "ÖN-KAYIT (hipotezler/ek-analiz-onkayit.md §E2). Koşumdan önce yazıldı; değiştirilmez.",
+ "metrik": "val_hedef",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — üç yol da tek katlamada çalışıyor",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — E2-T1 (tek iş parçacıklı LOO ≡ LODO, bit-eşit) bağlayıcı: tutmazsa H-E2 reddedilir, E2-b koşulmaz",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "e2_T1_gecer",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "ön-kayıt §E2 E2-T1"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "e2_T1_n",
+     "alt": 6,
+     "ust": 6
+    },
+    {
+     "tur": "min_kosum",
+     "n": 14
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — E2-b LOOd (1 iş parçacığı) 3 tohum; kapsam",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya",
+     "alt": 121,
+     "ust": 121
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_birim",
+     "alt": 57,
+     "ust": 57
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  }
+ }
+}

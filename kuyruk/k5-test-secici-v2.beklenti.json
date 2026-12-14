@@ -1,0 +1,119 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 test seçicileri v2, deney-yurutucu, 2026-10-29): protokol sonuclar/test-protokolu.md + Düzeltme 1. Metrik test_hedef. Kurallar YALNIZ MEKANİK (kapsam, sonlu, IForest kaybı = DUR, projeksiyon); test SONUÇLARINA göre kuyruk DURDURULMAZ. Aşama 0 satırında 'test_hedef' = toplanan hücre yüzdesi (sonuç değil).",
+ "metrik": "test_hedef",
+ "yon": "max",
+ "asama": {
+  "0": {
+   "aciklama": "TOPLAMA + P-kapısı",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hucre",
+     "alt": 4200,
+     "ust": 4200,
+     "kaynak": "60 × 14 × 5 (Düzeltme 1)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "if_kayip",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "protokol §6"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "1": {
+   "aciklama": "DUMAN — seed 1, 3 test seti, küçültülmüş MetaOD/MetaEns eğitimi",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "protokol §6"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 11
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — seed 1, 60 set, tam eğitim (süre ölçümü)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "protokol §6"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 6000.0,
+     "kaynak": "protokol §7 bütçe-DUR: tam = 5 × ön-uçuş; 8 sa × 12 paralel / 55 satır ≈ 6280 s"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 11
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — seed 1–5",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "protokol §6"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k5-test-secici-v2"
+}

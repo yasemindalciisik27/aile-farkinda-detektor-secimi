@@ -1,0 +1,120 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 test havuzu, deney-yurutucu, 2026-10-29): protokol sonuclar/test-protokolu.md'den, koşumdan ÖNCE. Metrik test_aucroc (kilitli küme; aşama 0 satırında 'test_aucroc' = bölmesi yazılan set yüzdesi, sonuç DEĞİL). Kurallar MEKANİK + IForest makul aralığı; projeksiyon > 8 sa kuralı ön-uçuş egitim_sure_sn ≤ 820 s ile (protokol §7).",
+ "metrik": "test_aucroc",
+ "yon": "max",
+ "asama": {
+  "0": {
+   "aciklama": "HAZIRLIK — bölme + COF planı",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_set",
+     "alt": 61,
+     "ust": 61,
+     "kaynak": "protokol §1"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_seed",
+     "alt": 5,
+     "ust": 5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_red_disarida",
+     "alt": 2,
+     "ust": 2
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "1": {
+   "aciklama": "DUMAN — HeartDisease, cmc, odd_BluetoothRecommendation · seed 1 · 14 detektör",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "IForest_harici_duman_kismi-test",
+     "alt": 43.2,
+     "ust": 100.0,
+     "kaynak": "ADBench havuz_nb IForest birim AUCROC dağılımı (57 birim, 5 seed ort.): ortalama 73.7, sd 17.6; k setlik ortalama için ±3·sd/√k. Test etiketlerinden türetilmedi; işaret dönmesi/çökme yakalayıcı (protokol §7) (k=3)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 14
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — 10 set (w7a, GeographicSeverity, DifferentialExpression, apascal, AID362, arrhythmia, Parkinson, SystemHealth, chess_krkopt, R10_corn) · seed 1,2",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "IForest_harici_onucus-test",
+     "alt": 57.0,
+     "ust": 90.4,
+     "kaynak": "ADBench havuz_nb IForest birim AUCROC dağılımı (57 birim, 5 seed ort.): ortalama 73.7, sd 17.6; k setlik ortalama için ±3·sd/√k. Test etiketlerinden türetilmedi; işaret dönmesi/çökme yakalayıcı (protokol §7) (k=10)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 820.0,
+     "kaynak": "protokol §7 bütçe-DUR: 8 sa × 12 paralel = 96 CPU-sa → (det, seed) başına ≤ 4937 s; ön-uçuş ≥ 1/6 → ≤ 820 s"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 30
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — 61 set × 14 det × 5 seed (kapı otomatik değil; toplama k5-test-secici aşama 0)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 75
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k5-test-havuz"
+}

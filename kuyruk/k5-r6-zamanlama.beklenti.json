@@ -1,0 +1,92 @@
+{
+ "_aciklama": "ÖN-KAYIT (R6, deney-yurutucu, 2026-10-28; dosya kümesi sonuclar/r6_zamanlama/dosya_kumesi.json koşumdan önce yazıldı). Metrik val_projeksiyon_sa (tam ölçümün öngörülen duvar süresi, sa). Aşama kapısı: projeksiyon ≤ 7 sa, P1 ihlali 0, başlangıçta başka env/.venv python süreci 0. Kuyruk --paralel 1 ile ve BAŞKA KUYRUK KOŞMAZKEN başlatılır (§R6-2).",
+ "metrik": "val_projeksiyon_sa",
+ "yon": "min",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 7.0,
+     "kaynak": "hipotezler/K5-ablasyon-plani.md §R6-4: duman ya da ön-uçuş projeksiyonu > 7 sa ise koşum durur ve kullanıcıya sorulur"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 7.0,
+     "kaynak": "hipotezler/K5-ablasyon-plani.md §R6-4: duman ya da ön-uçuş projeksiyonu > 7 sa ise koşum durur ve kullanıcıya sorulur"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kapılar P1–P6 kapilar.json'da; P2/P3/P5 işaretleri tahlilde)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k5-r6-zamanlama"
+}

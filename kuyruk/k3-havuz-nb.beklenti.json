@@ -1,0 +1,198 @@
+{
+ "_aciklama": "ÖN-KAYIT (K4, deney-yurutucu, 2026-10-28): koşumdan ÖNCE yazıldı, sonradan değişmez. Metrik val_aucroc = ADBench iç test bölmesinde AUCROC×100, split TEKRARSIZ (ana protokol, kullanıcı kararı 2026-10-28 sabah). Literatür çıpası (D4) bootstrap'lı bölmede ölçüldüğü için birebir geçerli DEĞİL; çıpa = kendi ADBench-birebir havuzumuz (replikasyon YEŞİL). Not: yazımdan önce foreground dumanda IForest/COF tekrarsız duman (seed 1) koşuldu (dilim birleştirme + bit-eşitlik doğrulaması: runs/*_nbduman_*); toleranslar o değerlerden değil ADBench ölçümü + Hanley–McNeil SE'den türetildi.",
+ "metrik": "val_aucroc",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — glass, cardio, thyroid · seed 1 · 14 detektör (COF 2 dosya-dilimi) · split tekrarsiz",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC/AUCPR tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 15
+    },
+    {
+     "tur": "aralik",
+     "varyant": "IForest_nb_duman",
+     "alt": 71.3,
+     "ust": 100.0,
+     "kaynak": "K3 ölçümü IForest_duman seed 1 = 89.01 (ADBench bölmesi; runs/20261028-014009_IForest_duman_s1); cardio/thyroid bölmesi aynı (bit-eşit), glass değişir (tekrarsız test 65 satır/3 anomali): glass AUC farkının Hanley–McNeil SE'si ≈17.7 → 3 birim ortalamasında 5.9; ±3σ = ±17.7"
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — 10 birim (onucus: census, donors, backdoor, InternetAds, http, agnews, Pima, wine, vowels, satimage-2) · seed 1,2 · bütün kollar (COF 2 dosya-dilimi, agnews birimi iki dilime bölünür)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC/AUCPR tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 30
+    },
+    {
+     "tur": "aralik",
+     "varyant": "CBLOF_nb_onucus",
+     "alt": 68.5,
+     "ust": 76.5,
+     "kaynak": "CBLOF ADBench-bölmesi ön-uçuş ortalaması 72.501 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "COPOD_nb_onucus",
+     "alt": 72.04,
+     "ust": 80.04,
+     "kaynak": "COPOD ADBench-bölmesi ön-uçuş ortalaması 76.043 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DAGMM_nb_onucus",
+     "alt": 60.89,
+     "ust": 68.89,
+     "kaynak": "DAGMM ADBench-bölmesi ön-uçuş ortalaması 64.889 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DeepSVDD_nb_onucus",
+     "alt": 64.42,
+     "ust": 72.42,
+     "kaynak": "DeepSVDD ADBench-bölmesi ön-uçuş ortalaması 68.422 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "ECOD_nb_onucus",
+     "alt": 72.36,
+     "ust": 80.36,
+     "kaynak": "ECOD ADBench-bölmesi ön-uçuş ortalaması 76.363 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "HBOS_nb_onucus",
+     "alt": 73.04,
+     "ust": 81.04,
+     "kaynak": "HBOS ADBench-bölmesi ön-uçuş ortalaması 77.044 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "IForest_nb_onucus",
+     "alt": 72.02,
+     "ust": 80.02,
+     "kaynak": "IForest ADBench-bölmesi ön-uçuş ortalaması 76.022 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "KNN_nb_onucus",
+     "alt": 63.59,
+     "ust": 71.59,
+     "kaynak": "KNN ADBench-bölmesi ön-uçuş ortalaması 67.595 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "LODA_nb_onucus",
+     "alt": 55.21,
+     "ust": 63.21,
+     "kaynak": "LODA ADBench-bölmesi ön-uçuş ortalaması 59.21 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "LOF_nb_onucus",
+     "alt": 56.24,
+     "ust": 64.24,
+     "kaynak": "LOF ADBench-bölmesi ön-uçuş ortalaması 60.24 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "OCSVM_nb_onucus",
+     "alt": 69.89,
+     "ust": 77.89,
+     "kaynak": "OCSVM ADBench-bölmesi ön-uçuş ortalaması 73.888 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "PCA_nb_onucus",
+     "alt": 72.81,
+     "ust": 80.81,
+     "kaynak": "PCA ADBench-bölmesi ön-uçuş ortalaması 76.809 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "SOD_nb_onucus",
+     "alt": 62.03,
+     "ust": 70.03,
+     "kaynak": "SOD ADBench-bölmesi ön-uçuş ortalaması 66.032 (seed 1,2). k3-havuz-cpu-v2 / k3-havuz-derin aşama-2 ölçümü (ADBench birebir bölme, aynı seed 1,2, aynı 10 birim; sonuclar/beklenti-k3-havuz-cpu-v2-asama2.md). 10 birimin 8'inde (n≥1000) tekrarsız bölme ADBench bölmesiyle İNDEKS DÜZEYİNDE AYNI (data/splits: 93/121 dosya; duman doğrulaması: IForest cardio/thyroid skorları bit-eşit) ve rakip_kos her dosyada set_seed çağırdığı için o birimlerde sonuç bit-eşit beklenir. Değişen 2 birim (Pima: tekrarsız test 231 satır/81 anomali; wine: 39/3) için Hanley–McNeil AUC SE'si (iki bölmenin farkı) → 10-birim ortalama farkının SE'si 1.79 puan/seed, 2 seed → 1.27; tolerans ±3σ ≈ ±4.0. Yön: iki yönlü — K2 sızıntı ölçümü (data/data_manifest.md V5-2): bootstrap'lı bölmede wine test satırlarının 297/300'ü, Pima'nın 170/300'ü train'de; kopyalama iki sınıfı da etkiler (tabakalı), net işaret önceden bilinmez; kopya-duyarlı detektörlerde (KNN/LOF) bootstrap kaldırınca AUC DÜŞEBİLİR"
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — 57 birim / 121 dosya · seed 1–5 · COF 8 dosya-dilimi × 5 seed (aşama kapısı otomatik değil; şef kontrolü + scripts/havuz_karsilastir.py bit-eşitlik denetimi)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC/AUCPR tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 105
+    },
+    {
+     "tur": "aralik",
+     "varyant": "IForest_nb",
+     "alt": 71.53,
+     "ust": 76.23,
+     "kaynak": "ADBench-birebir havuzumuz IForest 73.88 ± 0.54 (5 seed; sonuclar/replikasyon_aucroc.md, lit 73.91). 43/57 birimde bölme aynı (bit-eşit beklenir); değişen 14 birim (28 dosya, n<1000) için Hanley–McNeil SE → 57-birim ortalama farkının SE'si 0.63/seed, 5 seed 0.28; tolerans T57 = 1.5 (literatur-cipa §1.5) + 3σ = 0.85 → ±2.35. Yön iki yönlü (K2 sızıntı: n<1000 28 dosyada test satırlarının %86.3'ü bootstrap'lı train'de; tekrarsızda ≈0) — sapma tavanı aşılırsa sızıntının ölçülmüş etkisi olarak İNCELE (H00 ile ilişkilendir)"
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k3-havuz-nb",
+ "_sonra": "havuz_topla.py --kuyruklar k3-havuz-nb --asama 3 --ek _nb --split tekrarsiz --seedler 1,2,3,4,5 --cikti sonuclar/havuz_nb ; havuz_karsilastir.py"
+}

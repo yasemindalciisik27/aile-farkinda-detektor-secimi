@@ -1,0 +1,228 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 ablasyonları, deney-yurutucu, 2026-10-28): hipotezler/K5-ablasyon-plani.md'den, koşumdan ÖNCE. Ablasyonlar BETİMSEL: yön tahminleri ve yorum kuralları (q bantları, plato, NI geçme oranı, toplanırlık) kapıya GİRMEZ, tahlilde. Kapı: P-kapısı (sonlu, kapsam, referans bit-eşitliği, plasebo H04 eşdeğerliği) + bağlayıcı İNCELE (ENS-z +1.5/+1.0, SabitIF +5/+3, kâhin açığı %50; kol koşumlarında seed başına uygulandı). Plasebo koşumunda 1000 alt kümenin tek-seed maksimumu (plasebo_maks_*) seçim etkisi taşıdığı için kapıya girmez; planın 'herhangi bir kol' kuralı alt küme başına 5-seed ortalamasıyla tahlilde. R1 referanslı eşikler yalnız işaretle (tahlil). Eşik kolları: 50 s→K5b-ic13, 20 s→ic11, 10 s→ic10 (=H04), 5 s→ic08, 2 s→ic07 (iç içe eğrinin noktaları; çift koşum yapılmadı).",
+ "metrik": "val_hedef",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN seed 1, 3 katlama",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 6
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ seed 1,2 tam",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "ref_bit_esit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "plan §0 P-kapısı: ic10/h04k13 ≡ H04, ic14 ≡ ENS-z (tur-2) bit-eşit"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_h04_maks_fark",
+     "alt": 0.0,
+     "ust": 1e-06,
+     "kaynak": "plasebo yolunun H04 alt kümesi H04'ün kendi yoluyla aynı (hızlı AP/AUC eşdeğerliği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_ensz_aucpr",
+     "alt": -100.0,
+     "ust": 1.5,
+     "kaynak": "plan §0 bağlayıcı İNCELE: ENS-z'ye göre AUCPR > +1.5 (seed başına uygulandı — ortalamadan katı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_ensz_aucroc",
+     "alt": -100.0,
+     "ust": 1.0,
+     "kaynak": "plan §0: ENS-z'ye göre AUCROC > +1.0 (seed başına)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_if_aucpr",
+     "alt": -100.0,
+     "ust": 5.0,
+     "kaynak": "plan §0: SabitIF'e göre > +5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_if_aucroc",
+     "alt": -100.0,
+     "ust": 3.0,
+     "kaynak": "plan §0: SabitIF'e göre > +3"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF_aucpr",
+     "alt": -100.0,
+     "ust": 0.5,
+     "kaynak": "plan §0: kâhin açığı (SabitIF paydası) seed başına > %50"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF_aucroc",
+     "alt": -100.0,
+     "ust": 0.5,
+     "kaynak": "aynı, AUCROC"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 20
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM seed 1–5",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya",
+     "alt": 121,
+     "ust": 121
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_birim",
+     "alt": 57,
+     "ust": 57
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "ref_bit_esit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "plan §0 P-kapısı: ic10/h04k13 ≡ H04, ic14 ≡ ENS-z (tur-2) bit-eşit"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_h04_maks_fark",
+     "alt": 0.0,
+     "ust": 1e-06,
+     "kaynak": "plasebo yolunun H04 alt kümesi H04'ün kendi yoluyla aynı (hızlı AP/AUC eşdeğerliği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_ensz_aucpr",
+     "alt": -100.0,
+     "ust": 1.5,
+     "kaynak": "plan §0 bağlayıcı İNCELE: ENS-z'ye göre AUCPR > +1.5 (seed başına uygulandı — ortalamadan katı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_ensz_aucroc",
+     "alt": -100.0,
+     "ust": 1.0,
+     "kaynak": "plan §0: ENS-z'ye göre AUCROC > +1.0 (seed başına)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_if_aucpr",
+     "alt": -100.0,
+     "ust": 5.0,
+     "kaynak": "plan §0: SabitIF'e göre > +5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_if_aucroc",
+     "alt": -100.0,
+     "ust": 3.0,
+     "kaynak": "plan §0: SabitIF'e göre > +3"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF_aucpr",
+     "alt": -100.0,
+     "ust": 0.5,
+     "kaynak": "plan §0: kâhin açığı (SabitIF paydası) seed başına > %50"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF_aucroc",
+     "alt": -100.0,
+     "ust": 0.5,
+     "kaynak": "aynı, AUCROC"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k5-ablasyon-nb"
+}

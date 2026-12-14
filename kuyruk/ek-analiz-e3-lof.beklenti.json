@@ -1,0 +1,61 @@
+{
+ "_aciklama": "ÖN-KAYIT (hipotezler/ek-analiz-onkayit.md §E3). Koşumdan önce yazıldı. P1–P5 betiğin içinde (ihlal → rc=1). E3-E1…E5 bilimsel beklentiler tahlilde (ek_analiz_lof_doz28.py); kapıya girmez.",
+ "metrik": "n_satir",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "duman",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 2,
+     "ust": 2,
+     "kaynak": "tasarım 1×1×1×2"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ön-uçuş",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 12,
+     "ust": 12,
+     "kaynak": "tasarım 2×1×3×2"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "tam",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 5460,
+     "ust": 5460,
+     "kaynak": "tasarım 28×5×3×13"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  }
+ }
+}

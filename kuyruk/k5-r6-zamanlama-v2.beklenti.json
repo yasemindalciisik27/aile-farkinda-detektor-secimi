@@ -1,0 +1,93 @@
+{
+ "_aciklama": "ÖN-KAYIT (R6, deney-yurutucu, 2026-10-28; dosya kümesi sonuclar/r6_zamanlama/dosya_kumesi.json koşumdan önce yazıldı). Metrik val_projeksiyon_sa (tam ölçümün öngörülen duvar süresi, sa). Aşama kapısı: projeksiyon ≤ 7 sa, P1 ihlali 0, başlangıçta başka env/.venv python süreci 0. Kuyruk --paralel 1 ile ve BAŞKA KUYRUK KOŞMAZKEN başlatılır (§R6-2).",
+ "metrik": "val_projeksiyon_sa",
+ "yon": "min",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 7.0,
+     "kaynak": "hipotezler/K5-ablasyon-plani.md §R6-4: duman ya da ön-uçuş projeksiyonu > 7 sa ise koşum durur ve kullanıcıya sorulur"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 7.0,
+     "kaynak": "hipotezler/K5-ablasyon-plani.md §R6-4: duman ya da ön-uçuş projeksiyonu > 7 sa ise koşum durur ve kullanıcıya sorulur"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kapılar P1–P6 kapilar.json'da; P2/P3/P5 işaretleri tahlilde)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "p1_ihlal",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "diger_venv_python_baslangic",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k5-r6-zamanlama-v2",
+ "_v2_notu": "v2 (2026-10-29 ~00:45; arıza: günlük): kural anahtarları ve eşikler AYNI (p1_ihlal = 0, projeksiyon ≤ 7 sa, başka venv python 0). Değişen P1'in TANIMI (kod): bit-eşit VEYA [AUCROC ve AUCPR |Δ| ≤ 1e-9 ve maks |Δskor| ≤ rtol·max(|ref|,1), rtol 1e-5 float32 girdi / 1e-9 float64 girdi]. Teşhis: tek süreçte SOD (pyod/numba) sonrası CBLOF'un KMeans float32 hesabı ≤ 6.4e-7 göreli farklı (birkaç float32 ulp), AUC aynı; yeni süreçte bit-eşit — yapılandırma (veri/HP/seed/iş parçacığı) aynı, süreç-içi kütüphane yan etkisi. Önerilen rtol 1e-9 float32 girdide tek ulp'ten (1.19e-7) küçük olduğundan uygulanamaz. Ayrıca ikinci ısınma dosyası (float32, MVTec-AD_toothbrush): numba'lı detektörlerin float32 derlemesi ölçüme girmesin. P2 (işaret, durdurmaz): hücre CV medyanı < %10 ve CV > %25 hücre oranı < %10; ön-uçuşta %7.3 / %14.3 → işaret; yüksek-CV hücrelerin çoğu milisaniyelik (wine) ve iki ilk-tekrar aykırısı (HBOS/PCA MNIST-C; derleme/ilk dokunuş)."
+}

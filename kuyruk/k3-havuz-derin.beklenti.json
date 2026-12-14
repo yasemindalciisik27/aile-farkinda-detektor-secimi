@@ -1,0 +1,124 @@
+{
+ "_aciklama": "ÖN-KAYIT (K3, rakip-kurucu, 2026-10-28): koşumdan ÖNCE yazıldı, sonradan değişmez. Metrik val_aucroc = ADBench iç test bölmesinde AUCROC×100 (literatür protokolü; kilitli test = data/harici). Not: zamanlama ölçümünde (beklentiden önce) yalnız census seed 1 tüm detektörlerde görüldü; toleranslar ondan türetilmedi (T57 ölçeklemesi). Duman setlerinde IForest/DAGMM/DeepSVDD seed 1 köprü testi yapıldı.",
+ "metrik": "val_aucroc",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — glass, cardio, thyroid (bootstrap yolu + iki orta set) · seed 1 · tüm kollar",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — 10 birim (census, donors, backdoor = en büyükler; InternetAds d=1555, http (KNN/LODA aykırı), agnews NLP birim ortalaması = en zorlar; Pima, wine bootstrap yolu; vowels; satimage-2) · seed 1,2 · tüm kollar",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 4
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DeepSVDD_onucus",
+     "alt": 45.0,
+     "ust": 95.0,
+     "kaynak": "Çıpa YOK: ADBench DeepSVDD pyod 0.9.8 keras (l2 aktivite 0.1, lr 1e-3; D4 ort. 53.31 ≈ şans); pyod 3.6.7 torch yeniden yazımı (weight_decay 5e-7, lr 1e-4). Yalnız işaret ters/çökme denetimi (alt 45)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DAGMM_onucus",
+     "alt": 54.5,
+     "ust": 73.66,
+     "kaynak": "Han vd. 2022 ADBench Ek Tablo D4 (PDF arXiv 2206.09426v2 s.37 = NeurIPS eki s.19; notlar/cipa-dogrulama.md): DAGMM 10 birim ortalaması 64.08 (lit geçerli n=8) ± 9.58; DAGMM kararsız (ADBench'te 7 set N/A; lit ortalaması geçerli setler üzerinden)"
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — 57 birim / 121 dosya · seed 1–5 · 'adbench birebir' split (kapı yalnız aşama 1→2 ve 2→3 arasında otomatik; bu aşamanın kuralları elle/şef kontrolü)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCROC tanımı gereği [0,100] (% ölçeği)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0.0,
+     "ust": 36000.0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 10
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DeepSVDD",
+     "alt": 45.0,
+     "ust": 95.0,
+     "kaynak": "Çıpa YOK: ADBench DeepSVDD pyod 0.9.8 keras (l2 aktivite 0.1, lr 1e-3; D4 ort. 53.31 ≈ şans); pyod 3.6.7 torch yeniden yazımı (weight_decay 5e-7, lr 1e-4). Yalnız işaret ters/çökme denetimi (alt 45)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "DAGMM",
+     "alt": 59.03,
+     "ust": 67.03,
+     "kaynak": "Han vd. 2022 ADBench Ek Tablo D4 (PDF arXiv 2206.09426v2 s.37 = NeurIPS eki s.19; notlar/cipa-dogrulama.md): DAGMM 57 birim ortalaması 63.03 (lit geçerli n=50) ± 4.00; DAGMM kararsız (ADBench'te 7 set N/A; lit ortalaması geçerli setler üzerinden)"
+    }
+   ]
+  }
+ },
+ "_kuyruk": "k3-havuz-derin",
+ "_canli_kural": {
+  "tam": 35,
+  "onucus": 35
+ }
+}

@@ -1,0 +1,1956 @@
+{
+ "T0": [
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "45_wine",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "29_Pima",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "20news_3",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "45_wine",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "45_wine",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "29_Pima",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "29_Pima",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "20news_3",
+   "adbench_eslesir": null,
+   "tekrarsiz_eslesir": null
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_3",
+   "adbench_eslesir": true,
+   "tekrarsiz_eslesir": true
+  }
+ ],
+ "T1": [
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "n": 80,
+   "n_anom": 13,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 4,
+   "y_train_anom_gercek": 9,
+   "oran_test": 0.16666666666666666,
+   "oran_tum": 0.1625,
+   "npz_auc": 80.0,
+   "hucreler_auc": 80.0,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "n": 129,
+   "n_anom": 10,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 3,
+   "y_train_anom_gercek": 7,
+   "oran_test": 0.07692307692307693,
+   "oran_tum": 0.07751937984496124,
+   "npz_auc": 87.96296296296296,
+   "hucreler_auc": 87.96296296296296,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "n": 768,
+   "n_anom": 268,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 81,
+   "y_train_anom_gercek": 187,
+   "oran_test": 0.35064935064935066,
+   "oran_tum": 0.3489583333333333,
+   "npz_auc": 58.79835390946503,
+   "hucreler_auc": 58.79835390946503,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "n": 615,
+   "n_anom": 30,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 9,
+   "y_train_anom_gercek": 21,
+   "oran_test": 0.04864864864864865,
+   "oran_tum": 0.04878048780487805,
+   "npz_auc": 53.03030303030303,
+   "hucreler_auc": 53.03030303030303,
+   "bagimsiz_lof_bit_esit": false,
+   "ham_dogal_kopya_satir": 13
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "n": 80,
+   "n_anom": 13,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 4,
+   "y_train_anom_gercek": 9,
+   "oran_test": 0.16666666666666666,
+   "oran_tum": 0.1625,
+   "npz_auc": 58.74999999999999,
+   "hucreler_auc": 58.74999999999999,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "n": 129,
+   "n_anom": 10,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 3,
+   "y_train_anom_gercek": 7,
+   "oran_test": 0.07692307692307693,
+   "oran_tum": 0.07751937984496124,
+   "npz_auc": 90.74074074074075,
+   "hucreler_auc": 90.74074074074075,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "n": 768,
+   "n_anom": 268,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 81,
+   "y_train_anom_gercek": 187,
+   "oran_test": 0.35064935064935066,
+   "oran_tum": 0.3489583333333333,
+   "npz_auc": 64.29629629629629,
+   "hucreler_auc": 64.29629629629629,
+   "bagimsiz_lof_bit_esit": true,
+   "ham_dogal_kopya_satir": 0
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "n": 615,
+   "n_anom": 30,
+   "tekrarsiz_ayrik": true,
+   "tekrarsiz_kapsar": true,
+   "tekrarsiz_tekil": true,
+   "npz_idx_eq_split": true,
+   "npz_y_eq_ham": true,
+   "y_test_anom": 9,
+   "y_train_anom_gercek": 21,
+   "oran_test": 0.04864864864864865,
+   "oran_tum": 0.04878048780487805,
+   "npz_auc": 74.0530303030303,
+   "hucreler_auc": 74.0530303030303,
+   "bagimsiz_lof_bit_esit": false,
+   "ham_dogal_kopya_satir": 13
+  }
+ ],
+ "T2": [
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_0",
+   "adbench": 80.01283126881508,
+   "tekrarsiz": 80.01283126881508,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_1",
+   "adbench": 60.73185054686926,
+   "tekrarsiz": 60.73185054686926,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_2",
+   "adbench": 54.491869148250636,
+   "tekrarsiz": 54.491869148250636,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_4",
+   "adbench": 50.621564482029605,
+   "tekrarsiz": 50.621564482029605,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_5",
+   "adbench": 55.14376678937419,
+   "tekrarsiz": 55.14376678937419,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_0",
+   "adbench": 77.81424270838474,
+   "tekrarsiz": 77.81424270838474,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_1",
+   "adbench": 51.6185862144902,
+   "tekrarsiz": 51.6185862144902,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_2",
+   "adbench": 47.23854289071681,
+   "tekrarsiz": 47.23854289071681,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_4",
+   "adbench": 54.00845665961944,
+   "tekrarsiz": 54.00845665961944,
+   "esit": true
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_5",
+   "adbench": 57.84499054820416,
+   "tekrarsiz": 57.84499054820416,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_0",
+   "adbench": 73.36277945022948,
+   "tekrarsiz": 73.36277945022948,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_1",
+   "adbench": 57.248770461719154,
+   "tekrarsiz": 57.248770461719154,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_2",
+   "adbench": 50.64440316894735,
+   "tekrarsiz": 50.64440316894735,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_4",
+   "adbench": 48.093023255813954,
+   "tekrarsiz": 48.093023255813954,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_5",
+   "adbench": 47.81116306835141,
+   "tekrarsiz": 47.81116306835141,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_0",
+   "adbench": 73.46148151803781,
+   "tekrarsiz": 73.46148151803781,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_1",
+   "adbench": 54.81171548117154,
+   "tekrarsiz": 54.81171548117154,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_2",
+   "adbench": 42.88313559000796,
+   "tekrarsiz": 42.88313559000796,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_4",
+   "adbench": 48.47780126849894,
+   "tekrarsiz": 48.47780126849894,
+   "esit": true
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_5",
+   "adbench": 49.25878022087355,
+   "tekrarsiz": 49.25878022087355,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_0",
+   "adbench": 64.4401125203573,
+   "tekrarsiz": 64.4401125203573,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_1",
+   "adbench": 51.424062247669376,
+   "tekrarsiz": 51.424062247669376,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_2",
+   "adbench": 49.96588453811456,
+   "tekrarsiz": 49.96588453811456,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_4",
+   "adbench": 48.473572938689216,
+   "tekrarsiz": 48.473572938689216,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_5",
+   "adbench": 51.63167843995622,
+   "tekrarsiz": 51.63167843995622,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_0",
+   "adbench": 59.30020233923901,
+   "tekrarsiz": 59.30020233923901,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_1",
+   "adbench": 42.65947295015782,
+   "tekrarsiz": 42.65947295015782,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_2",
+   "adbench": 40.73765209810091,
+   "tekrarsiz": 40.73765209810091,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_4",
+   "adbench": 52.13107822410148,
+   "tekrarsiz": 52.13107822410148,
+   "esit": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_5",
+   "adbench": 55.367625111929165,
+   "tekrarsiz": 55.367625111929165,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_0",
+   "adbench": 72.72861866456101,
+   "tekrarsiz": 72.72861866456101,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_1",
+   "adbench": 58.10394186302577,
+   "tekrarsiz": 58.10394186302577,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_2",
+   "adbench": 49.738448125544906,
+   "tekrarsiz": 49.738448125544906,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_4",
+   "adbench": 52.524312896405924,
+   "tekrarsiz": 52.524312896405924,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_5",
+   "adbench": 47.87085862103274,
+   "tekrarsiz": 47.87085862103274,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_0",
+   "adbench": 73.4294033460001,
+   "tekrarsiz": 73.4294033460001,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_1",
+   "adbench": 55.08331498201571,
+   "tekrarsiz": 55.08331498201571,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_2",
+   "adbench": 43.679163034001746,
+   "tekrarsiz": 43.679163034001746,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_4",
+   "adbench": 45.62790697674418,
+   "tekrarsiz": 45.62790697674418,
+   "esit": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_5",
+   "adbench": 51.58690677544523,
+   "tekrarsiz": 51.58690677544523,
+   "esit": true
+  }
+ ],
+ "T3": [
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "n_orij": 80,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 80,
+   "kopya_orani": 0.8857142857142857,
+   "kopya_orani_icerik": 0.8857142857142857,
+   "ort_cokluk": 8.75,
+   "max_cokluk": 15,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 1.0,
+   "test_anom_ad": 51,
+   "test_anom_tekil_ad": 13,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 77,
+   "train_anom_ad_gercek": 119
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "n_orij": 129,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 128,
+   "kopya_orani": 0.8171428571428572,
+   "kopya_orani_icerik": 0.8171428571428572,
+   "ort_cokluk": 5.46875,
+   "max_cokluk": 13,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.99,
+   "test_anom_ad": 23,
+   "test_anom_tekil_ad": 8,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 114,
+   "train_anom_ad_gercek": 52
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "n_orij": 768,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 452,
+   "kopya_orani": 0.3542857142857143,
+   "kopya_orani_icerik": 0.3542857142857143,
+   "ort_cokluk": 1.5486725663716814,
+   "max_cokluk": 5,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.5666666666666667,
+   "test_anom_ad": 110,
+   "test_anom_tekil_ad": 92,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 247,
+   "train_anom_ad_gercek": 257
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "n_orij": 615,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 425,
+   "kopya_orani": 0.3928571428571429,
+   "kopya_orani_icerik": 0.4028571428571428,
+   "ort_cokluk": 1.6470588235294117,
+   "max_cokluk": 5,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.6733333333333333,
+   "test_anom_ad": 12,
+   "test_anom_tekil_ad": 9,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 235,
+   "train_anom_ad_gercek": 28
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "n_orij": 80,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 80,
+   "kopya_orani": 0.8857142857142857,
+   "kopya_orani_icerik": 0.8857142857142857,
+   "ort_cokluk": 8.75,
+   "max_cokluk": 16,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 1.0,
+   "test_anom_ad": 42,
+   "test_anom_tekil_ad": 13,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 79,
+   "train_anom_ad_gercek": 97
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "n_orij": 129,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 128,
+   "kopya_orani": 0.8171428571428572,
+   "kopya_orani_icerik": 0.8171428571428572,
+   "ort_cokluk": 5.46875,
+   "max_cokluk": 11,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.99,
+   "test_anom_ad": 24,
+   "test_anom_tekil_ad": 10,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 122,
+   "train_anom_ad_gercek": 56
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "n_orij": 768,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 468,
+   "kopya_orani": 0.3314285714285714,
+   "kopya_orani_icerik": 0.3314285714285714,
+   "ort_cokluk": 1.4957264957264957,
+   "max_cokluk": 5,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.6,
+   "test_anom_ad": 104,
+   "test_anom_tekil_ad": 88,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 253,
+   "train_anom_ad_gercek": 242
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "n_orij": 615,
+   "n_train_ad": 700,
+   "n_train_tekil_idx": 431,
+   "kopya_orani": 0.38428571428571423,
+   "kopya_orani_icerik": 0.3957142857142857,
+   "ort_cokluk": 1.6241299303944317,
+   "max_cokluk": 6,
+   "kdist20_sifir_orani": 0.0,
+   "test_sizinti": 0.7166666666666667,
+   "test_anom_ad": 13,
+   "test_anom_tekil_ad": 9,
+   "n_test_ad": 300,
+   "n_test_tekil_ad": 243,
+   "train_anom_ad_gercek": 31
+  }
+ ],
+ "E": [
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 39.97165131112686,
+   "E0_kayit": 39.97165131112686,
+   "E1_ad_trainTekil": 62.54035750846524,
+   "E2_ad_ikisiTekil": 62.019230769230774,
+   "E3_tekrarsiz": 80.0,
+   "E3_kayit": 80.0,
+   "E4_tekrarsiz_bootTrain_ort": 47.75,
+   "E4_sd": 5.737304826019504,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 46.72415150799276,
+   "E0_kayit": 46.72415150799276,
+   "E1_ad_trainTekil": 69.01724545239783,
+   "E2_ad_ikisiTekil": 66.2860576923077,
+   "E3_tekrarsiz": 71.25,
+   "E3_kayit": 71.25,
+   "E4_tekrarsiz_bootTrain_ort": 68.75,
+   "E4_sd": 0.0,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 41.60170092133239,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 41.60170092133239,
+   "E2_ad_ikisiTekil": 49.15865384615385,
+   "E3_tekrarsiz": 82.5,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 82.5,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 65.44609811796205,
+   "E0_kayit": 65.44609811796205,
+   "E1_ad_trainTekil": 65.44609811796205,
+   "E2_ad_ikisiTekil": 50.36057692307693,
+   "E3_tekrarsiz": 56.25,
+   "E3_kayit": 56.25,
+   "E4_tekrarsiz_bootTrain_ort": 56.25,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 68.21009528309317,
+   "E0_kayit": 68.21009528309317,
+   "E1_ad_trainTekil": 69.99763760926056,
+   "E2_ad_ikisiTekil": 70.07211538461539,
+   "E3_tekrarsiz": 76.25,
+   "E3_kayit": 76.25,
+   "E4_tekrarsiz_bootTrain_ort": 78.75,
+   "E4_sd": 2.946278254943948,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "45_wine",
+   "E0_adbench": 38.92638518285983,
+   "E0_kayit": 38.92638518285983,
+   "E1_ad_trainTekil": 88.8243603829854,
+   "E2_ad_ikisiTekil": 88.67924528301887,
+   "E3_tekrarsiz": 87.96296296296296,
+   "E3_kayit": 87.96296296296296,
+   "E4_tekrarsiz_bootTrain_ort": 20.185185185185187,
+   "E4_sd": 10.206673927071389,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "45_wine",
+   "E0_adbench": 50.102024799874435,
+   "E0_kayit": 50.102024799874435,
+   "E1_ad_trainTekil": 47.559252864542465,
+   "E2_ad_ikisiTekil": 50.23584905660377,
+   "E3_tekrarsiz": 38.888888888888886,
+   "E3_kayit": 38.888888888888886,
+   "E4_tekrarsiz_bootTrain_ort": 23.333333333333332,
+   "E4_sd": 3.8746555127099294,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "45_wine",
+   "E0_adbench": 38.65955109088055,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 38.65955109088055,
+   "E2_ad_ikisiTekil": 58.490566037735846,
+   "E3_tekrarsiz": 83.33333333333334,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 83.33333333333334,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "45_wine",
+   "E0_adbench": 42.64636634751216,
+   "E0_kayit": 42.64636634751216,
+   "E1_ad_trainTekil": 42.64636634751216,
+   "E2_ad_ikisiTekil": 37.85377358490566,
+   "E3_tekrarsiz": 62.03703703703704,
+   "E3_kayit": 62.03703703703704,
+   "E4_tekrarsiz_bootTrain_ort": 62.03703703703704,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "45_wine",
+   "E0_adbench": 73.72469000156961,
+   "E0_kayit": 73.72469000156961,
+   "E1_ad_trainTekil": 82.45173442159788,
+   "E2_ad_ikisiTekil": 84.19811320754718,
+   "E3_tekrarsiz": 76.85185185185185,
+   "E3_kayit": 76.85185185185185,
+   "E4_tekrarsiz_bootTrain_ort": 72.4074074074074,
+   "E4_sd": 6.912477866256501,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "29_Pima",
+   "E0_adbench": 66.61244019138756,
+   "E0_kayit": 66.61244019138756,
+   "E1_ad_trainTekil": 69.88516746411483,
+   "E2_ad_ikisiTekil": 69.77559607293126,
+   "E3_tekrarsiz": 58.79835390946503,
+   "E3_kayit": 58.79835390946503,
+   "E4_tekrarsiz_bootTrain_ort": 56.36049382716048,
+   "E4_sd": 2.3639691548175805,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "29_Pima",
+   "E0_adbench": 75.20574162679425,
+   "E0_kayit": 75.20574162679425,
+   "E1_ad_trainTekil": 76.14354066985646,
+   "E2_ad_ikisiTekil": 75.21037868162693,
+   "E3_tekrarsiz": 64.65020576131687,
+   "E3_kayit": 64.65020576131687,
+   "E4_tekrarsiz_bootTrain_ort": 65.0707818930041,
+   "E4_sd": 1.087205449497941,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "29_Pima",
+   "E0_adbench": 59.29665071770335,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 59.29665071770335,
+   "E2_ad_ikisiTekil": 67.27910238429172,
+   "E3_tekrarsiz": 62.15637860082304,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 62.15637860082304,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "29_Pima",
+   "E0_adbench": 65.41387559808612,
+   "E0_kayit": 65.41387559808612,
+   "E1_ad_trainTekil": 65.41387559808612,
+   "E2_ad_ikisiTekil": 62.566619915848534,
+   "E3_tekrarsiz": 59.90123456790123,
+   "E3_kayit": 59.90123456790123,
+   "E4_tekrarsiz_bootTrain_ort": 59.90123456790123,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "29_Pima",
+   "E0_adbench": 75.67942583732057,
+   "E0_kayit": 75.67942583732057,
+   "E1_ad_trainTekil": 74.14354066985645,
+   "E2_ad_ikisiTekil": 73.17671809256662,
+   "E3_tekrarsiz": 60.53497942386829,
+   "E3_kayit": 60.53497942386829,
+   "E4_tekrarsiz_bootTrain_ort": 62.49053497942386,
+   "E4_sd": 0.8287792943726486,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 1,
+   "ds": "20news_3",
+   "E0_adbench": 70.8912037037037,
+   "E0_kayit": 70.8912037037037,
+   "E1_ad_trainTekil": 76.99652777777777,
+   "E2_ad_ikisiTekil": 79.35103244837758,
+   "E3_tekrarsiz": 53.03030303030303,
+   "E3_kayit": 53.03030303030303,
+   "E4_tekrarsiz_bootTrain_ort": 58.75,
+   "E4_sd": 2.8503552892926654,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 1,
+   "ds": "20news_3",
+   "E0_adbench": 78.79050925925927,
+   "E0_kayit": 78.79050925925927,
+   "E1_ad_trainTekil": 77.08333333333334,
+   "E2_ad_ikisiTekil": 79.99016715830875,
+   "E3_tekrarsiz": 60.47979797979798,
+   "E3_kayit": 60.47979797979798,
+   "E4_tekrarsiz_bootTrain_ort": 60.95959595959597,
+   "E4_sd": 1.9426945643942117,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 1,
+   "ds": "20news_3",
+   "E0_adbench": 81.36574074074073,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 81.36574074074073,
+   "E2_ad_ikisiTekil": 80.58013765978367,
+   "E3_tekrarsiz": 47.09595959595959,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 47.09595959595959,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 1,
+   "ds": "20news_3",
+   "E0_adbench": 70.3125,
+   "E0_kayit": 70.3125,
+   "E1_ad_trainTekil": 70.3125,
+   "E2_ad_ikisiTekil": 77.92527040314651,
+   "E3_tekrarsiz": 57.765151515151516,
+   "E3_kayit": 57.765151515151516,
+   "E4_tekrarsiz_bootTrain_ort": 57.765151515151516,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 1,
+   "ds": "20news_3",
+   "E0_adbench": 75.49189814814815,
+   "E0_kayit": 75.49189814814815,
+   "E1_ad_trainTekil": 74.53703703703704,
+   "E2_ad_ikisiTekil": 76.8928220255654,
+   "E3_tekrarsiz": 51.70454545454546,
+   "E3_kayit": 51.70454545454546,
+   "E4_tekrarsiz_bootTrain_ort": 46.50883838383838,
+   "E4_sd": 2.2075006098296246,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 38.3813215208564,
+   "E0_kayit": 38.3813215208564,
+   "E1_ad_trainTekil": 59.726836471022516,
+   "E2_ad_ikisiTekil": 62.587412587412594,
+   "E3_tekrarsiz": 58.74999999999999,
+   "E3_kayit": 58.74999999999999,
+   "E4_tekrarsiz_bootTrain_ort": 49.625,
+   "E4_sd": 12.542289574785688,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 62.822997416020684,
+   "E0_kayit": 62.822997416020684,
+   "E1_ad_trainTekil": 69.04761904761905,
+   "E2_ad_ikisiTekil": 67.77389277389277,
+   "E3_tekrarsiz": 46.25,
+   "E3_kayit": 46.25,
+   "E4_tekrarsiz_bootTrain_ort": 38.25,
+   "E4_sd": 2.3717082451262845,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 42.67257290513104,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 42.67257290513104,
+   "E2_ad_ikisiTekil": 53.379953379953385,
+   "E3_tekrarsiz": 73.75,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 73.75,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 74.25249169435216,
+   "E0_kayit": 74.25249169435216,
+   "E1_ad_trainTekil": 74.25249169435216,
+   "E2_ad_ikisiTekil": 54.428904428904424,
+   "E3_tekrarsiz": 67.5,
+   "E3_kayit": 67.5,
+   "E4_tekrarsiz_bootTrain_ort": 67.5,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "E0_adbench": 70.25655223329642,
+   "E0_kayit": 70.25655223329642,
+   "E1_ad_trainTekil": 63.62126245847175,
+   "E2_ad_ikisiTekil": 66.31701631701632,
+   "E3_tekrarsiz": 62.5,
+   "E3_kayit": 62.5,
+   "E4_tekrarsiz_bootTrain_ort": 56.25,
+   "E4_sd": 5.803495115493384,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "45_wine",
+   "E0_adbench": 30.540458937198068,
+   "E0_kayit": 30.540458937198068,
+   "E1_ad_trainTekil": 86.57910628019323,
+   "E2_ad_ikisiTekil": 86.69642857142857,
+   "E3_tekrarsiz": 90.74074074074075,
+   "E3_kayit": 90.74074074074075,
+   "E4_tekrarsiz_bootTrain_ort": 14.444444444444443,
+   "E4_sd": 2.697749800421254,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "45_wine",
+   "E0_adbench": 38.76056763285024,
+   "E0_kayit": 38.76056763285024,
+   "E1_ad_trainTekil": 42.4969806763285,
+   "E2_ad_ikisiTekil": 47.76785714285714,
+   "E3_tekrarsiz": 51.85185185185185,
+   "E3_kayit": 51.85185185185185,
+   "E4_tekrarsiz_bootTrain_ort": 32.222222222222214,
+   "E4_sd": 2.647853159200891,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "45_wine",
+   "E0_adbench": 43.68961352657005,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 43.68961352657005,
+   "E2_ad_ikisiTekil": 30.17857142857143,
+   "E3_tekrarsiz": 87.03703703703705,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 87.03703703703705,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "45_wine",
+   "E0_adbench": 41.3798309178744,
+   "E0_kayit": 41.3798309178744,
+   "E1_ad_trainTekil": 41.3798309178744,
+   "E2_ad_ikisiTekil": 34.55357142857143,
+   "E3_tekrarsiz": 75.92592592592592,
+   "E3_kayit": 75.92592592592592,
+   "E4_tekrarsiz_bootTrain_ort": 75.92592592592592,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "45_wine",
+   "E0_adbench": 81.18961352657004,
+   "E0_kayit": 81.18961352657004,
+   "E1_ad_trainTekil": 79.07608695652173,
+   "E2_ad_ikisiTekil": 75.26785714285714,
+   "E3_tekrarsiz": 75.0,
+   "E3_kayit": 75.0,
+   "E4_tekrarsiz_bootTrain_ort": 67.68518518518519,
+   "E4_sd": 5.459561611139244,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "29_Pima",
+   "E0_adbench": 63.643053375196224,
+   "E0_kayit": 63.643053375196224,
+   "E1_ad_trainTekil": 67.1605180533752,
+   "E2_ad_ikisiTekil": 65.92286501377411,
+   "E3_tekrarsiz": 64.29629629629629,
+   "E3_kayit": 64.29629629629629,
+   "E4_tekrarsiz_bootTrain_ort": 61.26995884773662,
+   "E4_sd": 2.307232881057455,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "29_Pima",
+   "E0_adbench": 73.92072213500785,
+   "E0_kayit": 73.92072213500785,
+   "E1_ad_trainTekil": 76.20928178963892,
+   "E2_ad_ikisiTekil": 75.12741046831955,
+   "E3_tekrarsiz": 72.74897119341563,
+   "E3_kayit": 72.74897119341563,
+   "E4_tekrarsiz_bootTrain_ort": 72.1670781893004,
+   "E4_sd": 1.3567912260091468,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "29_Pima",
+   "E0_adbench": 63.078885400313965,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 63.078885400313965,
+   "E2_ad_ikisiTekil": 66.70110192837467,
+   "E3_tekrarsiz": 66.32098765432097,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 66.32098765432097,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "29_Pima",
+   "E0_adbench": 60.557299843014135,
+   "E0_kayit": 60.557299843014135,
+   "E1_ad_trainTekil": 60.557299843014135,
+   "E2_ad_ikisiTekil": 63.7396694214876,
+   "E3_tekrarsiz": 60.18106995884774,
+   "E3_kayit": 60.18106995884774,
+   "E4_tekrarsiz_bootTrain_ort": 60.18106995884774,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "29_Pima",
+   "E0_adbench": 75.38265306122447,
+   "E0_kayit": 75.38265306122447,
+   "E1_ad_trainTekil": 74.57319466248038,
+   "E2_ad_ikisiTekil": 72.98898071625345,
+   "E3_tekrarsiz": 69.64609053497942,
+   "E3_kayit": 69.64609053497942,
+   "E4_tekrarsiz_bootTrain_ort": 69.45514403292182,
+   "E4_sd": 1.5477667213628903,
+   "transduktif": false
+  },
+  {
+   "det": "LOF",
+   "seed": 2,
+   "ds": "20news_3",
+   "E0_adbench": 60.51996783704101,
+   "E0_kayit": 60.51996783704101,
+   "E1_ad_trainTekil": 61.53846153846153,
+   "E2_ad_ikisiTekil": 55.98290598290598,
+   "E3_tekrarsiz": 74.0530303030303,
+   "E3_kayit": 74.0530303030303,
+   "E4_tekrarsiz_bootTrain_ort": 75.85227272727272,
+   "E4_sd": 2.7589419153230907,
+   "transduktif": false
+  },
+  {
+   "det": "KNN",
+   "seed": 2,
+   "ds": "20news_3",
+   "E0_adbench": 55.65532028946664,
+   "E0_kayit": 55.65532028946664,
+   "E1_ad_trainTekil": 58.77780755829536,
+   "E2_ad_ikisiTekil": 54.320987654320994,
+   "E3_tekrarsiz": 78.53535353535354,
+   "E3_kayit": 78.53535353535354,
+   "E4_tekrarsiz_bootTrain_ort": 77.34217171717172,
+   "E4_sd": 1.4161848161537784,
+   "transduktif": false
+  },
+  {
+   "det": "COF",
+   "seed": 2,
+   "ds": "20news_3",
+   "E0_adbench": 45.37657464486733,
+   "E0_kayit": null,
+   "E1_ad_trainTekil": 45.37657464486733,
+   "E2_ad_ikisiTekil": 49.71509971509972,
+   "E3_tekrarsiz": 64.77272727272727,
+   "E3_kayit": null,
+   "E4_tekrarsiz_bootTrain_ort": 64.77272727272727,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "SOD",
+   "seed": 2,
+   "ds": "20news_3",
+   "E0_adbench": 42.776735459662284,
+   "E0_kayit": 42.776735459662284,
+   "E1_ad_trainTekil": 42.776735459662284,
+   "E2_ad_ikisiTekil": 54.08357075023742,
+   "E3_tekrarsiz": 74.87373737373737,
+   "E3_kayit": 74.87373737373737,
+   "E4_tekrarsiz_bootTrain_ort": 74.87373737373737,
+   "E4_sd": 0.0,
+   "transduktif": true
+  },
+  {
+   "det": "IForest",
+   "seed": 2,
+   "ds": "20news_3",
+   "E0_adbench": 59.15304207987134,
+   "E0_kayit": 59.15304207987134,
+   "E1_ad_trainTekil": 62.34253551326723,
+   "E2_ad_ikisiTekil": 55.175688509021846,
+   "E3_tekrarsiz": 70.39141414141415,
+   "E3_kayit": 70.39141414141415,
+   "E4_tekrarsiz_bootTrain_ort": 68.68686868686868,
+   "E4_sd": 2.8931932783233973,
+   "transduktif": false
+  }
+ ],
+ "T7": [
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "k": 5,
+   "adbench": 44.377510040160644,
+   "ad_trainTekil": 19.174738168359713,
+   "tekrarsiz": 47.5
+  },
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "k": 10,
+   "adbench": 43.47586424127884,
+   "ad_trainTekil": 31.616662729348764,
+   "tekrarsiz": 65.0
+  },
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "k": 20,
+   "adbench": 39.97165131112686,
+   "ad_trainTekil": 62.54035750846524,
+   "tekrarsiz": 80.0
+  },
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "k": 35,
+   "adbench": 23.580596897393498,
+   "ad_trainTekil": 78.11638711709584,
+   "tekrarsiz": 85.00000000000001
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "k": 5,
+   "adbench": 57.290849160257416,
+   "ad_trainTekil": 35.28488463349553,
+   "tekrarsiz": 11.111111111111107
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "k": 10,
+   "adbench": 58.91539789671951,
+   "ad_trainTekil": 53.08428818081934,
+   "tekrarsiz": 54.629629629629626
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "k": 20,
+   "adbench": 38.92638518285983,
+   "ad_trainTekil": 88.8243603829854,
+   "tekrarsiz": 87.96296296296296
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "k": 35,
+   "adbench": 31.87882592999529,
+   "ad_trainTekil": 92.54434154763773,
+   "tekrarsiz": 87.03703703703704
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "k": 5,
+   "adbench": 55.122009569377994,
+   "ad_trainTekil": 58.5311004784689,
+   "tekrarsiz": 55.629629629629626
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "k": 10,
+   "adbench": 60.17703349282297,
+   "ad_trainTekil": 64.44497607655502,
+   "tekrarsiz": 57.13580246913579
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "k": 20,
+   "adbench": 66.61244019138756,
+   "ad_trainTekil": 69.88516746411483,
+   "tekrarsiz": 58.79835390946503
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "k": 35,
+   "adbench": 70.1244019138756,
+   "ad_trainTekil": 72.85645933014354,
+   "tekrarsiz": 60.99588477366255
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "k": 5,
+   "adbench": 65.3935185185185,
+   "ad_trainTekil": 63.859953703703695,
+   "tekrarsiz": 64.96212121212122
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "k": 10,
+   "adbench": 71.15162037037037,
+   "ad_trainTekil": 67.07175925925925,
+   "tekrarsiz": 60.416666666666664
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "k": 20,
+   "adbench": 70.8912037037037,
+   "ad_trainTekil": 76.99652777777777,
+   "tekrarsiz": 53.03030303030303
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "k": 35,
+   "adbench": 80.32407407407408,
+   "ad_trainTekil": 79.54282407407408,
+   "tekrarsiz": 54.67171717171717
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "k": 5,
+   "adbench": 60.580472499077146,
+   "ad_trainTekil": 24.86157253599114,
+   "tekrarsiz": 30.000000000000004
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "k": 10,
+   "adbench": 60.00369139904023,
+   "ad_trainTekil": 34.70837947582134,
+   "tekrarsiz": 56.25
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "k": 20,
+   "adbench": 38.3813215208564,
+   "ad_trainTekil": 59.726836471022516,
+   "tekrarsiz": 58.74999999999999
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "k": 35,
+   "adbench": 31.985972683647102,
+   "ad_trainTekil": 76.68881506090808,
+   "tekrarsiz": 70.0
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "k": 5,
+   "adbench": 42.63285024154589,
+   "ad_trainTekil": 26.253019323671495,
+   "tekrarsiz": 12.96296296296296
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "k": 10,
+   "adbench": 23.837560386473434,
+   "ad_trainTekil": 45.199275362318836,
+   "tekrarsiz": 62.03703703703704
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "k": 20,
+   "adbench": 30.540458937198068,
+   "ad_trainTekil": 86.57910628019323,
+   "tekrarsiz": 90.74074074074075
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "k": 35,
+   "adbench": 22.94685990338164,
+   "ad_trainTekil": 92.60265700483092,
+   "tekrarsiz": 91.66666666666667
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "k": 5,
+   "adbench": 53.183869701726834,
+   "ad_trainTekil": 55.44544740973312,
+   "tekrarsiz": 54.469135802469125
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "k": 10,
+   "adbench": 56.93190737833596,
+   "ad_trainTekil": 59.051216640502346,
+   "tekrarsiz": 57.29218106995885
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "k": 20,
+   "adbench": 63.643053375196224,
+   "ad_trainTekil": 67.1605180533752,
+   "tekrarsiz": 64.29629629629629
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "k": 35,
+   "adbench": 69.412284144427,
+   "ad_trainTekil": 70.10400313971743,
+   "tekrarsiz": 67.89300411522633
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "k": 5,
+   "adbench": 51.822567676226214,
+   "ad_trainTekil": 63.52184400964889,
+   "tekrarsiz": 78.53535353535354
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "k": 10,
+   "adbench": 61.618868935942096,
+   "ad_trainTekil": 60.62717770034843,
+   "tekrarsiz": 78.8510101010101
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "k": 20,
+   "adbench": 60.51996783704101,
+   "ad_trainTekil": 61.53846153846153,
+   "tekrarsiz": 74.0530303030303
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "k": 35,
+   "adbench": 61.672473867595826,
+   "ad_trainTekil": 60.38595550790674,
+   "tekrarsiz": 73.10606060606061
+  }
+ ],
+ "T8": [
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "rho_skor_cokluk": -0.25621585365832783,
+   "ort_cokluk_test_anom": 8.803921568627452,
+   "ort_cokluk_test_norm": 8.518072289156626,
+   "na_t": 4,
+   "nn_t": 20
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "rho_skor_cokluk": -0.25343910893118266,
+   "ort_cokluk_test_anom": 5.434782608695652,
+   "ort_cokluk_test_norm": 5.433212996389892,
+   "na_t": 3,
+   "nn_t": 36
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "rho_skor_cokluk": -0.17406004823749432,
+   "ort_cokluk_test_anom": 0.8181818181818182,
+   "ort_cokluk_test_norm": 0.8842105263157894,
+   "na_t": 81,
+   "nn_t": 150
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "rho_skor_cokluk": -0.10289211373118423,
+   "ort_cokluk_test_anom": 0.75,
+   "ort_cokluk_test_norm": 1.1458333333333333,
+   "na_t": 9,
+   "nn_t": 176
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "rho_skor_cokluk": -0.06290523173923994,
+   "ort_cokluk_test_anom": 7.190476190476191,
+   "ort_cokluk_test_norm": 9.023255813953488,
+   "na_t": 4,
+   "nn_t": 20
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "rho_skor_cokluk": -0.25298101745940377,
+   "ort_cokluk_test_anom": 5.833333333333333,
+   "ort_cokluk_test_norm": 5.2898550724637685,
+   "na_t": 3,
+   "nn_t": 36
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "rho_skor_cokluk": -0.15834345595668803,
+   "ort_cokluk_test_anom": 0.8846153846153846,
+   "ort_cokluk_test_norm": 0.8520408163265306,
+   "na_t": 81,
+   "nn_t": 150
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "rho_skor_cokluk": 0.07050432516164865,
+   "ort_cokluk_test_anom": 2.230769230769231,
+   "ort_cokluk_test_norm": 1.1254355400696865,
+   "na_t": 9,
+   "nn_t": 176
+  }
+ ],
+ "birim_ort": {
+  "LOF": {
+   "E0_adbench": {
+    "1": 51.87316441880367,
+    "2": 47.68474124408169,
+    "ort": 49.77895283144268
+   },
+   "E1_ad_trainTekil": {
+    "1": 71.06240508943789,
+    "2": 67.95258522447594,
+    "ort": 69.5074951569569
+   },
+   "E3_tekrarsiz": {
+    "1": 71.44167027084207,
+    "2": 68.55416964777783,
+    "ort": 69.99791995930994
+   },
+   "E4_tekrarsiz_bootTrain_ort": {
+    "1": 46.0635815128922,
+    "2": 46.517229645907264,
+    "ort": 46.29040557939973
+   }
+  },
+  "KNN": {
+   "E0_adbench": {
+    "1": 57.83925651134539,
+    "2": 57.398914894638715,
+    "ort": 57.61908570299205
+   },
+   "E1_ad_trainTekil": {
+    "1": 62.940154444132304,
+    "2": 60.59141711326683,
+    "ort": 61.765785778699566
+   },
+   "E3_tekrarsiz": {
+    "1": 57.76560438692058,
+    "2": 57.18888357856451,
+    "ort": 57.47724398274254
+   },
+   "E4_tekrarsiz_bootTrain_ort": {
+    "1": 53.37685111344507,
+    "2": 50.086287011037385,
+    "ort": 51.73156906224123
+   }
+  },
+  "SOD": {
+   "E0_adbench": {
+    "1": 58.01319668966385,
+    "2": 57.05504855438806,
+    "ort": 57.534122622025954
+   },
+   "E1_ad_trainTekil": {
+    "1": 58.01319668966385,
+    "2": 57.05504855438806,
+    "ort": 57.534122622025954
+   },
+   "E3_tekrarsiz": {
+    "1": 58.66087338813965,
+    "2": 65.24676699152442,
+    "ort": 61.95382018983204
+   },
+   "E4_tekrarsiz_bootTrain_ort": {
+    "1": 58.66087338813965,
+    "2": 65.24676699152442,
+    "ort": 61.95382018983204
+   }
+  },
+  "IForest": {
+   "E0_adbench": {
+    "1": 68.62968648186812,
+    "2": 69.59674940541439,
+    "ort": 69.11321794364125
+   },
+   "E1_ad_trainTekil": {
+    "1": 70.83457599692139,
+    "2": 67.34007627923495,
+    "ort": 69.08732613807817
+   },
+   "E3_tekrarsiz": {
+    "1": 66.64420182473555,
+    "2": 65.14433283645079,
+    "ort": 65.89426733059317
+   },
+   "E4_tekrarsiz_bootTrain_ort": {
+    "1": 66.43049180790052,
+    "2": 61.63436977995996,
+    "ort": 64.03243079393025
+   }
+  }
+ },
+ "HM": [
+  {
+   "seed": 1,
+   "ds": "15_Hepatitis",
+   "na": 4,
+   "nn": 20,
+   "auc": 80.0,
+   "se": 14.102797200870787
+  },
+  {
+   "seed": 1,
+   "ds": "45_wine",
+   "na": 3,
+   "nn": 36,
+   "auc": 87.96296296296296,
+   "se": 13.133559310249797
+  },
+  {
+   "seed": 1,
+   "ds": "29_Pima",
+   "na": 81,
+   "nn": 150,
+   "auc": 58.79835390946503,
+   "se": 3.981739496969763
+  },
+  {
+   "seed": 1,
+   "ds": "20news_3",
+   "na": 9,
+   "nn": 176,
+   "auc": 53.03030303030303,
+   "se": 10.047586566056047
+  },
+  {
+   "seed": 2,
+   "ds": "15_Hepatitis",
+   "na": 4,
+   "nn": 20,
+   "auc": 58.74999999999999,
+   "se": 16.426737863294772
+  },
+  {
+   "seed": 2,
+   "ds": "45_wine",
+   "na": 3,
+   "nn": 36,
+   "auc": 90.74074074074075,
+   "se": 11.774188210651882
+  },
+  {
+   "seed": 2,
+   "ds": "29_Pima",
+   "na": 81,
+   "nn": 150,
+   "auc": 64.29629629629629,
+   "se": 3.896517579620811
+  },
+  {
+   "seed": 2,
+   "ds": "20news_3",
+   "na": 9,
+   "nn": 176,
+   "auc": 74.0530303030303,
+   "se": 9.671097201114936
+  }
+ ]
+}

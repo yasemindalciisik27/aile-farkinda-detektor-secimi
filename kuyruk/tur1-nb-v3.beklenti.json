@@ -1,0 +1,744 @@
+{
+ "_aciklama": "ÖN-KAYIT (K4 tur 1, deney-yurutucu, 2026-10-28): kart mtime'ından SONRA, koşumdan ÖNCE yazıldı; sonradan değişmez. Metrik val_hedef = koşumun hedef metriği (hedef=aucpr → val_aucpr, aucroc → val_aucroc); varyant adı _pr/_roc taşır, karşılaştırmalar aynı hedefli kollar arasındadır. Havuz: sonuclar/havuz_nb (tekrarsiz bölme, 14 detektör; literatür çıpası yok — yalnız kart eşikleri + mekanik). kollar_farkli kuralı BİLİNÇLİ OLARAK YOK: H03 ≡ R1-skor (kart K3), H02 α=∞ ≡ R1-skor (K2), H01 τ uç noktası ≡ R1-skor/ENS-z (K3) birer kart-öldürme sonucudur, kod hatası değil; kodun farklı yol izlediği foreground dumanda ayrıca denetlendi. Kapatılan açık > %50 (İNCELE) tam aşamada val_closed_gap_R1s ≤ 0.5 kuralıyla. Dilim satırları (…-kNofM) ve MF ön-doldurma satırları val_hedef yazmaz (birleşik satır yazar). || v3 (2026-10-28 ~12:30, KULLANICI ONAYLI protokol sapması; rapor: sonuclar/incele-tur1-nb-asama2.md): v2 kurallarından türetildi; eşik SAYILARI değişmedi. (a) H01_roc/H03_roc için +3.0/+1.0 AUCROC tavanları SabitIF_roc'a karşı bağlayıcı eklendi; (b) R1-skor/R1-sira referanslı AUCROC tavanları (H01/H02/H03/ELECT/MetaOD) 'isaretle' (UYARI); H00 şişme kuralları (öğrenicinin kendi LOO−LODO farkı) bağlayıcı kaldı; (c) H02_pr–R1-skor_pr yon_vs 'isaretle'; (d) AUCPR +5 tavanları (R1-skor/R1-sira) ve aşama-3 kapatılan-açık ≤ 0.5 AYNEN bağlayıcı; H01_pr–SabitIF_pr +5 eklendi; (e) mekanik kurallar aynen — aşama 3'te kısmi satır yok, kısmi satırlar (_kismi, kismi_katlama=true) yalnız aşama 1–2'de ve n_dosya/n_birim kuralı yalnız aşama 3'te; (f) min_kosum SabitIF satırları kadar arttı. | v3 şef eki: H02_roc−SabitIF_roc ≤ +3.0 (bağlayıcı), val_tavan_kazanc_payi ≤ 0.5 (bağlayıcı; yalnız bu metriği yazan H01 koşumları).",
+ "metrik": "val_hedef",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — seed 1, 3 dış katlama (MetaOD/MetaEns küçültülmüş eğitimle, dilim+birleştirme yolu dahil)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "tanım gereği"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 28
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — seed 1,2; ucuz kollar ve ELECT/H00-ucuz TAM 48/121/57 katlama (E kuralları bunlarda); MetaOD (6 katlama), MetaEns (2 katlama), H00-MetaOD-LOOd (10 katlama) yalnız mekanik + katlama-başı süre",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCPR/AUCROC tanımı gereği [0,100]"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb_onucus",
+     "referans": "R1-skor_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb_onucus",
+     "referans": "R1-sira_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb_onucus",
+     "referans": "R1-skor_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb_onucus",
+     "referans": "R1-sira_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCPR > +1.0 (sabit-kural tavanı +0.21'in ~5 katı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_roc_nb_onucus",
+     "referans": "R1-skor_roc_nb_onucus",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCROC > +1.0",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.0,
+     "kaynak": "H01 beklenen +1.0…+2.0 AUCPR; kapının uç noktaları R1-skor/ENS-z olduğundan kötü senaryo ≈ min(R1-skor, ENS-z); −1.0 altı ters sonuç (2 seed gürültü payı)"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_pr_nb_onucus",
+     "referans": "ENS-z_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.0,
+     "kaynak": "H01 beklenen ENS-z'ye göre +0.2…+0.8; −1.0 altı ters sonuç"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H02_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "H02 beklenen −0.5…+1.5 (α=∞ yuvası R1-skor); −1.5 altı ters sonuç (2 seed payı 1.0)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: yön-bozulması sınırı referansı R1-skor ana havuzda kararsız; UYARI üretir, durdurmaz. Kartın öldürme kuralları (H02 K1–K4) DEĞİŞMEDİ"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H03_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "H03 beklenen −1.0…+0.2; −2.0 altı ters sonuç (2 seed payı 1.0)"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "ENS-z_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hata-analizi §0: ENS-z 35.54 − R1-skor 34.54 = +1.00 AUCPR (13'lü, 5 seed); −2.0 altı z-standardizasyon/maske hatası şüphesi"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_roc_nb_onucus",
+     "referans": "ENS-z_roc_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "H01 AUCROC ön-kayıtlı negatif tahmin: ENS-z'ye göre −0.3…+0.3; −1.5 altı ters sonuç"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "ELECT_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "genel İNCELE eşiği (SIRALAMA §0, kartlar): +5 AUCPR vs R1-skor"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "ELECT_roc_nb_onucus",
+     "referans": "R1-skor_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "genel İNCELE eşiği: +3 AUCROC vs R1-skor",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOd_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOd_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOb_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOb_pr_nb_onucus",
+     "referans": "R1-sira_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOd_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOd_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOb_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOb_pr_nb_onucus",
+     "referans": "R1-skor_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOd_pr_nb_onucus",
+     "referans": "ELECT_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOd_pr_nb_onucus",
+     "referans": "ELECT_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOb_pr_nb_onucus",
+     "referans": "ELECT_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOb_pr_nb_onucus",
+     "referans": "ELECT_pr_nb_onucus",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 54
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb_onucus",
+     "referans": "SabitIF_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md İNCELE eşiği +3 AUCROC (sayı değişmedi); literatur-cipa §6 'SBD' = tek varsayılan detektör (IForest/Global Best); referans SabitIF (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_roc_nb_onucus",
+     "referans": "SabitIF_roc_nb_onucus",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCROC > +1.0 (sayı değişmedi); referans SabitIF (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb_onucus",
+     "referans": "SabitIF_pr_nb_onucus",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md '+5 AUCPR görülmemiş kadar iyi' + literatür tek varsayılan detektör IForest (ADBench D5 / MetaEns Tablo 1); ek bağlayıcı tavan (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb_onucus",
+     "referans": "SabitIF_roc_nb_onucus",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+3 AUCROC); referans sabit IForest (kullanıcı kararı 2026-10-28, İNCELE #2) — şef ekledi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_tavan_kazanc_payi",
+     "alt": -1000000000.0,
+     "ust": 0.5,
+     "kaynak": "hipotezler/H01.md kapıya özgü İNCELE: ENS-z'ye göre kazanç anahtarlama tavanının %50'sini aşarsa İNCELE — şef ekledi (v3)"
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — seed 1–5, 121 dosya / 57 birim (aşama kapısı otomatik değil; şef: beklenti_kontrol --asama 3 + leaderboard)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya",
+     "alt": 121,
+     "ust": 121
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_birim",
+     "alt": 57,
+     "ust": 57
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_R1s",
+     "alt": -10.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+5 AUCPR / +3 AUCROC vs R1-skor ya da R1-sira)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCPR > +1.0 (sabit-kural tavanı +0.21'in ~5 katı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCROC > +1.0",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.0,
+     "kaynak": "H01 beklenen +1.0…+2.0 AUCPR; kapının uç noktaları R1-skor/ENS-z olduğundan kötü senaryo ≈ min(R1-skor, ENS-z); −1.0 altı ters sonuç (2 seed gürültü payı)"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_pr_nb",
+     "referans": "ENS-z_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.0,
+     "kaynak": "H01 beklenen ENS-z'ye göre +0.2…+0.8; −1.0 altı ters sonuç"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H02_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "H02 beklenen −0.5…+1.5 (α=∞ yuvası R1-skor); −1.5 altı ters sonuç (2 seed payı 1.0)",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: yön-bozulması sınırı referansı R1-skor ana havuzda kararsız; UYARI üretir, durdurmaz. Kartın öldürme kuralları (H02 K1–K4) DEĞİŞMEDİ"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H03_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "H03 beklenen −1.0…+0.2; −2.0 altı ters sonuç (2 seed payı 1.0)"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "ENS-z_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hata-analizi §0: ENS-z 35.54 − R1-skor 34.54 = +1.00 AUCPR (13'lü, 5 seed); −2.0 altı z-standardizasyon/maske hatası şüphesi"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H01_roc_nb",
+     "referans": "ENS-z_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "H01 AUCROC ön-kayıtlı negatif tahmin: ENS-z'ye göre −0.3…+0.3; −1.5 altı ters sonuç"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "ELECT_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "genel İNCELE eşiği (SIRALAMA §0, kartlar): +5 AUCPR vs R1-skor"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "ELECT_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "genel İNCELE eşiği: +3 AUCROC vs R1-skor",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOd_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOd_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOd_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOd_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOb_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOb_pr_nb",
+     "referans": "R1-sira_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-sira-LOOb_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-sira-LOOb_roc_nb",
+     "referans": "R1-sira_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOd_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOd_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOd_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOd_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOb_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOb_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-R1-skor-LOOb_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-R1-skor-LOOb_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOd_pr_nb",
+     "referans": "ELECT_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOd_pr_nb",
+     "referans": "ELECT_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOd_roc_nb",
+     "referans": "ELECT_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOd_roc_nb",
+     "referans": "ELECT_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOb_pr_nb",
+     "referans": "ELECT_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOb_pr_nb",
+     "referans": "ELECT_pr_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H00-ELECT-LOOb_roc_nb",
+     "referans": "ELECT_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR > +5.0 ya da şişme_AUCROC > +3.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H00-ELECT-LOOb_roc_nb",
+     "referans": "ELECT_roc_nb",
+     "beklenen": "+",
+     "en_az": -1.5,
+     "kaynak": "hipotezler/H00.md İNCELE: şişme_AUCPR < −1.5 (aile/katlama eşlemesi ters olabilir)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "MetaOD_pr_nb",
+     "referans": "R1-skor_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "genel İNCELE eşiği +5 AUCPR"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "MetaOD_roc_nb",
+     "referans": "R1-skor_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "genel İNCELE eşiği +3 AUCROC",
+     "isaretle": "İNCELE #2 (sonuclar/incele-tur1-nb-asama2.md), kullanıcı onayı 2026-10-28: ana (tekrarsız) havuzda R1-skor/R1-sira AUCROC'ta zayıf ve kararsız referans (s1 48/48 katlama KNN, s2 başa baş karşıt-seçim; R1-skor_roc nb−ab = −2.79). Bu kural UYARI üretir, durdurmaz; bağlayıcı AUCROC tavanı aynı sayıyla SabitIF_roc'a karşıdır"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_roc_nb",
+     "referans": "SabitIF_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H01.md İNCELE eşiği +3 AUCROC (sayı değişmedi); literatur-cipa §6 'SBD' = tek varsayılan detektör (IForest/Global Best); referans SabitIF (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_roc_nb",
+     "referans": "SabitIF_roc_nb",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H03.md İNCELE: ortalama Δ_AUCROC > +1.0 (sayı değişmedi); referans SabitIF (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H01_pr_nb",
+     "referans": "SabitIF_pr_nb",
+     "en_cok": 5.0,
+     "kaynak": "hipotezler/H01.md '+5 AUCPR görülmemiş kadar iyi' + literatür tek varsayılan detektör IForest (ADBench D5 / MetaEns Tablo 1); ek bağlayıcı tavan (İNCELE #2, kullanıcı onayı 2026-10-28)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H02_roc_nb",
+     "referans": "SabitIF_roc_nb",
+     "en_cok": 3.0,
+     "kaynak": "hipotezler/H02.md 'Literatürde görülmemiş kadar iyi eşiği' (+3 AUCROC); referans sabit IForest (kullanıcı kararı 2026-10-28, İNCELE #2) — şef ekledi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_tavan_kazanc_payi",
+     "alt": -1000000000.0,
+     "ust": 0.5,
+     "kaynak": "hipotezler/H01.md kapıya özgü İNCELE: ENS-z'ye göre kazanç anahtarlama tavanının %50'sini aşarsa İNCELE — şef ekledi (v3)"
+    }
+   ]
+  }
+ },
+ "_kuyruk": "tur1-nb-v3",
+ "_v2_notu_onceki": "tur1-nb-v2 (2026-10-28): kurallar, eşikler ve tavanlar tur1-nb.beklenti.json ön-kaydıyla BİREBİR AYNI (yalnız _kuyruk ve bu not eklendi). tur1-nb aşama-2 kapısı ENS-z/H01 kapsam kaybıyla durdu; kök neden COF'un float-maks skorları (z-skor taşması) — kod düzeltildi, duman aşamasından yeniden. Not: R1-sira'nın 14'lü havuzdaki seed-1 değeri (26.04; 13'lüde 30.70) eski kuyrukta görüldü; eşiklere dokunulmadı."
+}

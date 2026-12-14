@@ -1,0 +1,606 @@
+{
+ "_aciklama": "ÖN-KAYIT (K4b tur 2, deney-yurutucu, 2026-10-28): kart mtime'ından sonra, koşumdan ÖNCE. Metrik val_hedef (hedef=aucpr → val_aucpr, aucroc → val_aucroc). Referans kolların adları `_t2` ekli (tur-1 koduyla bu kuyrukta yeniden koşulur); tam-katlama satırlarında tur1-adbench-v3 aşama-3 koşumuyla bit-eşitlik `tur1_bit_esit` = 1 (P-kapısı; satır içinde assert). Eşik sınıfları SIRALAMA-tur2 §0: SabitIF- ve ENS-z-referanslı tavanlar BAĞLAYICI; kâhin açığı (SabitIF paydası, seed başına) ≤ 0.5 BAĞLAYICI (`val_closed_gap_IF`); R1-skor paydalı kâhin açığı AUCPR ≤ 0.5 BAĞLAYICI (`val_closed_gap_R1s_aucpr`), AUCROC versiyonu yalnız işaretle olduğu için kapıya girmez (ikincil_aralik işaretle desteklemiyor; tahlilde raporlanır); R1-skor referanslı AUCPR +5 BAĞLAYICI; R1-sira referanslı AUCPR +5 ve R1-skor/R1-sira referanslı AUCROC +3 `isaretle` (kullanıcı kararları 12:30, ~15:45). H06 tavan payı ≤ 0.5 bağlayıcı; H06 sonucu > dosya×seed tavanı satır içinde assert (kesin hata). H04 maliyet katı ≥ 10 (K3) yalnız H04'e özgü olduğundan kapıya değil tahlile (ikincil_aralik anahtarla sınırlanamıyor). H04 eşdeğerliği (K1/K2) ortalama Δ ≥ −marj `yon_vs` ile; kesin karar tahlilde. kollar_farkli YOK (H04 pr/roc kopyaları tasarım gereği bit-eşit; H05 ENS-z yuvası ve H06 τ=−∞ ENS-z'ye eşit olabilir — kart sonucu, hata değil).",
+ "metrik": "val_hedef",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — seed 1, 3 dış katlama, bütün kollar (_duman_kismi)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCPR/AUCROC tanımı gereği [0,100]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_tavan_kazanc_payi",
+     "alt": -1000.0,
+     "ust": 1000.0
+    },
+    {
+     "tur": "min_kosum",
+     "n": 14
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — seed 1,2, tam 48 katlama, bütün kollar + referanslar (tur-1 bit-eşitlik)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCPR/AUCROC tanımı gereği [0,100]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF",
+     "alt": -100.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_R1s_aucpr",
+     "alt": -100.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_tavan_kazanc_payi",
+     "alt": -1000.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tur1_bit_esit",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "en_cok": 2.0,
+     "kaynak": "hipotezler/H05.md: ENS-z'ye göre AUCPR > +2.0 / AUCROC > +1.3 → İNCELE (global pay üst sınırı +1.1'in 1.8 katı; MetaEns ROC kazancının tamamı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab_onucus",
+     "referans": "ENS-z_roc_ab_t2_onucus",
+     "en_cok": 1.3,
+     "kaynak": "hipotezler/H05.md: ENS-z'ye göre AUCPR > +2.0 / AUCROC > +1.3 → İNCELE (global pay üst sınırı +1.1'in 1.8 katı; MetaEns ROC kazancının tamamı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab_onucus",
+     "referans": "SabitIF_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab_onucus",
+     "referans": "SabitIF_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab_onucus",
+     "referans": "R1-skor_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab_onucus",
+     "referans": "R1-sira_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab_onucus",
+     "referans": "R1-skor_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab_onucus",
+     "referans": "R1-sira_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H05_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H05.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "en_cok": 1.36,
+     "kaynak": "hipotezler/H06.md: anahtarlama tavanının %50'si (AUCPR +1.36 / AUCROC +0.52; tur-1 gözlenmiş tavan 38.76 / 76.39)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab_onucus",
+     "referans": "ENS-z_roc_ab_t2_onucus",
+     "en_cok": 0.52,
+     "kaynak": "hipotezler/H06.md: anahtarlama tavanının %50'si (AUCPR +1.36 / AUCROC +0.52; tur-1 gözlenmiş tavan 38.76 / 76.39)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab_onucus",
+     "referans": "SabitIF_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab_onucus",
+     "referans": "SabitIF_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab_onucus",
+     "referans": "R1-skor_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab_onucus",
+     "referans": "R1-sira_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab_onucus",
+     "referans": "R1-skor_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab_onucus",
+     "referans": "R1-sira_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H06_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H06.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "en_cok": 1.5,
+     "kaynak": "hipotezler/H04.md: ENS-z'ye göre AUCPR > +1.5 / AUCROC > +1.0 → İNCELE (13→4 çıpasında |Δ_PR| = 0.02)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab_onucus",
+     "referans": "ENS-z_roc_ab_t2_onucus",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H04.md: ENS-z'ye göre AUCPR > +1.5 / AUCROC > +1.0 → İNCELE (13→4 çıpasında |Δ_PR| = 0.02)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "SabitIF_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab_onucus",
+     "referans": "SabitIF_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "R1-skor_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "R1-sira_pr_ab_t2_onucus",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab_onucus",
+     "referans": "R1-skor_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab_onucus",
+     "referans": "R1-sira_roc_ab_t2_onucus",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H04.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_pr_ab_onucus",
+     "referans": "ENS-z_pr_ab_t2_onucus",
+     "beklenen": "+",
+     "en_az": -0.5,
+     "kaynak": "hipotezler/H04.md K1/K2: eşdeğerlik marjı −0.5 AUCPR / −0.8 AUCROC (ENS-z'nin SabitIF'e üstünlüğünün ≥ %50'si). Kapıda ortalama Δ ≥ −marj olarak ifade edildi; kesin karar (tek yönlü %95 alt sınır, ≥4/5 seed) tahlil betiğinde",
+     "isaretle": "ön-uçuşta (2 seed) eşdeğerlik ihlali kartın öldürme sonucudur, kod hatası değildir; diğer kartları durdurmasın diye aşama 2'de UYARI. Karar aşama-3 tahlilinde (K1/K2)"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_roc_ab_onucus",
+     "referans": "ENS-z_roc_ab_t2_onucus",
+     "beklenen": "+",
+     "en_az": -0.8,
+     "kaynak": "hipotezler/H04.md K1/K2: eşdeğerlik marjı −0.5 AUCPR / −0.8 AUCROC (ENS-z'nin SabitIF'e üstünlüğünün ≥ %50'si). Kapıda ortalama Δ ≥ −marj olarak ifade edildi; kesin karar (tek yönlü %95 alt sınır, ≥4/5 seed) tahlil betiğinde",
+     "isaretle": "ön-uçuşta (2 seed) eşdeğerlik ihlali kartın öldürme sonucudur, kod hatası değildir; diğer kartları durdurmasın diye aşama 2'de UYARI. Karar aşama-3 tahlilinde (K1/K2)"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 28
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — seed 1–5, 121/57 (kapı otomatik değil: şef beklenti_kontrol --asama 3 + tahlil)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "alt": 0.0,
+     "ust": 100.0,
+     "kaynak": "AUCPR/AUCROC tanımı gereği [0,100]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kapsam_hatasi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya_kayip",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_dosya",
+     "alt": 121,
+     "ust": 121
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_birim",
+     "alt": 57,
+     "ust": 57
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_IF",
+     "alt": -100.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_closed_gap_R1s_aucpr",
+     "alt": -100.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_tavan_kazanc_payi",
+     "alt": -1000.0,
+     "ust": 0.5
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tur1_bit_esit",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "en_cok": 2.0,
+     "kaynak": "hipotezler/H05.md: ENS-z'ye göre AUCPR > +2.0 / AUCROC > +1.3 → İNCELE (global pay üst sınırı +1.1'in 1.8 katı; MetaEns ROC kazancının tamamı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab",
+     "referans": "ENS-z_roc_ab_t2",
+     "en_cok": 1.3,
+     "kaynak": "hipotezler/H05.md: ENS-z'ye göre AUCPR > +2.0 / AUCROC > +1.3 → İNCELE (global pay üst sınırı +1.1'in 1.8 katı; MetaEns ROC kazancının tamamı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab",
+     "referans": "SabitIF_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab",
+     "referans": "SabitIF_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab",
+     "referans": "R1-skor_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_pr_ab",
+     "referans": "R1-sira_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab",
+     "referans": "R1-skor_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H05_roc_ab",
+     "referans": "R1-sira_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H05_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H05.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "en_cok": 1.36,
+     "kaynak": "hipotezler/H06.md: anahtarlama tavanının %50'si (AUCPR +1.36 / AUCROC +0.52; tur-1 gözlenmiş tavan 38.76 / 76.39)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab",
+     "referans": "ENS-z_roc_ab_t2",
+     "en_cok": 0.52,
+     "kaynak": "hipotezler/H06.md: anahtarlama tavanının %50'si (AUCPR +1.36 / AUCROC +0.52; tur-1 gözlenmiş tavan 38.76 / 76.39)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab",
+     "referans": "SabitIF_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab",
+     "referans": "SabitIF_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab",
+     "referans": "R1-skor_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_pr_ab",
+     "referans": "R1-sira_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab",
+     "referans": "R1-skor_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H06_roc_ab",
+     "referans": "R1-sira_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H06_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H06.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "en_cok": 1.5,
+     "kaynak": "hipotezler/H04.md: ENS-z'ye göre AUCPR > +1.5 / AUCROC > +1.0 → İNCELE (13→4 çıpasında |Δ_PR| = 0.02)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab",
+     "referans": "ENS-z_roc_ab_t2",
+     "en_cok": 1.0,
+     "kaynak": "hipotezler/H04.md: ENS-z'ye göre AUCPR > +1.5 / AUCROC > +1.0 → İNCELE (13→4 çıpasında |Δ_PR| = 0.02)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab",
+     "referans": "SabitIF_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCPR > +5 → İNCELE (bağlayıcı; kullanıcı kararı 12:30)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab",
+     "referans": "SabitIF_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "SIRALAMA-tur2 §0 / kart: SabitIF'e göre AUCROC > +3 → İNCELE (bağlayıcı)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab",
+     "referans": "R1-skor_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-skor'a göre AUCPR > +5 → İNCELE (bağlayıcı, ortalama)"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_pr_ab",
+     "referans": "R1-sira_pr_ab_t2",
+     "en_cok": 5.0,
+     "kaynak": "kart: R1-sira'ya göre AUCPR > +5 (R1-sira payda artefaktı; ENS-z zaten +4.59)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab",
+     "referans": "R1-skor_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-skor'a göre AUCROC > +3 (ENS-z zaten +3.83; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H04_roc_ab",
+     "referans": "R1-sira_roc_ab_t2",
+     "en_cok": 3.0,
+     "kaynak": "kart: R1-sira'ya göre AUCROC > +3 (ENS-z zaten +4.09; beklenen işaret)",
+     "isaretle": "kullanıcı kararı 2026-10-28 12:30 (R1 referanslı AUCROC) / ~15:45 (R1-sira referanslı AUCPR +5): ana havuzda R1-skor/R1-sira zayıf ve kararsız referans (İNCELE #1/#2); UYARI üretir, durdurmaz. Bağlayıcı karşılıklar SabitIF ve ENS-z referanslı tavanlardır"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "beklenen": "+",
+     "en_az": -2.0,
+     "kaynak": "hipotezler/H04.md uygulama notu: seed başına arıza alarmı, ENS-z'ye göre AUCPR ≥ −2.0"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_pr_ab",
+     "referans": "ENS-z_pr_ab_t2",
+     "beklenen": "+",
+     "en_az": -0.5,
+     "kaynak": "hipotezler/H04.md K1/K2: eşdeğerlik marjı −0.5 AUCPR / −0.8 AUCROC (ENS-z'nin SabitIF'e üstünlüğünün ≥ %50'si). Kapıda ortalama Δ ≥ −marj olarak ifade edildi; kesin karar (tek yönlü %95 alt sınır, ≥4/5 seed) tahlil betiğinde"
+    },
+    {
+     "tur": "yon_vs",
+     "varyant": "H04_roc_ab",
+     "referans": "ENS-z_roc_ab_t2",
+     "beklenen": "+",
+     "en_az": -0.8,
+     "kaynak": "hipotezler/H04.md K1/K2: eşdeğerlik marjı −0.5 AUCPR / −0.8 AUCROC (ENS-z'nin SabitIF'e üstünlüğünün ≥ %50'si). Kapıda ortalama Δ ≥ −marj olarak ifade edildi; kesin karar (tek yönlü %95 alt sınır, ≥4/5 seed) tahlil betiğinde"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    }
+   ]
+  }
+ },
+ "_kuyruk": "tur2-adbench"
+}
